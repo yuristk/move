@@ -1,6 +1,6 @@
 'use client'
-// Casca: no celular, tela cheia. No computador (> 600px), o app fica num quadro de celular de
-// 390x844 com rolagem interna e, ao lado, o QR "Abra no celular" e o link do painel /demo.
+// Casca: no celular, tela cheia. No computador (> 600px), o app aparece no tamanho real de um
+// celular (390 de largura, altura da janela), sem moldura nem painel ao lado, com rolagem interna.
 // Atalhos escondidos pro time: toque longo na marca, ou 5 toques seguidos no cabeçalho → /demo.
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
@@ -113,7 +113,7 @@ export function AppShell({ children }: { children?: ReactNode }) {
         <Link className="tb3-side-btn" href="/demo">
           Painel da demonstração
         </Link>
-        <p className="tb3-side-fine">Ninguém paga nada: a compra do Premium é simulada. O que você muda fica salvo só neste aparelho.</p>
+        <p className="tb3-side-fine">Ninguém paga nada: a compra do Premium é simulada. Yuri, Roger e Ana entram com a própria conta; quem só olha fica salvo neste aparelho.</p>
       </aside>
     </div>
   )
