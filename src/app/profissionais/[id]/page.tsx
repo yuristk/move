@@ -40,6 +40,7 @@ import {
   valeAtivo,
   type Pedido,
 } from '../_lib/profissionais'
+import { art, nomesNutris } from '@/lib/pessoa'
 
 export default function ProfissionalPage() {
   return (
@@ -355,7 +356,7 @@ function Perfil() {
                     <img className="c-av xs g" src={amigo.foto} alt="" />
                   )}
                   {diaTurma(ev)}
-                  {amigo ? ` · ${amigo.id === 'ana' || amigo.nome.endsWith('a') || amigo.id === 'ju' ? 'a' : 'o'} ${amigo.nome} vai` : ''}
+                  {amigo ? ` · ${art(amigo)} ${amigo.nome} vai` : ''}
                 </button>
               )
             })}
@@ -549,7 +550,7 @@ function Perfil() {
           <path d="M12 11v5M12 7.5v.1" />
         </svg>
         <p className="c-xs c-mute" style={{ lineHeight: 1.45 }}>
-          {nutri ? `Consulta é direto com ${ela ? 'ela' : 'ele'}.` : `Aula paga é direto com ${ela ? 'ela' : 'ele'}.`} Roger e Ana são sócios da TB3. A TB3 cobra uma taxa fixa mensal dos profissionais listados e não cobra por indicação.
+          {nutri ? `Consulta é direto com ${ela ? 'ela' : 'ele'}.` : `Aula paga é direto com ${ela ? 'ela' : 'ele'}.`} {nomesNutris(db)} são sócios da TB3. A TB3 cobra uma taxa fixa mensal dos profissionais listados e não cobra por indicação.
         </p>
       </div>
 

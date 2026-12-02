@@ -16,6 +16,7 @@ import { DicaTreino } from './_components/DicaTreino'
 import { IconeXP } from './_components/IconeXP'
 import { NotaPrevia, SemTreino } from './_components/SemTreino'
 import { cartaoDe } from '../cartao/_lib/cartao'
+import { gEu, praArt } from '@/lib/pessoa'
 
 type Vars = CSSProperties & Record<`--${string}`, string | number>
 
@@ -235,7 +236,7 @@ export default function ResumoTreinoPage() {
       {/* título e o que fechou hoje */}
       <div className="c-col" style={{ gap: 5, marginTop: aj.blocos.mapa ? -20 : 0, position: 'relative' }}>
         <span className="c-xs c-mute c-b">
-          {r.quando} · {r.modalidade} {r.emGrupo ? 'em grupo' : 'sozinho'}
+          {r.quando} · {r.modalidade} {r.emGrupo ? 'em grupo' : gEu(db, 'sozinho', 'sozinha')}
         </span>
         <h1 className="c-d" style={{ fontSize: 'calc(42px * var(--c-dz) * var(--c-fs))' }}>
           Treino <span className="c-ta">{act.validado ? 'fechado.' : 'registrado.'}</span>
@@ -398,14 +399,14 @@ export default function ResumoTreinoPage() {
                     )}
                   </div>
                 ) : c.boa.euMandei ? (
-                  <span className="c-react sent" role="status" aria-label={`Você já mandou boa pro ${c.person.nome}`}>
+                  <span className="c-react sent" role="status" aria-label={`Você já mandou boa ${praArt(c.person)} ${c.person.nome}`}>
                     <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12l5 5 9-10" />
                     </svg>
                     Mandou
                   </span>
                 ) : (
-                  <button type="button" className="c-react" aria-pressed="false" aria-label={`Mandar boa pra ${comArtigo(c.person, db.meId).replace(/^[ao] /, '')}`} onClick={() => mandarBoa(c.activityId, comArtigo(c.person, db.meId).replace(/^a /, 'pra ').replace(/^o /, 'pro '))}>
+                  <button type="button" className="c-react" aria-pressed="false" aria-label={`Mandar boa ${praArt(c.person)} ${c.person.nome}`} onClick={() => mandarBoa(c.activityId, comArtigo(c.person, db.meId).replace(/^a /, 'pra ').replace(/^o /, 'pro '))}>
                     {CHAMA(18)}
                     Boa!
                   </button>
@@ -655,7 +656,7 @@ export default function ResumoTreinoPage() {
       {preview && <NotaPrevia />}
       {!r.emGrupo && aj.blocos.juntos && r.grupo === null && (
         <p className="c-xs c-mute" style={{ textAlign: 'center' }}>
-          Treinou sozinho e vale igual. Quer companhia no próximo?{' '}
+          {`Treinou ${gEu(db, 'sozinho', 'sozinha')} e vale igual. Quer companhia no próximo?`}{' '}
           <Link className="c-tsel c-b" href={R.agenda} style={{ textDecoration: 'none' }}>
             Marcar com {nomesE(S.meusGrupos(db).slice(0, 1).map((g) => `o ${g.nome}`)) || 'a turma'}
           </Link>

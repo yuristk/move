@@ -4,6 +4,7 @@ import type { DB, Group, Session, TB3Event } from '@/lib/types'
 import * as S from '@/lib/selectors'
 import { addDias, addMin, diaBR, horaCurta, ms } from '@/lib/economy'
 import { distKm } from '@/data/geo'
+import { gEu } from '@/lib/pessoa'
 
 export interface ItemAgenda {
   id: string
@@ -82,10 +83,10 @@ export function marcasDoDia(db: DB, dia: string) {
   }
 }
 
-/** Frase curta do item: "corrida das 6h15", "encontro TB3 às 7h", "você sozinho". */
-export function fraseCurta(i: ItemAgenda) {
+/** Frase curta do item: "corrida das 6h15", "encontro TB3 às 7h", "você sozinho" / "você sozinha". */
+export function fraseCurta(i: ItemAgenda, db: DB) {
   if (i.tipo === 'evento') return `${i.titulo.charAt(0).toLowerCase()}${i.titulo.slice(1)} às ${horaCurta(i.inicio)}`
-  if (i.sozinho) return 'você sozinho'
+  if (i.sozinho) return `você ${gEu(db, 'sozinho', 'sozinha')}`
   return i.titulo.charAt(0).toLowerCase() + i.titulo.slice(1)
 }
 

@@ -8,7 +8,7 @@ import { useCallback, useEffect, useRef, useState, type CSSProperties, type Keyb
 import { Icon, Screen, ScreenSkeleton, Sheet, useToast } from '@/components'
 import { useDB } from '@/lib/store'
 import { R } from '@/lib/routes'
-import type { HomeSlot, ModoJogo, Tamanho, WidgetId } from '@/lib/types'
+import type { DB, HomeSlot, ModoJogo, Tamanho, WidgetId } from '@/lib/types'
 import { MODO_NOME, agrupar, layoutEfetivo, layoutPadrao, ordinal } from '@/app/(inicio)/_lib/inicio'
 import { IconeTamanho } from '@/app/(inicio)/_components/w/comum'
 import { InicioHeader } from '@/app/(inicio)/_components/Header'
@@ -17,6 +17,7 @@ import { SaudeSheet } from '@/app/(inicio)/_components/w/Extras'
 import { Previa } from './_components/Previa'
 import { Galeria } from './_components/Galeria'
 import { adicionar, clone, escondidos, igual, moverPara, moverUm, posicao, tamanho, visiveis, visivel } from './_lib/edit'
+import { umNutri } from '@/lib/pessoa'
 
 interface Estado {
   slots: HomeSlot[]
@@ -250,7 +251,7 @@ export default function EditarInicio() {
     if (!vale) return `${ordinal(pos)} · não aparece no modo ${MODO_NOME[modo]}`
     if (!o.some((x) => x.id === s.id)) return `${ordinal(pos)} · novo`
     if (mudouAgora(s.id) && era >= 0 && era + 1 !== pos) return `Era o ${ordinal(era + 1)} · agora ${ordinal(pos)}`
-    return pequeno ? `${ordinal(pos)} · pequeno` : `${ordinal(pos)} · ${legendaCurta(s.id, modo) ?? d.descricao[0].toLowerCase() + d.descricao.slice(1)}`
+    return pequeno ? `${ordinal(pos)} · pequeno` : `${ordinal(pos)} · ${legendaCurta(s.id, modo, db) ?? d.descricao[0].toLowerCase() + d.descricao.slice(1)}`
   }
 
   // durante o arrasto, as posições dos outros já contam com o cartão no lugar onde ele vai cair (como no desenho:
@@ -486,7 +487,7 @@ export default function EditarInicio() {
 }
 
 /** a legenda curta do cartão grande (uma linha, como "1º · foto e os 7 dias" no desenho) */
-function legendaCurta(id: WidgetId, modo: ModoJogo): string | null {
+function legendaCurta(id: WidgetId, modo: ModoJogo, db: DB): string | null {
   switch (id) {
     case 'sequencia':
       return 'foto e os 7 dias'
@@ -499,7 +500,7 @@ function legendaCurta(id: WidgetId, modo: ModoJogo): string | null {
     case 'proximo':
       return 'dia e quem vai'
     case 'dica':
-      return 'Ana ou Roger'
+      return umNutri(db, ['ana', 'roger'])
     case 'atividade':
       return modo === 'completo' ? 'pódio de presença' : 'treinos e Boa!'
     case 'semana':

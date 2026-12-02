@@ -21,10 +21,15 @@ import {
   XPTag,
   useToast,
 } from '@/components'
+import { useDB } from '@/lib/store'
+import * as S from '@/lib/selectors'
 
 export default function Componentes() {
   const [folha, setFolha] = useState(false)
   const toast = useToast()
+  const { db } = useDB()
+  // quem está com o celular e os outros dois do Trio (na conta da Ana, o Yuri aparece como colega)
+  const [c1, c2] = S.membros(db, 'trio').map((p) => p.id).filter((id) => id !== db.meId)
   return (
     <Screen nav="inicio" padTop={28} label="Componentes">
       <TopBar label="Painel da demonstração" title="Componentes" back={R.demo} backLabel="Voltar pro painel" />
@@ -32,12 +37,12 @@ export default function Componentes() {
       <section className="c-card" aria-label="Avatares">
         <span className="c-lbl">Avatar e pilha</span>
         <div className="c-row c-wrap" style={{ gap: 12 }}>
-          <Avatar person="yuri" size="l" />
-          <Avatar person="roger" size="m" ring="grupo" status="cheguei" />
-          <Avatar person="ana" size="m" ring="grupo" status="indo" />
+          <Avatar person={db.meId} size="l" />
+          <Avatar person={c1 ?? 'roger'} size="m" ring="grupo" status="cheguei" />
+          <Avatar person={c2 ?? 'ana'} size="m" ring="grupo" status="indo" />
           <Avatar person="ju" size="md" ring="sozinho" />
           <Avatar person="duda" size="s" ring="aoVivo" />
-          <AvatarStack people={['yuri', 'roger', 'ana', 'ju', 'duda', 'marcos']} size="s" ring="grupo" max={4} label="Seis pessoas" />
+          <AvatarStack people={[db.meId, c1, c2, 'ju', 'duda', 'marcos'].filter((x): x is string => !!x)} size="s" ring="grupo" max={4} label="Seis pessoas" />
         </div>
       </section>
 

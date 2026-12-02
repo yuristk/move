@@ -49,6 +49,7 @@ import {
 import { RotinaSheet } from './_components/RotinaSheet'
 import { FotoPro } from '@/app/profissionais/_components/FotoPro'
 import { Escudo, FonesIco, GrupoIco, PoolArte } from './_components/icones'
+import { dele, g, gEu } from '@/lib/pessoa'
 
 export default function RotinasPage() {
   return (
@@ -171,7 +172,7 @@ function SuaRotina({ a, onDetalhes }: { a: RotinaAtual; onDetalhes: () => void }
   })
   const ariaSemana = linhas
     .map((l, i) => {
-      if (l.f) return `Treino ${i + 1} feito ${l.f.dia ? `na ${DIAS_PLANO.find((d) => d.curto === l.f!.dia)?.nome.toLowerCase() ?? l.f.dia}` : ''}, ${l.tipo === 'grupo' ? (l.f.com.length ? `com ${nomes(l.f.com)}` : 'em grupo') : 'sozinho'}`
+      if (l.f) return `Treino ${i + 1} feito ${l.f.dia ? `na ${DIAS_PLANO.find((d) => d.curto === l.f!.dia)?.nome.toLowerCase() ?? l.f.dia}` : ''}, ${l.tipo === 'grupo' ? (l.f.com.length ? `com ${nomes(l.f.com)}` : 'em grupo') : gEu(db, 'sozinho', 'sozinha')}`
       if (l.tipo === 'proximo') return `Treino ${i + 1} é ${prox.hoje ? 'hoje' : prox.nome}`
       return `Treino ${i + 1} ainda vem`
     })
@@ -318,7 +319,7 @@ function SuaRotina({ a, onDetalhes }: { a: RotinaAtual; onDetalhes: () => void }
                         <span className="c-tg c-b">junto</span>
                       </span>
                     ) : (
-                      <span className="c-ts c-b">sozinho</span>
+                      <span className="c-ts c-b">{gEu(db, 'sozinho', 'sozinha')}</span>
                     )}
                   </>
                 ) : l.tipo === 'proximo' ? (
@@ -367,7 +368,7 @@ function TreinoDeHoje({ a }: { a: RotinaAtual }) {
   const legenda = legendaDo(t)
   const principal = passos.find((p) => p.tipo !== 'aquece') ?? passos[0]
   const criador = grupo ? S.pessoa(db, grupo.session.criadorId) : null
-  const meta = grupo?.session.metaKm ? `nos ${grupo.session.metaKm} km dele` : 'no treino dele'
+  const meta = grupo?.session.metaKm ? `nos ${grupo.session.metaKm} km ${dele(criador)}` : `no treino ${dele(criador)}`
   const vaoTexto = grupo ? `${nomes(grupo.quem)} ${grupo.quem.length === 1 ? 'vai' : 'vão'} ${grupo.quando}` : ''
 
   const vouComOGrupo = () => {
@@ -451,7 +452,7 @@ function TreinoDeHoje({ a }: { a: RotinaAtual }) {
           <p className="c-xs c-f1" style={{ lineHeight: 1.45 }}>
             <b className="c-sm">Uma sessão, duas rotinas.</b>{' '}
             <span className="c-mute">
-              No seu fone: “{FALA_BLOCO[principal.tipo]}, {principal.min} min!”.{criador && criador.id !== db.meId ? ` ${criador.id === 'ana' || criador.nome.endsWith('a') ? 'A' : 'O'} ${criador.nome} segue ${meta}, e o treino conta pra todo mundo.` : ' Cada um no seu ritmo, e o treino conta pra todo mundo.'}
+              No seu fone: “{FALA_BLOCO[principal.tipo]}, {principal.min} min!”.{criador && criador.id !== db.meId ? ` ${g(criador, 'O', 'A')} ${criador.nome} segue ${meta}, e o treino conta pra todo mundo.` : ' Cada um no seu ritmo, e o treino conta pra todo mundo.'}
             </span>
           </p>
         </div>
@@ -475,7 +476,7 @@ function TreinoDeHoje({ a }: { a: RotinaAtual }) {
       )}
       <Link className="c-btn sec in" href={linkPlayer(r.id, t.semana, t.n)} style={{ gap: 8 }}>
         <FonesIco size={20} solo />
-        Sozinho com áudio guiado
+        {`${gEu(db, 'Sozinho', 'Sozinha')} com áudio guiado`}
       </Link>
     </section>
   )

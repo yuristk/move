@@ -27,6 +27,7 @@ import type {
 import { PASS_LEVELS } from '@/data/passe'
 import { PATENTES } from '@/data/catalogo'
 import { addDias, addMin, diaBR, diaSemana, difDias, horaBR, inicioDaSemana, iso, isoDe, ms, segundaDe, semanaDaTemporada, DIA_MS, T1_FIM, T1_INICIO } from '@/data/tempo'
+import { comNome, listaNomes } from './pessoa'
 
 export * from '@/data/tempo'
 
@@ -1284,6 +1285,12 @@ export function claimMissions(d: DB, ids?: string[]) {
   return { ok: lista.length > 0, missoes: lista.length, xp: award.xp, award, ids: lista.map((m) => m.id) }
 }
 
+/** "com Roger e Ana" (os sócios anfitriões do encontro); pra quem é um deles, só o outro: "com a Ana". */
+function anfitrioesDoEncontro(d: DB) {
+  const anf = d.people.filter((p) => (p.socio || p.crn) && p.id !== d.meId)
+  return anf.length === 1 ? comNome(anf[0]) : `com ${listaNomes(anf)}`
+}
+
 /** Cria as missões da semana (3) e a do dia, se ainda não existem. */
 export function gerarMissoes(d: DB) {
   const meId = d.meId
@@ -1294,7 +1301,7 @@ export function gerarMissoes(d: DB) {
   if (!temSemana) {
     const meta = d.settings.metaSemana
     const rot: { regra: MissionRegra; titulo: string; detalhe: string }[] = [
-      { regra: 'encontro', titulo: 'Vá a 1 encontro TB3', detalhe: 'Domingo, 7h, com Roger e Ana' },
+      { regra: 'encontro', titulo: 'Vá a 1 encontro TB3', detalhe: `Domingo, 7h, ${anfitrioesDoEncontro(d)}` },
       { regra: 'quizzes-semana', titulo: 'Faça 2 quizzes', detalhe: 'Nas dicas' },
       { regra: 'outra-modalidade', titulo: 'Experimente outra modalidade', detalhe: 'Natação só em piscina da lista TB3 ou aula com professor' },
     ]

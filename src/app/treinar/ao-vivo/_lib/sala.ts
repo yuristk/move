@@ -212,9 +212,14 @@ export function apareceParaTodos(s: Session) {
 /** Data/hora ISO somando segundos. */
 export const somarSeg = (iso: string, seg: number) => addMin(iso, seg / 60)
 
-/** Ritmo de cada um na simulação (s/km). */
-export function ritmoDe(personId: string, m: Modalidade) {
-  const corrida: Record<string, number> = { yuri: 372, roger: 364, ana: 371, ju: 395, duda: 378, marcos: 384, lucas: 366, leo: 420 }
-  const caminhada: Record<string, number> = { yuri: 670, roger: 650, ana: 662, ju: 690, marcos: 700, lucas: 680, leo: 760, duda: 668 }
-  return (m === 'caminhada' ? caminhada[personId] ?? 700 : corrida[personId] ?? 385) as number
+/** Ritmo de cada papel na simulação (s/km). A chave é o papel do seed: 'yuri' é quem está com o celular. */
+const RITMO_CORRIDA: Record<string, number> = { yuri: 372, roger: 364, ana: 371, ju: 395, duda: 378, marcos: 384, lucas: 366, leo: 420 }
+const RITMO_CAMINHADA: Record<string, number> = { yuri: 670, roger: 650, ana: 662, ju: 690, marcos: 700, lucas: 680, leo: 760, duda: 668 }
+
+/** Ritmo de cada um na simulação (s/km). O ritmo é atividade e segue o papel (src/data/mundo.ts): na conta
+ *  do Roger ou da Ana, quem está com o celular corre no ritmo do papel do usuário e o Yuri, colega, no da conta. */
+export function ritmoDe(db: Pick<DB, 'meId' | 'meta'>, personId: string, m: Modalidade) {
+  const conta = db.meta?.conta
+  const papel = conta && conta !== 'yuri' && db.meId === conta ? (personId === conta ? 'yuri' : personId === 'yuri' ? conta : personId) : personId
+  return (m === 'caminhada' ? RITMO_CAMINHADA[papel] ?? 700 : RITMO_CORRIDA[papel] ?? 385) as number
 }

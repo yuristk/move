@@ -4,6 +4,7 @@
 import type { DB, Modalidade, Person, Session } from '@/lib/types'
 import * as S from '@/lib/selectors'
 import { addMin, codigoSessao, diaBR, horaBR, iso, ms, novoId, previsaoXP, semanaDaTemporada, startSession } from '@/lib/economy'
+import { chaveDaSessao } from '@/lib/persist'
 
 export type ModSemMapa = 'academia' | 'natacao'
 
@@ -49,7 +50,8 @@ export interface TreinoLocal {
   n: number
 }
 
-const chave = (m: ModSemMapa) => `tb3:treino-${m}:v1`
+// por sessão (conta ou visitante): o treino em andamento de uma conta não aparece pra outra no mesmo aparelho
+const chave = (m: ModSemMapa) => chaveDaSessao(`tb3:treino-${m}:v1`)
 
 export function lerTreino(m: ModSemMapa): TreinoLocal | null {
   try {

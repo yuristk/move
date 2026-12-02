@@ -29,6 +29,7 @@ import {
   fraseQuemVai,
 } from '../_lib/grupos'
 import { Chama, ChamaGrande, DiaBox, Emblema, Pino } from './ui'
+import { gEu } from '@/lib/pessoa'
 
 const NOME_DIA = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado']
 
@@ -75,7 +76,7 @@ export function GrupoCard({ g, destaque }: { g: Group; destaque: boolean }) {
   const diasTxt = desafio
     ? desafio.dias
         .slice(0, desafio.meta)
-        .map((x) => `${NOME_DIA[diaSemana(x.dia)]} ${x.emGrupo ? 'em grupo' : 'sozinho'}`)
+        .map((x) => `${NOME_DIA[diaSemana(x.dia)]} ${x.emGrupo ? 'em grupo' : gEu(db, 'sozinho', 'sozinha')}`)
         .join(', ')
     : ''
 

@@ -1,15 +1,20 @@
 // Pequenos ajudantes de texto (português do Brasil falado): "pro Roger", "pra Ana", "o Roger", "a Jú".
-const FEMININOS = new Set(['jú', 'ju', 'bia', 'carol', 'thais', 'raquel', 'kelly', 'isabel', 'beatriz', 'raissa', 'raíssa', 'ester', 'ruth', 'iris', 'íris', 'nicole', 'agnes', 'ingrid', 'liz', 'lis'])
+import type { Genero, Person } from '@/lib/types'
+import { generoDe } from '@/lib/pessoa'
 
-export function feminino(nome: string) {
-  const n = nome.trim().toLowerCase()
-  if (FEMININOS.has(n)) return true
-  return /a$/.test(n) && !/(luca|joshua|nikita)$/.test(n)
+/** Uma pessoa (o gênero vem da Person, src/lib/pessoa.ts) ou uma palavra ("trio", "grupo"). */
+type Alguem = string | (Pick<Person, 'id' | 'nome'> & { genero?: Genero | null })
+const nomeDe = (x: Alguem) => (typeof x === 'string' ? x : x.nome)
+
+/** Pessoa: pelo gênero (Person.genero), nunca pelo nome. Palavra solta: pela terminação. */
+export function feminino(x: Alguem) {
+  if (typeof x !== 'string') return generoDe(x) === 'f'
+  return /a$/.test(x.trim().toLowerCase())
 }
 /** "pro Roger" / "pra Ana" */
-export const pro = (nome: string) => `${feminino(nome) ? 'pra' : 'pro'} ${nome}`
+export const pro = (x: Alguem) => `${feminino(x) ? 'pra' : 'pro'} ${nomeDe(x)}`
 /** "o Roger" / "a Ana" */
-export const oa = (nome: string) => `${feminino(nome) ? 'a' : 'o'} ${nome}`
+export const oa = (x: Alguem) => `${feminino(x) ? 'a' : 'o'} ${nomeDe(x)}`
 /** "do Trio das 6h" / "da Caminhada com a Jú" */
 export const doGrupo = (nome: string) => `${/^(caminhada|corrida|turma|galera|natação|academia)/i.test(nome) ? 'da' : 'do'} ${nome}`
 

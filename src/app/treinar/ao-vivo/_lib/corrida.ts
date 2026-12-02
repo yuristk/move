@@ -3,6 +3,7 @@
 // rodando se você minimizar e voltar. A economia só entra no fim, com finishWorkout.
 import type { Modalidade } from '@/lib/types'
 import { fmtKm, fmtTempo } from '@/lib/economy'
+import { chaveDaSessao } from '@/lib/persist'
 
 export interface Corredor {
   id: string
@@ -66,11 +67,13 @@ export interface Corrida {
   passoVoz: number
 }
 
-const CHAVE = 'tb3:ao-vivo:v1'
+// por sessão (conta ou visitante): o treino em andamento de uma conta não aparece pra outra no mesmo aparelho
+const CHAVE_BASE = 'tb3:ao-vivo:v1'
+const chave = () => chaveDaSessao(CHAVE_BASE)
 
 export function lerCorrida(): Corrida | null {
   try {
-    const raw = localStorage.getItem(CHAVE)
+    const raw = localStorage.getItem(chave())
     if (!raw) return null
     const c = JSON.parse(raw) as Corrida
     return c && c.v === 1 ? c : null
@@ -81,8 +84,8 @@ export function lerCorrida(): Corrida | null {
 
 export function salvarCorrida(c: Corrida | null) {
   try {
-    if (!c) localStorage.removeItem(CHAVE)
-    else localStorage.setItem(CHAVE, JSON.stringify(c))
+    if (!c) localStorage.removeItem(chave())
+    else localStorage.setItem(chave(), JSON.stringify(c))
   } catch {
     // aparelho sem espaço: segue só na memória
   }

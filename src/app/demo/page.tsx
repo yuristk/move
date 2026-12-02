@@ -4,18 +4,19 @@
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useMemo, type CSSProperties } from 'react'
-import { useDB, useMe } from '@/lib/store'
+import { useConta, useDB, useMe } from '@/lib/store'
 import { now, fmtDiaLongo, fmtHora } from '@/lib/clock'
 import { R } from '@/lib/routes'
 import type { ModoJogo, Paleta, PersonaId, Settings, Tema } from '@/lib/types'
-import { MOMENTS, applyMoment, setPremium, momentoAtual, type MomentId } from '@/lib/demo'
+import { applyMoment, setPremium, momentoAtual, momentosDe, type MomentId } from '@/lib/demo'
 import { Avatar, Icon, Screen, TopBar, useToast, TEMAS, PALETAS, effectiveTema } from '@/components'
-import { seedDB } from '@/data/seed'
+import { mundoDe } from '@/data/mundo'
+import { doNome, nomeCurto } from '@/lib/pessoa'
 import { temPremium } from '@/lib/economy'
 import { mapaDoApp } from './mapa'
 
 const PERSONAS: { id: PersonaId; nome: string; sobre: string; foto: string }[] = [
-  { id: 'yuri', nome: 'Yuri · ativo', sobre: 'Padrão. Treina com o Trio das 6h, passe no nível 39', foto: '/fotos/av4.jpg' },
+  { id: 'yuri', nome: 'Ativo', sobre: 'Padrão. Treina com o Trio das 6h, passe no nível 39', foto: '/fotos/av4.jpg' },
   { id: 'iniciante', nome: 'Quem está começando', sobre: 'Entrou porque um amigo chamou, começa caminhando', foto: '/fotos/av3.jpg' },
 ]
 
@@ -29,27 +30,33 @@ const lbl: CSSProperties = { marginTop: 4 }
 
 export default function Demo() {
   const { db, update, reset, setPersona } = useDB()
+  const { sessao, conta, sair } = useConta()
   const me = useMe()
   const toast = useToast()
   const router = useRouter()
-  // foto e nome de quem está com o celular em cada persona (do seed, pra bater com o app)
-  const rostos = useMemo(() => {
+  // quem é a pessoa da conta (na persona ativa é quem está com o celular; na iniciante, um colega do Léo)
+  const pessoaDaConta = db.people.find((x) => x.id === (conta ?? 'yuri'))
+  // foto e nome de quem está com o celular em cada persona (do mundo da conta, pra bater com o app)
+  const rostosSeed = useMemo(() => {
     const r: Partial<Record<PersonaId, { nome: string; foto: string }>> = {}
     for (const p of PERSONAS) {
       try {
-        const sd = seedDB(p.id)
+        const sd = mundoDe(conta, p.id)
         const eu = sd.people.find((x) => x.id === sd.meId)
-        if (eu) r[p.id] = { nome: eu.apelido || eu.nome, foto: eu.foto }
+        if (eu) r[p.id] = { nome: nomeCurto(eu), foto: eu.foto }
       } catch {}
     }
     return r
-  }, [])
+  }, [conta])
+  // a persona ativa mostra a foto e o nome que a conta pôs no perfil
+  const rostos = pessoaDaConta ? { ...rostosSeed, yuri: { nome: nomeCurto(pessoaDaConta), foto: pessoaDaConta.foto } } : rostosSeed
   const nomePersona = (p: (typeof PERSONAS)[number]) => {
     const n = rostos[p.id]?.nome
-    return p.id === 'yuri' || !n || n === 'Yuri' ? p.nome : `${n} · começando`
+    return p.id === 'yuri' ? `${nomeCurto(pessoaDaConta) || n || 'Yuri'} · ativo` : n ? `${n} · começando` : p.nome
   }
+  const MOMENTS = momentosDe(db)
   const s = db.settings
-  // os momentos são da história do Yuri; na persona iniciante nenhum fica marcado
+  // os momentos são da história da persona ativa; na persona iniciante nenhum fica marcado
   const momento = db.persona === 'yuri' ? momentoAtual(db) : undefined
   const premium = (() => {
     try {
@@ -114,6 +121,50 @@ export default function Demo() {
         Troque quem está com o celular, o momento da história e o visual. O mapa lá embaixo abre qualquer tela.
       </p>
 
+      {/* a conta deste aparelho: sair ou trocar */}
+      <section className="c-card" aria-labelledby="demo-conta" style={{ gap: 10 }}>
+        <div className="c-row" style={{ gap: 12 }}>
+          <span className="c-lico a" aria-hidden="true">
+            <Icon name={conta ? 'perfil' : 'olho'} size={20} />
+          </span>
+          <div className="c-col c-f1" style={{ gap: 2 }}>
+            <span className="c-lbl" id="demo-conta">
+              Conta neste aparelho
+            </span>
+            <span className="c-b">{conta ? `${sessao?.nome ?? nomeCurto(pessoaDaConta)} · usuário ${conta}` : 'Visitante · só olhar'}</span>
+            <span className="c-xs c-mute">{conta
+                ? sessao?.token
+                  ? 'Salva no banco: abre igual em qualquer aparelho'
+                  : sessao?.offline
+                    ? 'O banco não respondeu na entrada: o que você mudar fica guardado aqui e sobe quando ele voltar (ou ao sair e entrar de novo)'
+                    : 'Salva neste aparelho'
+                : 'O mundo do Yuri, salvo só neste aparelho'}</span>
+          </div>
+        </div>
+        <div className="c-g2" style={{ gap: 8 }}>
+          <button
+            type="button"
+            className="c-btn sec sm in"
+            onClick={async () => {
+              await sair()
+              router.replace('/acesso?volta=%2Fdemo')
+            }}
+          >
+            Trocar de conta
+          </button>
+          <button
+            type="button"
+            className="c-btn ln sm in"
+            onClick={async () => {
+              await sair()
+              router.replace('/acesso')
+            }}
+          >
+            Sair
+          </button>
+        </div>
+      </section>
+
       {/* quem você é agora */}
       <section className="c-card hi" aria-labelledby="demo-quem">
         <div className="c-row" style={{ gap: 14 }}>
@@ -122,7 +173,7 @@ export default function Demo() {
             <span className="c-lbl" id="demo-quem">
               Você agora
             </span>
-            <span className="c-d c-h2">{me?.apelido || me?.nome || 'Yuri'}</span>
+            <span className="c-d c-h2">{nomeCurto(me) || 'Yuri'}</span>
             <span className="c-xs c-mute">{PERSONAS.find((p) => p.id === db.persona)?.sobre}</span>
           </div>
         </div>
@@ -181,7 +232,7 @@ export default function Demo() {
       {/* momento */}
       <div className="c-sec">
         <h2 className="c-st">Momento da história</h2>
-        <span className="c-xs c-mute">a história do Yuri</span>
+        <span className="c-xs c-mute">a história {doNome(pessoaDaConta) || 'do Yuri'}</span>
       </div>
       <div className="c-list" role="radiogroup" aria-label="Momento da história">
         {MOMENTS.map((m, i) => {

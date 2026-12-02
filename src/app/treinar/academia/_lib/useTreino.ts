@@ -162,7 +162,7 @@ export function useTreinoVivo(mod: ModSemMapa, extra?: (c: Ctx) => void) {
     x.chamados = x.chamados.filter((c) => c.id !== personId)
     x.chamados.push({ id: personId, em: st, resposta: resp, respondeu: false, chegaEm: resp === 'indo' ? st + 30 : null, chegou: false })
     const aqui = juntos.filter((j) => j.aqui).length
-    toast(`Toque enviado ${pro(pessoa.nome)}: ${feminino(pessoa.nome) ? 'ela' : 'ele'} vê que ${aqui > 1 ? 'vocês tão' : 'você tá'} aqui`)
+    toast(`Toque enviado ${pro(pessoa)}: ${feminino(pessoa) ? 'ela' : 'ele'} vê que ${aqui > 1 ? 'vocês tão' : 'você tá'} aqui`)
     salvar()
   }
 

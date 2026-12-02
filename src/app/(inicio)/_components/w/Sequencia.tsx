@@ -7,8 +7,10 @@ import { useDB } from '@/lib/store'
 import { R } from '@/lib/routes'
 import * as S from '@/lib/selectors'
 import { diaMesCurto, treinosParaXP } from '@/lib/economy'
+import { deArt } from '@/lib/pessoa'
 import { ARTIGO_MODALIDADE, diaNome, estadoSequencia, juntar, nomeDe } from '../../_lib/inicio'
 import { DiasSemana, Fig, quebra, wattr, type WProps } from './comum'
+import { gEu } from '@/lib/pessoa'
 
 export function Sequencia(p: WProps) {
   const { db } = useDB()
@@ -178,7 +180,7 @@ export function Sequencia(p: WProps) {
           </span>
           <span>
             <i className="c-dot s" />
-            sozinho
+            {gEu(db, 'sozinho', 'sozinha')}
           </span>
           <span>
             <i className="c-dayck hj" style={{ width: 12, height: 12, margin: 0, borderWidth: 1.5 }} />
@@ -243,7 +245,7 @@ function SemGrupo(p: WProps) {
       </div>
       <Link className="c-btn sec sm in" href={R.grupos} style={{ ...quebra, gap: 8 }}>
         <Icon name="grupos" size={20} color="var(--c-grp-t)" />
-        {g && de ? `Ver o convite ${de.id === 'ana' ? 'da' : 'do'} ${de.nome} pro ${g.nome}` : 'Achar um grupo'}
+        {g && de ? `Ver o convite ${deArt(de)} ${de.nome} pro ${g.nome}` : 'Achar um grupo'}
       </Link>
     </section>
   )

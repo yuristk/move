@@ -4,6 +4,7 @@ import type { Activity, DB, Modalidade, Person } from '@/lib/types'
 import * as S from '@/lib/selectors'
 import { resumoPremio } from '../../avisos/_lib/avisos'
 import { addDias, diaBR, diaSemana, difDias, fmtHoras, fmtKm, fmtRitmo, horaCurta, mesDe, segundaDe, MESES, MESES_CURTOS } from '@/lib/economy'
+import { gEu } from '@/lib/pessoa'
 
 export type Periodo = 'semana' | 'mes' | 'ano'
 export type Grafico = 'barras' | 'linha'
@@ -233,7 +234,7 @@ export function colunas(db: DB, i: Intervalo): Coluna[] {
         atual,
         futuro,
         meta: null,
-        aria: `${DIAS_NOME[ds]}, ${Number(dia.slice(8))}: ${x.length ? `${plural(x.length, 'treino', 'treinos')} (${g} em grupo, ${s} sozinho)` : 'sem treino'}${hoje ? ', com treino marcado hoje' : ''}`,
+        aria: `${DIAS_NOME[ds]}, ${Number(dia.slice(8))}: ${x.length ? `${plural(x.length, 'treino', 'treinos')} (${g} em grupo, ${s} ${gEu(db, 'sozinho', 'sozinha')})` : 'sem treino'}${hoje ? ', com treino marcado hoje' : ''}`,
       }
     })
   }
@@ -261,7 +262,7 @@ export function colunas(db: DB, i: Intervalo): Coluna[] {
         atual,
         futuro: false,
         meta: dias >= meta ? true : atual ? null : false,
-        aria: `${atual ? 'esta semana' : `semana ${n}`}, ${plural(x.length, 'treino', 'treinos')} (${g} em grupo, ${so} sozinho)${hoje ? ' e o treino de hoje marcado' : ''}`,
+        aria: `${atual ? 'esta semana' : `semana ${n}`}, ${plural(x.length, 'treino', 'treinos')} (${g} em grupo, ${so} ${gEu(db, 'sozinho', 'sozinha')})${hoje ? ' e o treino de hoje marcado' : ''}`,
       })
     }
     return out
@@ -296,7 +297,7 @@ export function colunas(db: DB, i: Intervalo): Coluna[] {
       atual,
       futuro,
       meta: null,
-      aria: `${MESES[m - 1]}: ${plural(x.length, 'treino', 'treinos')} (${g} em grupo, ${so} sozinho)`,
+      aria: `${MESES[m - 1]}: ${plural(x.length, 'treino', 'treinos')} (${g} em grupo, ${so} ${gEu(db, 'sozinho', 'sozinha')})`,
     })
   }
   return out
@@ -351,7 +352,7 @@ export function calendario(db: DB, quando: string) {
     const ns = lista.map((c) => c.n)
     return ns.length === 1 ? String(ns[0]) : `${ns.slice(0, -1).join(', ')} e ${ns[ns.length - 1]}`
   }
-  const aria = `${Cap(r.mes)}: ${grupo.length} ${grupo.length === 1 ? 'treino' : 'treinos'} em grupo${grupo.length ? ` (dias ${nomesDias(grupo)})` : ''} e ${sozinho.length} sozinho${sozinho.length ? ` (dias ${nomesDias(sozinho)})` : ''}.${hojeNoMes ? ` Hoje é ${DIAS_NOME[diaSemana(hj)]}, ${Number(hj.slice(8))}${marcado ? `, com ${marcado.session.titulo.toLowerCase()}` : ''}.` : ''}`
+  const aria = `${Cap(r.mes)}: ${grupo.length} ${grupo.length === 1 ? 'treino' : 'treinos'} em grupo${grupo.length ? ` (dias ${nomesDias(grupo)})` : ''} e ${sozinho.length} ${gEu(db, 'sozinho', 'sozinha')}${sozinho.length ? ` (dias ${nomesDias(sozinho)})` : ''}.${hojeNoMes ? ` Hoje é ${DIAS_NOME[diaSemana(hj)]}, ${Number(hj.slice(8))}${marcado ? `, com ${marcado.session.titulo.toLowerCase()}` : ''}.` : ''}`
   return { mes: Cap(r.mes), vazios, dias: r.calendario, grupo: grupo.length, sozinho: sozinho.length, frase, aria }
 }
 

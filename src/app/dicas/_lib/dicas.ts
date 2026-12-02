@@ -4,6 +4,7 @@
 import * as S from '@/lib/selectors'
 import { addDias, diaBR, diaSemana, difDias, horaCurta, ms, DIAS_CURTOS, MESES_CURTOS } from '@/lib/economy'
 import type { DB, DicasAjustes, Person, Recipe, Routine, Tip } from '@/lib/types'
+import { art, deArt, dosNutris, fotoNutri, nomesNutris, nutri, osNutris } from '@/lib/pessoa'
 
 // ─────────────────────────── temas, filtros e padrão ───────────────────────────
 export const TEMAS_DICA = ['pos-treino', 'agua', 'treino-cedo', 'lanche-da-rua', 'marmita', 'sono'] as const
@@ -60,6 +61,7 @@ export const eleDisseAtual = (db: DB) => S.dicas(db).find((t) => t.formato === '
 export interface Autor {
   nome: string
   da: string // "da Ana", "do Roger", "do Roger e da Ana"
+  o: string // "a Ana", "o Roger", "o Roger e a Ana"
   foto: string
   fotos: string[]
   papel: string // "Nutricionista" / "Nutricionistas"
@@ -67,13 +69,11 @@ export interface Autor {
 }
 
 export function autorDe(db: DB, autorId: Tip['autorId'] | Recipe['autorId']): Autor {
-  const roger = S.pessoa(db, 'roger')
-  const ana = S.pessoa(db, 'ana')
-  if (autorId === 'ambos') return { nome: 'Roger e Ana', da: 'do Roger e da Ana', foto: ana?.foto ?? '/fotos/ana.jpg', fotos: [roger?.foto ?? '/fotos/av8.jpg', ana?.foto ?? '/fotos/ana.jpg'], papel: 'Nutricionistas', ids: ['roger', 'ana'] }
-  const p = autorId === 'roger' ? roger : ana
-  const nome = p?.nome ?? (autorId === 'roger' ? 'Roger' : 'Ana')
-  const foto = p?.foto ?? (autorId === 'roger' ? '/fotos/av8.jpg' : '/fotos/ana.jpg')
-  return { nome, da: autorId === 'roger' ? `do ${nome}` : `da ${nome}`, foto, fotos: [foto], papel: 'Nutricionista', ids: [autorId] }
+  // Roger e Ana são sempre os autores (identidade); o nome, a foto e o artigo vêm do estado
+  if (autorId === 'ambos') return { nome: nomesNutris(db), da: dosNutris(db), o: osNutris(db), foto: fotoNutri(db, 'ana'), fotos: [fotoNutri(db, 'roger'), fotoNutri(db, 'ana')], papel: 'Nutricionistas', ids: ['roger', 'ana'] }
+  const p = nutri(db, autorId)
+  const foto = fotoNutri(db, autorId)
+  return { nome: p.nome, da: `${deArt(p)} ${p.nome}`, o: `${art(p)} ${p.nome}`, foto, fotos: [foto], papel: 'Nutricionista', ids: [autorId] }
 }
 
 /** "Jú e Marcos", "Você, Jú e Marcos" (quem viu, quem fez). */

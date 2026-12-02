@@ -6,6 +6,7 @@ import { useDB } from '@/lib/store'
 import type { Tamanho, WidgetId } from '@/lib/types'
 import type { semanaAtual } from '@/lib/selectors'
 import { rotuloDia } from '../../_lib/inicio'
+import { gEu } from '@/lib/pessoa'
 
 export interface WProps {
   id: WidgetId
@@ -21,11 +22,13 @@ export const wattr = (p: WProps) => (p.preview ? {} : { 'data-w': p.id })
 
 /** dias da semana com check (grupo/sozinho), hoje tracejado e futuro pontilhado */
 export function DiasSemana({ dias, xs, size, label }: { dias: ReturnType<typeof semanaAtual>; xs?: boolean; size?: number; label?: boolean }) {
+  const { db } = useDB()
+  const so = gEu(db, 'sozinho', 'sozinha')
   if (xs) {
     return (
       <div className="c-g7" style={{ gap: 2 }} role="group" aria-label="Esta semana">
         {dias.map((d) => (
-          <div key={d.dia} className={`c-dayck xs ${cls(d)}`} role="img" aria-label={rotuloDia(d)} />
+          <div key={d.dia} className={`c-dayck xs ${cls(d)}`} role="img" aria-label={rotuloDia(d, so)} />
         ))}
       </div>
     )
@@ -35,7 +38,7 @@ export function DiasSemana({ dias, xs, size, label }: { dias: ReturnType<typeof 
       {dias.map((d) => (
         <div key={d.dia} className="c-col c-ctr" style={{ gap: 5 }}>
           {label !== false && <span className={d.ehHoje ? 'c-xs c-bb' : 'c-xs c-mute'}>{d.ehHoje ? 'hoje' : d.letra}</span>}
-          <div className={`c-dayck ${cls(d)}`} role="img" aria-label={rotuloDia(d)} style={size ? { width: size, height: size } : undefined}>
+          <div className={`c-dayck ${cls(d)}`} role="img" aria-label={rotuloDia(d, so)} style={size ? { width: size, height: size } : undefined}>
             {(d.tipo === 'grupo' || d.tipo === 'sozinho') && !size && <Icon name="check" size={16} strokeWidth={3.5} />}
           </div>
         </div>

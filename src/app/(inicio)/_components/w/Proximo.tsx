@@ -10,6 +10,7 @@ import * as S from '@/lib/selectors'
 import { rsvp } from '@/lib/economy'
 import { diaMesCurto, horaCurta } from '@/lib/economy'
 import type { RSVP } from '@/lib/types'
+import { deArt } from '@/lib/pessoa'
 import { FOTO_MODALIDADE, NOME_MODALIDADE, doGrupo, juntar, simular } from '../../_lib/inicio'
 import { LinhaChip, quebra, wattr, type WProps } from './comum'
 
@@ -169,7 +170,7 @@ export function Proximo(p: WProps) {
   }
 
   const foto = FOTO_MODALIDADE[s.modalidade]
-  const rotulo = convite && de && eu === null ? `Convite ${de.id === 'ana' ? 'da' : 'do'} ${de.nome}` : `Próximo treino${info.grupo ? ` ${doGrupo(info.grupo)}` : ''}`
+  const rotulo = convite && de && eu === null ? `Convite ${deArt(de)} ${de.nome}` : `Próximo treino${info.grupo ? ` ${doGrupo(info.grupo)}` : ''}`
   return (
     <section {...wattr(p)} className="c-card c-w" aria-label={eu === 'vou' ? 'Próximo treino marcado' : 'Próximo treino'}>
       <div className="c-wh">

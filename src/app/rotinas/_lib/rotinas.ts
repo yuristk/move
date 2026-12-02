@@ -4,6 +4,7 @@
 import * as S from '@/lib/selectors'
 import { addDias, diaBR, diaSemana, horaCurta, ms, DIAS_CURTOS } from '@/lib/economy'
 import type { Activity, DB, Modalidade, Person, Routine, RoutineTreino, Session } from '@/lib/types'
+import { art } from '@/lib/pessoa'
 
 // ─────────────────────────── dias da semana ───────────────────────────
 /** Os dias do plano na ordem da tela (Seg a Dom), com as siglas do seed ('seg', 'sab'...). */
@@ -234,7 +235,7 @@ export function deQuemEhASessao(db: DB, s: Session) {
     return g.nome.startsWith('Trio') ? 'do Trio' : `do grupo ${g.nome}`
   }
   const p = S.pessoa(db, s.criadorId)
-  return p ? `com ${p.id === 'ana' || p.nome.endsWith('a') ? 'a' : 'o'} ${p.nome}` : ''
+  return p ? `com ${art(p)} ${p.nome}` : ''
 }
 
 /** Nome da modalidade em minúsculo ("corrida", "caminhada"). */

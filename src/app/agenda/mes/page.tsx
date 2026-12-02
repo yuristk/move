@@ -16,6 +16,7 @@ import { useRsvp } from '@/app/grupos/_components/useRsvp'
 import { Emblema } from '@/app/grupos/_components/ui'
 import { dobroNoDia, itensDoDia, marcasDoDia, proximosItens, type ItemAgenda } from '../_lib/agenda'
 import { lembreteSalvo, salvarLembrete, tirarLembrete, ultimoLembrete } from '../_lib/lembrete'
+import { gEu } from '@/lib/pessoa'
 
 export default function AgendaMesPage() {
   return (
@@ -97,7 +98,7 @@ function AgendaMes() {
             const on = d === dia
             const ehHoje = d === hj
             const passado = d < hj
-            const desc = [mk.grupo && 'treino do grupo', mk.sozinho && 'treino sozinho', mk.evento && 'evento TB3', mk.dobro && 'fim de semana em dobro'].filter(Boolean).join(', ')
+            const desc = [mk.grupo && 'treino do grupo', mk.sozinho && `treino ${gEu(db, 'sozinho', 'sozinha')}`, mk.evento && 'evento TB3', mk.dobro && 'fim de semana em dobro'].filter(Boolean).join(', ')
             return (
               <button
                 key={d}
@@ -128,7 +129,7 @@ function AgendaMes() {
           </span>
           <span>
             <i className="c-dot s" />
-            sozinho
+            {gEu(db, 'sozinho', 'sozinha')}
           </span>
           <span>
             <i className="c-dot" style={{ background: 'transparent', boxShadow: 'inset 0 0 0 2px var(--c-text)' }} />
@@ -239,7 +240,8 @@ function ItemCard({ it }: { it: ItemAgenda }) {
   const vao = s
     ? quemVai(db, s.id).map((p) => p.id)
     : e
-      ? [...e.anfitrioes, ...e.inscritosIds.filter((id) => !e.anfitrioes.includes(id) && id !== db.meId)]
+      ? // quem está com o celular não aparece na lista de quem vai (na conta do Roger e da Ana, eles são anfitriões)
+        [...e.anfitrioes.filter((id) => id !== db.meId), ...e.inscritosIds.filter((id) => !e.anfitrioes.includes(id) && id !== db.meId)]
       : []
   const amigosVao = vao.filter((id) => S.pessoa(db, id)?.amigo || e?.anfitrioes.includes(id))
 
@@ -288,7 +290,7 @@ function ItemCard({ it }: { it: ItemAgenda }) {
     toast(<>Lembrete ligado: {l.quando.map((q) => (q === 'vespera' ? 'na véspera às 20h' : q === '2h' ? '2 horas antes' : q === '1h' ? '1 hora antes' : '30 min antes')).join(' e ')}</>)
   }
 
-  const tipoTag = e ? (e.tipo === 'encontro' ? 'Encontro TB3' : e.tipo === 'aula-aberta' ? 'Aula aberta' : e.tipo === 'roda' ? 'Roda de conversa' : 'Aulão') : it.grupo ? it.grupo.nome : it.sozinho ? 'Sozinho' : 'Com amigos'
+  const tipoTag = e ? (e.tipo === 'encontro' ? 'Encontro TB3' : e.tipo === 'aula-aberta' ? 'Aula aberta' : e.tipo === 'roda' ? 'Roda de conversa' : 'Aulão') : it.grupo ? it.grupo.nome : it.sozinho ? gEu(db, 'Sozinho', 'Sozinha') : 'Com amigos'
   return (
     <section className={`c-card${it.meu === 'vou' && !passou ? ' hi' : ''}`} aria-label={`${it.titulo}, ${horaCurta(it.inicio)}`} style={{ gap: 10 }}>
       <div className="c-row" style={{ gap: 12, alignItems: 'flex-start' }}>

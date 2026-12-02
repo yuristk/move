@@ -11,6 +11,7 @@ import { addDias, answerInvite, diaBR, diaSemana, fmtNum, horaCurta, markNotific
 import type { Notification, Reward } from '@/lib/types'
 import { Avatar, Icon, XPTag, useModoJogo, useToast, type IconName } from '@/components'
 import { aspas, conviteDoAviso, destino, fizTreinoDaSessao, horarioSilencio, nomeCurtoPremio, partesNome, quando, quandoDia, QuandoDia, resumoPremio, sessaoAoVivo, sessaoDoAviso, silenciado, silenciarTipo, surpresaDoAviso, TIPO_AJUSTE } from '../_lib/avisos'
+import { art, deArt, dosNutris, gEu, nomesNutris } from '@/lib/pessoa'
 
 const DIAS_CAP = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado']
 const NUM = (px: number): CSSProperties => ({ fontSize: `calc(${px}px * var(--c-dz) * var(--c-fs))` })
@@ -218,7 +219,6 @@ export function CartaoSessao({ n, aberto, onAjuste, destaque }: AvisoProps) {
   const todos = [...s.participantes.map((p) => ({ person: p.person, presente: p.presente, status: p.status, statusTipo: p.statusTipo })), ...(s.eu ? [{ person: S.me(db), presente: s.eu.presente, status: null as string | null, statusTipo: null as string | null }] : [])]
   const presentes = todos.filter((p) => p.presente).length
   const indo = todos.find((p) => p.statusTipo === 'indo' && !p.presente)
-  const art = (nome: string) => (['Ana', 'Jú', 'Duda', 'Bia'].includes(nome) ? 'a' : 'o')
   const tag = vivo ? 'Ao vivo' : s.session.status === 'encerrada' || fiz ? 'Encerrada' : 'Marcada'
   return (
     <section className={`c-card ph${destaque ? ' hi' : ''}`} aria-label={`${vivo ? 'Ao vivo agora' : tag}: ${n.titulo}${s.grupo ? ` do ${s.grupo.nome}` : ''}, ${s.session.titulo.toLowerCase()}`} style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
@@ -291,7 +291,7 @@ export function CartaoSessao({ n, aberto, onAjuste, destaque }: AvisoProps) {
             Localização só na sessão
           </span>
         )}
-        {!vivo && criador && <span className="c-xs c-mute">Aberta por {art(criador.nome)} {criador.nome}</span>}
+        {!vivo && criador && <span className="c-xs c-mute">Aberta por {art(criador)} {criador.nome}</span>}
       </div>
       {aberto && <PainelAjuste n={n} style={{ margin: '0 12px 12px' }} />}
     </section>
@@ -314,10 +314,10 @@ export function CartaoConviteTreino({ n, aberto, onAjuste }: AvisoProps) {
   const mod = { corrida: 'Corrida', caminhada: 'Caminhada', academia: 'Academia', natacao: 'Natação', funcional: 'Funcional', 'em-casa': 'Em casa' }[s.session.modalidade]
   const responder = (sim: boolean) => {
     update((d) => void answerInvite(d, inv.id, sim))
-    toast(sim ? <>Presença confirmada: <b>{mod}, {s.quando.replace(/^em /, 'daqui ')}</b></> : <>Avisamos {['Ana', 'Jú', 'Duda', 'Bia'].includes(de.nome) ? 'a' : 'o'} {de.nome} que não dá</>, { action: { label: 'Ver agenda', onClick: () => router.push(R.agenda) } })
+    toast(sim ? <>Presença confirmada: <b>{mod}, {s.quando.replace(/^em /, 'daqui ')}</b></> : <>Avisamos {art(de)} {de.nome} que não dá</>, { action: { label: 'Ver agenda', onClick: () => router.push(R.agenda) } })
   }
   return (
-    <section className="c-card" aria-label={`Convite ${['Ana', 'Jú', 'Duda', 'Bia'].includes(de.nome) ? 'da' : 'do'} ${de.nome} pra ${mod.toLowerCase()}, ${s.quando.toLowerCase()}`}>
+    <section className="c-card" aria-label={`Convite ${deArt(de)} ${de.nome} pra ${mod.toLowerCase()}, ${s.quando.toLowerCase()}`}>
       <BotaoAjuste n={n} aberto={aberto} onAjuste={onAjuste} style={{ position: 'absolute', top: 6, right: 4 }} />
       <div className="c-row" style={{ gap: 12, alignItems: 'flex-start' }}>
         <Avatar person={de} size="m" ring="grupo" />
@@ -437,7 +437,7 @@ export function CartaoDesafio({ n, aberto, onAjuste }: AvisoProps) {
   const fimDia = DIAS_CAP[diaSemana(ch.fim)].toLowerCase()
   const titulo = fechou ? `Desafio fechado: ${ch.meta}/${ch.meta} cada` : faltam === 0 ? `Você fez ${ch.meta}/${ch.meta}` : `Falta ${faltam} ${faltam === 1 ? 'treino' : 'treinos'} pro ${ch.meta}/${ch.meta}`
   const sub = fechou ? `${g?.nome ?? 'Grupo'} · todo mundo fechou` : faltam === 0 ? `Desafio do ${g?.nome ?? 'grupo'} · falta o grupo` : `Desafio do ${g?.nome ?? 'grupo'} · até ${fimDia}`
-  const stepsAria = dias.length ? `${dias.map((d) => `${d.sigla === 'seg' ? 'segunda' : d.sigla === 'ter' ? 'terça' : d.sigla === 'qua' ? 'quarta' : d.sigla === 'qui' ? 'quinta' : d.sigla === 'sex' ? 'sexta' : d.sigla === 'sáb' ? 'sábado' : 'domingo'} ${d.emGrupo ? 'em grupo' : 'sozinho'}`).join(', ')}${faltam ? `, falta ${faltam}` : ''}` : `${meus} de ${ch.meta} treinos`
+  const stepsAria = dias.length ? `${dias.map((d) => `${d.sigla === 'seg' ? 'segunda' : d.sigla === 'ter' ? 'terça' : d.sigla === 'qua' ? 'quarta' : d.sigla === 'qui' ? 'quinta' : d.sigla === 'sex' ? 'sexta' : d.sigla === 'sáb' ? 'sábado' : 'domingo'} ${d.emGrupo ? 'em grupo' : gEu(db, 'sozinho', 'sozinha')}`).join(', ')}${faltam ? `, falta ${faltam}` : ''}` : `${meus} de ${ch.meta} treinos`
   return (
     <section className="c-card" aria-label={`Lembrete do desafio do ${g?.nome ?? 'grupo'}: ${meus} de ${ch.meta} treinos${fechou ? ', fechado' : `, até ${fimDia}`}`} style={{ gap: 10 }}>
       <BotaoAjuste n={n} aberto={aberto} onAjuste={onAjuste} style={{ position: 'absolute', top: 6, right: 4 }} />
@@ -650,7 +650,8 @@ function conteudoLinha(db: ReturnType<typeof useDB>['db'], n0: Notification, com
     case 'dica': {
       const tip = n.refs.tipId ? db.tips.find((t) => t.id === n.refs.tipId) : null
       const autor = tip ? (tip.autorId === 'ambos' ? null : S.pessoa(db, tip.autorId)) : null
-      const quem = tip ? (tip.autorId === 'ambos' ? 'Roger e Ana' : autor?.nome ?? '') : ''
+      const quem = tip ? (tip.autorId === 'ambos' ? nomesNutris(db) : autor?.nome ?? '') : ''
+      const doQuem = tip ? (tip.autorId === 'ambos' ? dosNutris(db) : autor ? `${deArt(autor)} ${autor.nome}` : '') : ''
       return {
         ico: (
           <span style={{ position: 'relative', flex: 'none', width: 44, height: 44 }}>
@@ -662,7 +663,7 @@ function conteudoLinha(db: ReturnType<typeof useDB>['db'], n0: Notification, com
         titulo: n.titulo,
         sub: <span className="c-xs c-mute">{quem ? `${quem} · ` : ''}{quandoDia(db, n.em)} · orientação geral, não substitui consulta.</span>,
         tag: null,
-        aria: `Dica nova ${quem ? `${quem === 'Ana' ? 'da' : 'do'} ${quem}` : ''}, ${quandoDia(db, n.em)}: ${n.titulo.replace('Dica nova: ', '')}. Ler a dica`,
+        aria: `Dica nova ${doQuem}, ${quandoDia(db, n.em)}: ${n.titulo.replace('Dica nova: ', '')}. Ler a dica`,
       }
     }
     case 'reacao': {

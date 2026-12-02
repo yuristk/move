@@ -12,6 +12,7 @@ import { applyMoment } from '@/lib/demo'
 import { seedDB } from '@/data/seed'
 import { DIAS_CURTOS, MESES_CURTOS, diaBR, diaSemana, fmtKm, fmtNum, fmtRitmo, fmtTempo, horaCurta, levelForXP, levelProgress, passLevel, sendBoa } from '@/lib/economy'
 import type { Activity, DB, Group, Modalidade, Person, Reward, XPTipo } from '@/lib/types'
+import { art } from '@/lib/pessoa'
 
 // ───────────────────────────── nomes e textos ─────────────────────────────
 export const MODALIDADE_NOME: Record<Modalidade, string> = {
@@ -56,11 +57,10 @@ export function nomeDoNivel(n: number) {
   const l = passLevel(n)
   return entreAspas(l.gratis.nome) ?? titulo(l.gratis.rotulo ?? l.gratis.nome ?? `Nível ${n}`)
 }
-/** "Ana" → "a Ana"; "Roger" → "o Roger"; "você" → "você". */
+/** "a Ana", "o Roger" (pelo gênero da pessoa, src/lib/pessoa.ts); "você" → "você". */
 export function comArtigo(p: Person | { id: string; nome: string }, meId: string) {
   if (p.id === meId) return 'você'
-  const fem = ['ana', 'ju', 'duda', 'bia', 'carla', 'patricia', 'renata', 'luciana'].includes(p.id) || /a$/.test(p.nome)
-  return `${fem ? 'a' : 'o'} ${p.nome}`
+  return `${art(p)} ${p.nome}`
 }
 /** "do Trio das 6h", "da Caminhada com a Jú" (o artigo segue a 1ª palavra do nome do grupo). */
 export function deGrupo(nome: string) {

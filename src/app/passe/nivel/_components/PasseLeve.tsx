@@ -11,6 +11,8 @@ import { AvatarStack, Screen, TopBar } from '@/components'
 import { emTreinos, linhaTemporada, MARCOS_REAIS, premioDe, projecaoAte, proximoEncontro, diaLongo, horaSimples, rotuloCurto, semanaDoPremio, semQuebra, faltamTreinos, unsTreinos, type PremioVista } from '../_lib/passe'
 import { Ic, StickerIcon } from './art'
 import { EsperandoGrid, ProntosAbrir, SessaoAgora } from './pecas'
+import { deArt, doNutri, nutri } from '@/lib/pessoa'
+import { gEu } from '@/lib/pessoa'
 
 const FOTO_MARCO: Record<number, [string, string]> = {
   15: ['/fotos/movimento.jpg', '50% 62%'],
@@ -224,7 +226,7 @@ export function PasseLeve() {
                   No seu ritmo, uns {proj.porSemana} {proj.porSemana === 1 ? 'treino' : 'treinos'} por semana, você chega lá por volta de <b style={{ color: 'var(--c-text)' }}>{diaMesCurto(proj.data)}</b>.
                 </>
               ) : (
-                <>Cada treino conta, sozinho ou com o grupo. Os 6 primeiros contam em dobro.</>
+                <>{`Cada treino conta, ${gEu(db, 'sozinho', 'sozinha')} ou com o grupo. Os 6 primeiros contam em dobro.`}</>
               )}
             </p>
             <ul className="c-row c-wrap" aria-label={`O que o marco ${alvo === 50 ? 'Fechei a T1' : nomeMarcoLeve(gAlvo)} dá: ${tags.map((t) => t.texto).join('; ')}`} style={{ gap: 6, margin: 0, padding: 0, listStyle: 'none' }}>
@@ -259,7 +261,7 @@ export function PasseLeve() {
           <AvatarStack people={anfitrioes} size="xs" ring="grupo" style={{ paddingTop: 1 }} />
           <p className="c-xs c-mute c-f1">
             {rotuloCurto(db, { nivel: retirar.nivel, faixa: retirar.faixa, tipo: retirar.tipo, refs: retirar.refs, nome: retirar.nome, reward: retirar }).split(' ')[0]}:{' '}
-            {enc ? `${diaLongo(enc.inicio)}, ${horaSimples(enc.inicio)}, ` : ''}no encontro do <b style={{ color: 'var(--c-text)' }}>Roger e da Ana</b> ou num parceiro. Leve documento com foto.
+            {enc ? `${diaLongo(enc.inicio)}, ${horaSimples(enc.inicio)}, ` : ''}{`no encontro ${deArt(nutri(db, 'roger'))} `}<b style={{ color: 'var(--c-text)' }}>{`${nutri(db, 'roger').nome} e ${doNutri(db, 'ana')}`}</b> ou num parceiro. Leve documento com foto.
           </p>
         </div>
       )}

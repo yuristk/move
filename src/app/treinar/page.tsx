@@ -16,6 +16,7 @@ import { QRSala } from './ao-vivo/_components/QRSala'
 import { SheetAparece, SheetConvidar, SheetQuemVe, SheetStatus, SheetVoz, abrirWhatsApp, textoConvite } from './ao-vivo/_components/SalaSheets'
 import { NOME_MOD, aceitarConvite, artigo, doNome, apareceParaTodos, apelidoDoGrupo, chegarNaSala, codigoBonito, comecarSessao, lugaresPara, maisTardeHoje, noLugar, participante, quemNaSala, salaAtual } from './ao-vivo/_lib/sala'
 import { lerCorrida } from './ao-vivo/_lib/corrida'
+import { g, gEu } from '@/lib/pessoa'
 
 const MODS: Modalidade[] = ['caminhada', 'corrida', 'academia', 'natacao']
 
@@ -347,7 +348,7 @@ function SalaAberta({ s }: { s: Session }) {
         </div>
         <div ref={grade} className="c-g4" style={{ gap: 4, alignItems: 'start', rowGap: 12 }}>
           {lista.map((x) => {
-            const sub = x.eu ? subEu : x.presente ? (chegouAgora.includes(x.person.id) ? 'entrou agora' : (x.status ?? 'pronto')) : x.convidado ? 'convidado' : (x.status ?? 'confirmou')
+            const sub = x.eu ? subEu : x.presente ? (chegouAgora.includes(x.person.id) ? 'entrou agora' : (x.status ?? g(x.person, 'pronto', 'pronta'))) : x.convidado ? g(x.person, 'convidado', 'convidada') : (x.status ?? 'confirmou')
             const destaque = !x.eu && x.presente && chegouAgora.includes(x.person.id)
             const corpo = (
               <>
@@ -572,7 +573,7 @@ function SalaAberta({ s }: { s: Session }) {
           <div className="c-row c-ctr c-wrap" style={{ gap: '0 6px', marginTop: -4 }}>
             <span className="c-sm c-mute">Prefere ir só?</span>
             <Link className="c-lk" href={`${R.aoVivo}?sozinho=1&mod=${s.modalidade}`}>
-              Treinar sozinho
+              {`Treinar ${gEu(db, 'sozinho', 'sozinha')}`}
             </Link>
             {!zen && (sozinhoPrev.total > 0 || temDesafio) && (
               <span className="c-sm c-mute">
@@ -759,7 +760,7 @@ function SalaNova() {
         <div className="c-row c-ctr c-wrap" style={{ gap: '0 6px', marginTop: -4 }}>
           <span className="c-sm c-mute">Prefere ir só?</span>
           <Link className="c-lk" href={mod === 'academia' ? R.academia : mod === 'natacao' ? R.natacao : `${R.aoVivo}?sozinho=1&mod=${mod}`}>
-            Treinar sozinho
+            {`Treinar ${gEu(db, 'sozinho', 'sozinha')}`}
           </Link>
           {completo && sozinhoPrev.total > 0 && <span className="c-sm c-mute">· +{sozinhoPrev.total}</span>}
         </div>

@@ -6,13 +6,14 @@ import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useState, type CSSProperties, type ReactNode } from 'react'
 import { PALETAS, Screen, ScreenSkeleton, TEMAS, useModoJogo, useToast } from '@/components'
-import { useDB } from '@/lib/store'
+import { useConta, useDB } from '@/lib/store'
 import { R } from '@/lib/routes'
 import * as S from '@/lib/selectors'
 import { XP, diaBR, setWeeklyGoal, temPremium } from '@/lib/economy'
 import type { DB, NotificacoesAjustes, PrivacidadeAjustes } from '@/lib/types'
 import { amigosNoApp, baixarJSON, diaMes, diaPorExtenso, juntar, meusDados, quemVeMeusGrupos, unidadeDe } from '@/app/perfil/_lib/perfil'
 import { ApagarSheet, CancelarPremiumSheet, ContaSheet, SilencioSheet, TermosSheet, textoSilencio } from './_components/Folhas'
+import { deArt, dosNutris, nomesNutris } from '@/lib/pessoa'
 
 const Check = () => (
   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round">
@@ -118,6 +119,7 @@ const ICO = {
 
 export default function Config() {
   const { db, update, ready } = useDB()
+  const { sair, sessao } = useConta()
   const router = useRouter()
   const toast = useToast()
   const modo = useModoJogo()
@@ -187,7 +189,7 @@ export default function Config() {
     { k: 'sessao', titulo: 'Sessão aberta', sub: 'por um amigo', label: 'Sessão aberta por um amigo, pra entrar na hora' },
     { k: 'desafio', titulo: 'Desafio', sub: des ? (des.fechou ? 'fechado essa semana' : des.faltam ? `falta${des.faltam > 1 ? 'm' : ''} ${des.faltam} ${des.faltam === 1 ? 'treino' : 'treinos'}` : 'sua parte feita') : 'do seu grupo', label: `Lembrete do desafio${g ? ` do ${g.nome}` : ' do grupo'}` },
     { k: 'surpresa', titulo: 'Treino surpresa', sub: '1 por semana', label: 'Treino surpresa do grupo: no máximo 1 por semana, registro com foto até 23h59, nunca entre 22h e 6h nem, no calor, entre 10h e 16h' },
-    { k: 'dicas', titulo: 'Dicas novas', sub: 'Ana e Roger', label: 'Dicas novas da Ana e do Roger, depois do treino' },
+    { k: 'dicas', titulo: 'Dicas novas', sub: nomesNutris(db, ['ana', 'roger']), label: `Dicas novas ${dosNutris(db, false, ['ana', 'roger'])}, depois do treino` },
     { k: 'resumo', titulo: 'Resumo', sub: 'todo domingo', label: 'Resumo da semana, todo domingo, com o grupo' },
   ]
   const MAIS: { k: keyof NotificacoesAjustes; titulo: string; sub: string; label: string; so?: 'passe' }[] = [
@@ -245,7 +247,7 @@ export default function Config() {
             Privacidade e ajustes
           </span>
           <button type="button" onClick={() => setFolha('conta')} aria-label="Editar sua conta" style={{ position: 'relative', flex: 'none', display: 'flex', padding: 0, border: 0, background: 'none', cursor: 'pointer', minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' }}>
-            <img className="c-av m" src={me.foto} alt={`Foto ${me.nome === 'Yuri' ? 'do' : 'de'} ${me.nome}`} style={{ borderColor: '#FFFFFF' }} />
+            <img className="c-av m" src={me.foto} alt={`Foto ${deArt(me)} ${me.nome}`} style={{ borderColor: '#FFFFFF' }} />
             <span aria-hidden="true" style={{ position: 'absolute', right: -5, bottom: -4, width: 24, height: 24, borderRadius: '50%', background: 'var(--c-sel)', color: 'var(--c-sel-ink)', border: '2px solid #FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" />
@@ -870,15 +872,16 @@ export default function Config() {
         type="button"
         className="c-btn ln in"
         style={{ marginTop: 2, gap: 8 }}
-        onClick={() => {
-          toast('Você saiu. Seus dados continuam neste aparelho.')
-          router.push(R.boas)
+        onClick={async () => {
+          await sair()
+          router.replace('/acesso')
         }}
+        aria-label={sessao && sessao.conta !== 'visitante' ? `Sair da conta de ${sessao.nome}` : 'Sair do modo visitante'}
       >
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l-5-5 5-5M5 12h11" />
         </svg>
-        Sair da conta
+        {sessao && sessao.conta !== 'visitante' ? 'Sair da conta' : 'Sair do modo visitante'}
       </button>
       <p className="c-xs c-mute" style={{ textAlign: 'center', marginTop: -6, marginBottom: 8 }}>
         TB3 Move Junto · só maiores de 18

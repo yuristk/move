@@ -14,7 +14,8 @@ Regras que valem para toda tela:
 
 - **Nunca calcule XP, nível ou prêmio na tela.** A economia é o único lugar com essas regras.
 - **Nunca use `new Date()` para a data do app.** O relógio é `db.clock`, e os seletores já escondem o que está no futuro (posts, avisos, dicas, reações).
-- **O estado é um objeto só (`DB`)**, salvo no aparelho. Quando o Supabase está configurado, ele também é salvo na tabela `viewer_state`.
+- **O estado é um objeto só (`DB`)**, salvo no aparelho. Cada conta (Yuri, Roger, Ana) tem o seu estado; o visitante tem o do aparelho. Quando o Supabase está configurado, o estado das contas fica na tabela `estados` (e o do visitante, na `viewer_state`). Veja "Contas".
+- **Quem está com o celular é `db.meId`**, nunca o id `'yuri'` fixo. Nome, foto e gênero vêm de `db.people`; artigo e concordância, de `src/lib/pessoa.ts` (`oNome`, `doNome`, `proNome`, `g(p, 'sozinho', 'sozinha')`, `gEu(db, ...)`).
 
 ```ts
 import { useDB, useMe } from '@/lib/store'
@@ -72,9 +73,9 @@ update((d) => {
 
 Funções do painel `/demo`:
 
-- `applyMoment(draft, id)` vai para a frente ou volta. Para voltar, recomeça do seed e mantém o visual escolhido.
+- `applyMoment(draft, id)` vai para a frente ou volta. Para voltar, recomeça do mundo da conta e mantém o visual escolhido e a identidade das contas. Nas contas do Roger e da Ana, os passos rodam no mundo do Yuri e o estado volta trocado (veja "Contas").
 - `setPremium(draft, on, plano?)` faz a compra simulada ou o estorno.
-- `MOMENTS` traz título, quando, descrição e a rota que deve ser aberta.
+- `MOMENTS` traz título, quando, descrição e a rota que deve ser aberta; `momentosDe(db)` dá as descrições com os nomes do mundo da conta ("Yuri já chegou na praça" na conta do Roger).
 
 Teste: `npm run check:economy` confere 99 números do Anexo A e das telas.
 
@@ -573,38 +574,116 @@ Todas as ações recebem o `draft`. As regras são as do RECOMPENSAS, seções 3
   - `answerInvite(d, inviteId, aceitar)`, `createGroup`, `createChallenge` (só selo no mural, sem XP) e `postToWall`.
 - Conteúdo e primeiro uso: `readTip`, `addWater` e `completeOnboarding(d, {...})`.
 
+## Contas: Yuri, Roger e Ana
+
+Cada sócio tem o seu acesso (tela `/acesso`, usuário e senha de teste) e vê o app completo com **ele no centro**.
+Quem não tem conta usa "Só olhar, sem conta" (visitante): o mundo do Yuri salvo só no aparelho, como sempre foi.
+Sem sessão, qualquer rota leva para `/acesso?volta=<rota>` (`src/components/Portao.tsx`); a sessão fica no aparelho
+até "Sair" (`/config` ou `/demo`).
+
+**O mundo de cada conta** (`src/data/mundo.ts`):
+
+- `mundoDe(conta, persona)`: na persona ativa (`'yuri'`), é o seed do Yuri com os **papéis trocados** entre o Yuri e a conta (`trocar(db, 'yuri', conta)`) no estado inteiro: ids em valores e em chaves (`db.meId` vira a conta), ids compostos (`post-a-yuri-1125` ↔ `post-a-ana-1125`), selfies. O Roger da conta do Roger tem os 6.620 XP, o histórico, os prêmios, as missões e os ajustes; o Yuri vira o colega do Trio no lugar dele (8.240 XP, "cheguei na praça").
+- **Identidade segue a pessoa real** (o id): `nome`, `sobrenome`, `apelido`, `foto`, `capa`, `bio`, `bairro`, `cidade`, `nascimento`, `crn`, `socio`, `genero` e o `papel` de nutricionista. O resto da `Person` (xp, modalidades, meta, vitrine, status...) é atividade e segue o papel.
+- Dados básicos das três contas no seed: nome, foto, capa, bio, bairro, cidade, modalidades, meta e nascimento (Yuri 14/03/1996, Roger 21/08/1989, Ana 09/05/1992: todos 18+); Roger e Ana com CRN, sócios e nutricionistas que treinam como colegas.
+- **Nome editado nos textos.** Os textos livres do estado que citam uma conta pelo nome (avisos, posts, recados, legendas, comentários) passam a usar o nome atual quando ele muda (`renomearNosTextos`): ao aplicar o perfil de um colega, ao salvar o próprio perfil, ao montar um mundo (`preservarIdentidades`) e depois dos passos de um momento (`nomesAtuaisNosTextos`). Não mexe em ids, caminhos de foto nem no que a pessoa escreveu no perfil (bio, bairro). Os textos fixos das telas usam os ajudantes de `src/lib/pessoa.ts` (`nomesNutris`, `semNutris`, `doUmNutri`...). Nos textos, o nome de uma pessoa é sempre o `nome` do perfil (`nomeCurto`); o apelido ("Como te chamam") fica pro "Fala, ..." de quem está com o celular.
+- O que é do Roger e da Ana **como nutricionistas** não troca: autores de dicas e receitas, `eleDisse`, voz do treino (`settings.telaTreino.voz`, `session.vozAviso`), `settings.dicas.deQuem`, anfitriões dos eventos.
+- Os textos do seed que citam os dois trocam os nomes com artigo e contração (`trocarNomes`: "do Yuri" ↔ "da Ana", "o Yuri" ↔ "a Ana", "pro" ↔ "pra", "ao" ↔ "à"). Os casos que pedem concordância ficam em `SOB_MEDIDA` ("Caminhada sozinho/sozinha", "Tamo junto, parceiro/parceira!", "Mega 2 · domingo, 7h, com o Roger"). O conteúdo que fala com quem lê concorda com quem está com o celular (`ajustarLeitor`: "você chega cansado/cansada").
+- `papel`: `'nutricionista'` para quem tem CRN (mesmo com o celular na mão), `'usuario'` só para `db.meId`, `'amigo'` para quem era usuário (`normalizarPapeis`).
+- `trocar` é a própria inversa. Os momentos do `/demo` levam o estado da conta ao mundo do Yuri, rodam os passos de `momentos.ts` e voltam (`noMundoDoYuri`); `momentosDe(db)` dá as descrições com os nomes do mundo da conta.
+- A persona `'iniciante'` (Léo) é o mesmo mundo do Léo em todas as contas, com o estado separado por conta.
+- `db.meta.conta` diz a conta (ausente no visitante).
+
+**Perfis.** O perfil público de cada conta (`Perfil`: nome, sobrenome, apelido, foto, capa, bio, bairro, cidade, gênero)
+vai sozinho para os colegas: `persist` publica quando a identidade de quem está com o celular muda (no aparelho em
+`tb3-perfis` e, com Supabase, pela função `salvar_perfil`). Ao abrir e ao voltar o foco pro app (no máximo a cada 15 s),
+o store lê os perfis e aplica nos colegas (`aplicarPerfis`). "Recomeçar", trocar de momento e de persona mantêm a
+identidade das contas (`preservarIdentidades`). Trocar de momento mantém também o perfil editado e a personalização de
+quem está com o celular (`preservarPerfil(..., 'momento')`: modalidades, meta e meta da próxima semana, quem vê a
+vitrine, privacidade, números e extras da vitrine, título, moldura e figurinhas quando já são da pessoa naquele
+momento, tela de treino, cronômetro, avisos, sons, dicas, feed, lembrete, resumo do treino); "Recomeçar" mantém só o
+perfil (`'reiniciar'`: modalidades, meta, quem vê a vitrine e privacidade) e volta o visual ao começo.
+Num mundo recém-montado (nada salvo no aparelho), o perfil que a própria conta publicou também vale pra ela.
+
+**Senhas.** Nunca em texto no repositório. `scripts/gen-contas.mjs` lê as senhas de variáveis de ambiente e grava só
+hashes: PBKDF2-SHA256 com sal por conta em `src/data/contas.ts` (o app confere no aparelho, com `crypto.subtle`, quando
+não há Supabase; fora de contexto seguro, como `http://<ip>:3000`, com `src/lib/pbkdf2.ts`, em JavaScript) e bcrypt
+(pgcrypto) em `supabase/contas.bcrypt.json`, que o `gen:sql` põe na tabela `contas`. As contas são de teste: os hashes
+PBKDF2 vão no JavaScript público (precisam ir, pro modo sem banco) e as senhas no formato palavra-número dão pra
+quebrar offline; sem Supabase, quem mexe no localStorage do aparelho entra em qualquer conta. Não reaproveite as senhas.
+
+**Onde fica salvo** (`src/lib/persist.ts`):
+
+| Quem | No aparelho (localStorage) | Com Supabase |
+|---|---|---|
+| sessão | `tb3-sessao` (`{ conta, token, nome, offline? }`) | tabela `sessoes` (token) |
+| conta, por persona | `tb3-estado:<conta>:<persona>` + `tb3-sync:<conta>:<persona>` (`remotoEm`, `pendente`); a última persona em `tb3-conta:<conta>` | tabela `estados` (conta + persona), só pelas funções |
+| perfis | `tb3-perfis`, `tb3-perfil-pub:<conta>` (`{ h: hash, pendente }`) | tabela `perfis` (leitura pública) + `salvar_perfil` |
+| visitante | `tb3-demo` | `viewer_state` |
+| fotos (data URL) | `tb3-img:<hash>`, uma vez só pra todos os estados e perfis | dentro do estado e do perfil |
+| treino ao vivo, player da rotina, rascunho da surpresa | `tb3:ao-vivo:v1@<conta ou visitante>` e parecidos (`chaveDaSessao`) | — |
+
+- **Formato no aparelho.** O do visitante (`tb3-demo`) continua em JSON puro, como sempre foi (as ferramentas de medição semeiam e leem essa chave). Os das contas ficam comprimidos: `gz2|<SEED_VERSION>|<fotos>|<gzip + base64>` (uns 90 mil caracteres em vez de 700 mil); `js2|...|<json>` quando o navegador não tem `CompressionStream` ou na gravação de emergência ao esconder a página (volta a ser comprimido 2 s depois, se a página continuar). As fotos grandes ficam em `tb3-img:<hash>` e o estado guarda `tb3img:<hash>`. O formato antigo (JSON puro, `gz1|`) ainda abre. Com as 3 contas, as 2 personas de cada uma e o visitante, com foto e capa, dá ~1,3 milhão de caracteres (o navegador aceita ~5 milhões).
+- **Falta de espaço.** `gravar` só abre espaço com o que dá pra recuperar: fotos sem uso, estados de outro `SEED_VERSION`, estados de outras contas que já estão no banco (Supabase ligado, sem pendência; a próxima abertura pega do banco) e, por último, o do visitante. O estado de uma conta que só existe no aparelho nunca sai pra caber outro.
+- **Na memória.** O estado mais novo de cada chave fica em memória (`memo`); a gravação no aparelho é em segundo plano. `update` calcula o estado novo na hora (um `sair()` ou `flush()` logo depois já vê a mudança). O efeito de gravar só grava o estado da sessão que o renderizou, e `persist(db, sessao)` confere `db.meta.conta` com a sessão: um mundo nunca vai pra chave de outra sessão (nem pro visitante).
+
+- O aparelho manda primeiro: a tela abre com a cópia do aparelho (ou o mundo da conta) e o banco chega em segundo plano; vale quando mudou em outro aparelho (`atualizado` diferente do `remotoEm`) e não há nada pendente aqui. A cópia do aparelho e o `remotoEm` só mudam quando a tela aceita o estado do banco (`chegouDoBanco`). Na entrada pelo `/acesso`, o app espera até 4 s pelo banco antes de abrir (sem token, não espera). Ao voltar pro app (foco ou aba visível, no máximo a cada 4 s), relê o banco do mesmo jeito.
+- Gravação no banco ~1,5 s depois da última mudança, na hora ao esconder a página (`visibilitychange`/`pagehide`), ao sair, trocar de conta ou de persona, e de novo quando a rede volta. Uma gravação de cada vez, cada uma com tempo limite (`salvar_estado` 20 s; o fetch do cliente corta em 25 s) e cortada ao trocar de sessão ou quando a rede volta: um pedido pendurado não prende a fila. Se falhar, a cópia do aparelho fica `pendente` e é mandada depois (5 s, 10 s, 20 s... até 1 min, e na próxima abertura). O pendente é por conta e persona: trocar de conta ou de persona com um envio no ar não marca nada como enviado sem ter ido.
+- **Conflito.** `salvar_estado` recebe `base` (o `remotoEm` da cópia). Se o banco tem uma versão mais nova (outro aparelho gravou depois) ou o aparelho nunca viu a versão do banco (mundo recém-montado), o banco não grava e devolve `{ conflito: true }`: o app abre o estado do banco e o perfil publicado volta a ser o desse estado. Uma cópia velha nunca passa por cima de uma nova. Limite conhecido: o que foi feito num aparelho novo enquanto o banco estava fora do ar, com a conta já tendo estado no banco, perde pro banco.
+- Token que não vale mais (`28000 sessao invalida`, ou `22P02` de um token que nem é uuid): o app volta pro `/acesso` com "Sua sessão terminou. Entre de novo." O estado da conta continua no aparelho (pendente, sobe na próxima entrada).
+- Sem as funções no banco (setup antigo, 404) ou com a chave recusada, a senha é conferida no aparelho e a conta fica só no aparelho. Banco fora do ar ou sem responder em 8 s na hora de entrar: confere no aparelho e entra "sem banco" (`sessao.offline`, o `/demo` avisa); o que mudar fica pendente e, enquanto a página estiver aberta, o app tenta o banco de novo a cada 20 s (e quando a rede volta) com a senha que ficou só na memória; com o token, sobe o pendente. Depois de recarregar, sobe ao sair e entrar de novo.
+- Fechar a aba menos de 1,5 s depois de mexer: o navegador corta o envio (o estado tem ~480 KB, acima do limite de 64 KB do `keepalive`). A mudança fica pendente no aparelho e sobe quando o app abrir de novo nele.
+- Ferramentas de medição (Playwright: varredura, botoes, comparar, fidelidade) entram como visitante sozinhas; para testar o `/acesso` no Playwright, grave antes `localStorage['tb3-testar-acesso'] = '1'`.
+
+Atalho de teste: `window.__tb3.entrar(usuario, senha)`, `window.__tb3.visitante()`, `window.__tb3.sair()` e `window.__tb3.sessao`.
+
 ## Supabase (opcional)
 
-**Configuração.** Defina `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY` (na Vercel e no `.env.local`).
+**Configuração.** Defina `NEXT_PUBLIC_SUPABASE_URL` e a chave pública em `NEXT_PUBLIC_SUPABASE_ANON_KEY` ou `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (na Vercel e no `.env.local`).
 
-**Gerar o SQL.** Rode `npm run gen:sql`. Ele gera `supabase/setup.sql`, que tem:
+**Gerar o SQL.** Rode `npm run gen:sql`. Ele gera `supabase/setup.sql` (pra colar no SQL Editor) e a migração `supabase/migrations/20261202160000_tb3_inicial.sql` (o mesmo conteúdo, sem `begin`/`commit`), e cria o `supabase/config.toml` mínimo (`project_id = "move"`) se ele não existir. Os dois arquivos têm:
 
 - uma tabela por coleção, em snake_case: `people`, `group_members`, `xp_events`...;
 - as colunas `persona` e `_ordem` em toda tabela;
 - `objetos`, com settings, inventory, health e homeLayouts;
 - `meta`, com a versão do seed, `me_id` e `clock`;
-- `viewer_state`, com o estado de cada aparelho.
+- `viewer_state`, com o estado de cada aparelho (visitante);
+- as contas: `contas` (id, usuario único, senha_hash bcrypt, criado), `sessoes` (token uuid, conta, criado, ultimo_uso), `estados` (conta, persona, seed_version, data jsonb, atualizado; chave conta + persona), `perfis` (conta, nome, sobrenome, apelido, foto, capa, bio, bairro, cidade, genero, atualizado) e `tentativas` (senhas erradas por usuário);
+- as funções `entrar(usuario, senha)` → `{ token, conta, nome }` ou null, `sair(token)`, `carregar_estado(token, persona)` → `{ seed_version, data, atualizado }` ou null, `salvar_estado(token, persona, seed_version, data, base)` → `{ atualizado }` ou `{ conflito: true, atualizado }` e `salvar_perfil(token, perfil jsonb)`. Todas `security definer` com `set search_path = public, pg_temp`, `execute` para `anon` e `authenticated`; o ajudante `_conta_da_sessao` não é executável por eles. pgcrypto no schema `extensions` (`extensions.crypt`). A migração apaga a versão antiga de `salvar_estado` (sem `base`); o app ainda grava sem `base` num banco que só tem a antiga.
+- `entrar`: usuário que não existe leva o mesmo tempo (um bcrypt à toa); depois de 20 senhas erradas em 10 minutos, o usuário fica bloqueado uns minutos (erro "muitas tentativas"; o `/acesso` avisa). Sessões vencem depois de 60 dias sem uso.
+- `salvar_perfil`: campo ausente fica como está, campo vazio apaga (foto, capa, bairro, cidade). Foto e capa só como caminho `/fotos/...` ou data URL JPEG/PNG/WebP com base64 inteiro (nada depois), até 400 mil (foto) e 600 mil (capa) caracteres; fora disso, erro `22023` e nada é gravado (o app não fica tentando de novo).
+- `viewer_state` tem um limite de ~3 MB por linha e de 80 caracteres no `viewer_id`.
 
 As tabelas têm RLS ligado:
 
 - as de conteúdo são só leitura para `anon`;
-- a `viewer_state` aceita leitura, criação e atualização para `anon`.
+- a `viewer_state` aceita leitura, criação e atualização para `anon`;
+- `contas`, `sessoes` e `estados` não têm policy nem grant para `anon`/`authenticated` (só as funções chegam nelas); `perfis` só tem leitura pública.
 
-**Instalar.** Cole o arquivo no SQL Editor de um projeto novo e rode. O arquivo também pode rodar de novo, porque recria o seed e mantém a `viewer_state`.
+**Instalar.** Um destes:
 
-O SQL foi testado num Postgres 16 local:
+- integração do Supabase com o GitHub (Project Settings → Integrations → GitHub, Working directory `.`, "Deploy to production" na branch `main`): cada push na main aplica as migrações **novas** de `supabase/migrations` (uma que já rodou nunca roda de novo, mesmo mudando o arquivo);
+- ou cole o `supabase/setup.sql` no SQL Editor e rode.
 
-- rodou duas vezes seguidas sem erro;
-- os dados das tabelas voltam iguais ao seed em código, nas duas personas.
+Por isso o `gen:sql` nunca reescreve uma migração que já existe: se o conteúdo mudou, cria outra (`<data UTC>_tb3_seed_v<SEED_VERSION>.sql`) com o conteúdo inteiro; um banco novo roda todas em ordem e chega no mesmo lugar. `npm run gen:sql -- --reescrever-inicial` regrava a inicial (só antes de ela ir pro GitHub).
+
+Os dois podem rodar de novo e um depois do outro: recriam o seed e mantêm a `viewer_state` e as contas (`create ... if not exists`, `on conflict do nothing` nas contas, `create or replace` nas funções).
+
+O SQL foi testado num Postgres 16 local, com os papéis `anon`, `authenticated` e `service_role` e o schema `extensions` como no Supabase:
+
+- a migração rodou duas vezes seguidas, depois o `setup.sql` por cima e a migração de novo, sem erro; e por cima da migração antiga (seed 2, `salvar_estado` sem `base`);
+- os dados das tabelas voltam iguais ao seed em código, nas duas personas;
+- como `anon`: entrar com senha certa (devolve token) e errada (null), salvar e carregar estado (e persona inválida recusada), conflito com `base` velha ou ausente, salvar perfil e ler `perfis`, foto inválida/grande/svg recusada (`22023`), apagar bairro e capa, token inválido recusado (`28000`; texto que não é uuid, `22P02`), `sair` invalida o token, limite de tentativas, limite de tamanho da `viewer_state`; `select` em `contas`, `sessoes`, `estados` e `tentativas`, escrita em `perfis` e o ajudante dão "permission denied".
 
 **Como o app usa** (`src/lib/persist.ts`):
 
-- `loadInitial` lê primeiro o estado salvo do aparelho na `viewer_state`. O `viewer_id` fica em cookie e no localStorage.
-- Se não houver estado salvo, monta o seed a partir das tabelas.
-- Se a versão não bater ou qualquer busca falhar, usa o seed em código.
-- `persist` grava no localStorage em 150 ms e faz upsert no Supabase em 1,5 s.
+- Contas: veja "Contas" acima (tabela `estados` pelas funções, perfis pela tabela `perfis`).
+- Visitante: `loadInitial` abre a cópia do aparelho (ou o seed em código) sem esperar a rede; em segundo plano, `buscarRemoto` lê a `viewer_state` deste aparelho (o `viewer_id` fica em cookie e no localStorage) e, sem estado salvo, monta o seed a partir das tabelas. Se a versão não bater ou qualquer busca falhar, fica o seed em código.
+- `persist` grava no localStorage em 150 ms e no Supabase em 1,5 s (só o que mudou depois de abrir).
 
-**Mudou o seed?** Suba `SEED_VERSION` em `src/data/seed.ts`, rode `npm run gen:sql` e rode o novo `setup.sql`. Os aparelhos com versão antiga recomeçam do seed novo.
+**Mudou o seed?** Suba `SEED_VERSION` em `src/data/seed.ts`, rode `npm run gen:sql` (cria a migração nova) e suba pro GitHub, ou cole o novo `setup.sql`. Os aparelhos e os estados do banco com versão antiga recomeçam do seed novo (o aparelho apaga os estados de outra versão ao abrir).
+
+**Versão 3 do seed** (contas): o campo `genero` em todas as pessoas, as bios do Roger e da Ana, o nascimento do Roger (21/08/1989) e da Ana (09/05/1992). Sobe a versão pra que um banco com o seed 2 (o `setup.sql` antigo) não mostre o seed velho ao visitante.
 
 **Versão 2 do seed** (integração com os desenhos):
 
@@ -624,7 +703,9 @@ O SQL foi testado num Postgres 16 local:
 | `passe.ts` | gerado de `docs/passe.json` por `npm run gen:passe` |
 | `catalogo.ts` | temporadas, figurinhas, temas, paletas, ícones, títulos, molduras, widgets, layouts, cartões, patentes, tabela de XP |
 | `conteudo.ts` | lugares, profissionais, eventos, dicas, receitas, rotinas |
-| `pessoas.ts` | pessoas (Yuri, Roger, Ana, Jú, Duda, Marcos, Lucas, Bia e mais 15 da Baixada), Léo, grupos, membros, convites |
+| `pessoas.ts` | pessoas (Yuri, Roger, Ana, Jú, Duda, Marcos, Lucas, Bia e mais 15 da Baixada, cada uma com `genero`; Roger e Ana com `crn` e `socio`), Léo, grupos, membros, convites |
+| `mundo.ts` | `mundoDe(conta, persona)`, `trocar`, identidade e perfis das contas (veja "Contas") |
+| `contas.ts` | gerado por `scripts/gen-contas.mjs`: as 3 contas de teste com o hash PBKDF2 da senha |
 | `treinos.ts` | sessões, participantes e treinos até sáb 05h50 (rotas na Baixada), posts, reações, comentários, mural |
 | `viewer.ts` | histórico de XP do Yuri, prêmios, missões, inventário, cupons, avisos, ajustes; o estado do Léo |
 | `momentos.ts` | os passos dos momentos da demo, só com funções da economia |

@@ -8,6 +8,7 @@ import * as S from '@/lib/selectors'
 import { horaCurta, setPresenceStatus } from '@/lib/economy'
 import { artigo, codigoBonito, convidar, doNome, noLugar } from '../_lib/sala'
 import { falar } from '../_lib/voz'
+import { fotoNutri, g, nutri } from '@/lib/pessoa'
 
 /** Texto do convite (WhatsApp e compartilhar). */
 export function textoConvite(s: Session, origin: string, meNome: string) {
@@ -100,7 +101,7 @@ export function SheetConvidar({ open, onClose, s, origin }: { open: boolean; onC
           const dentro = naSessao.has(p.id) && !convidados.has(p.id)
           const ja = convidados.has(p.id)
           const part = db.sessionParticipants.find((x) => x.sessionId === s.id && x.personId === p.id)
-          const sub = part?.presente ? 'já tá na sala' : part?.rsvp === 'vou' ? 'confirmou' : ja ? 'convidado agora' : grupo && db.groupMembers.some((m) => m.grupoId === grupo.id && m.personId === p.id) ? doNome(grupo.nome) : `${p.bairro}, ${p.cidade}`
+          const sub = part?.presente ? 'já tá na sala' : part?.rsvp === 'vou' ? 'confirmou' : ja ? `${g(p, 'convidado', 'convidada')} agora` : grupo && db.groupMembers.some((m) => m.grupoId === grupo.id && m.personId === p.id) ? doNome(grupo.nome) : `${p.bairro}, ${p.cidade}`
           return (
             <div className="c-li" role="listitem" key={p.id}>
               <img className="c-av" src={p.foto} alt="" />
@@ -112,7 +113,7 @@ export function SheetConvidar({ open, onClose, s, origin }: { open: boolean; onC
                 type="button"
                 className={ja || dentro ? 'c-btn sec sm' : 'c-btn sm'}
                 aria-disabled={ja || dentro}
-                aria-label={ja ? `${p.nome} já foi convidado` : dentro ? `${p.nome} já está na sala` : `Convidar ${p.nome}`}
+                aria-label={ja ? `${p.nome} já foi ${g(p, 'convidado', 'convidada')}` : dentro ? `${p.nome} já está na sala` : `Convidar ${p.nome}`}
                 onClick={() => {
                   if (ja || dentro) return
                   update((d) => convidar(d, s.id, p.id))
@@ -186,8 +187,8 @@ export function SheetVoz({ open, onClose, s }: { open: boolean; onClose: () => v
   const freq = db.settings.telaTreino.frequenciaVoz
   const vol = db.settings.telaTreino.volume
   const ops: { id: Session['vozAviso']; t: string; foto?: string }[] = [
-    { id: 'ana', t: 'Ana', foto: S.pessoa(db, 'ana')?.foto },
-    { id: 'roger', t: 'Roger', foto: S.pessoa(db, 'roger')?.foto },
+    { id: 'ana', t: nutri(db, 'ana').nome, foto: fotoNutri(db, 'ana') },
+    { id: 'roger', t: nutri(db, 'roger').nome, foto: fotoNutri(db, 'roger') },
     { id: 'nenhuma', t: 'Sem voz' },
   ]
   const exemplo = `${freq === '500m' ? 'Quinhentos metros' : 'Um quilômetro'} juntos. Tempo: 6 minutos e 12 segundos.`
@@ -332,7 +333,7 @@ export function SheetStatus({ open, onClose, s }: { open: boolean; onClose: () =
   const ops: { t: string; tipo: PresencaStatusTipo }[] = [
     { t: `cheguei ${lugar}`, tipo: 'cheguei' },
     { t: 'tô indo', tipo: 'indo' },
-    { t: 'pronto', tipo: 'pronto' },
+    { t: g(S.me(db), 'pronto', 'pronta'), tipo: 'pronto' },
     { t: 'e aí, bora?', tipo: 'eai' },
   ]
   return (

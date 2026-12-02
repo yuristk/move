@@ -42,6 +42,7 @@ import {
 } from './_lib/dicas'
 import { BuscaSheet } from './_components/BuscaSheet'
 import { DicaLinha, ReceitaLinha } from './_components/Linhas'
+import { doNutri, dosNutris, fotoNutri, nutri, osNutris } from '@/lib/pessoa'
 
 const POS_FOTO: Record<string, string> = { '/fotos/acai.jpg': '50% 40%', '/fotos/prato4.jpg': '45% 40%', '/fotos/omelete.jpg': '55% 45%', '/fotos/prato1.jpg': '50% 45%', '/fotos/casal.jpg': '50% 18%' }
 /** Miniatura das rotinas na lista (a foto que mostra o começo de cada uma). */
@@ -93,11 +94,11 @@ function Dicas() {
     setVerTodas(false)
   }, [filtro])
 
-  const roger = S.pessoa(db, 'roger')
-  const ana = S.pessoa(db, 'ana')
+  const roger = nutri(db, 'roger')
+  const ana = nutri(db, 'ana')
   const novas = S.dicasNovasHoje(db)
   const autoresNovas = new Set(novas.flatMap((t) => (t.autorId === 'ambos' ? ['roger', 'ana'] : [t.autorId])))
-  const deQuemNovas = autoresNovas.has('roger') && autoresNovas.has('ana') ? 'do Roger e da Ana' : autoresNovas.has('roger') ? 'do Roger' : 'da Ana'
+  const deQuemNovas = autoresNovas.has('roger') && autoresNovas.has('ana') ? dosNutris(db) : autoresNovas.has('roger') ? doNutri(db, 'roger') : doNutri(db, 'ana')
 
   const destaque = filtro === 'receitas' ? null : destaqueDoFiltro(db, filtro)
   const eleDisse = eleDisseAtual(db)
@@ -135,7 +136,7 @@ function Dicas() {
         </button>
       </div>
       {filtro === 'receitas' ? (
-        <section className="c-list" aria-label="Receitas do Roger e da Ana">
+        <section className="c-list" aria-label={`Receitas ${dosNutris(db)}`}>
           {rapidas.map((r) => (
             <ReceitaLinha key={r.id} r={r} />
           ))}
@@ -153,7 +154,7 @@ function Dicas() {
         </section>
       ) : (
         <p className="c-sm c-mute" style={{ padding: '0 4px' }}>
-          {filtro === 'pra-voce' ? 'Nada novo pros seus temas agora. Põe mais um tema aqui embaixo.' : 'Ainda não tem dica desse tema. O Roger e a Ana soltam uma nova a cada treino.'}
+          {filtro === 'pra-voce' ? 'Nada novo pros seus temas agora. Põe mais um tema aqui embaixo.' : `Ainda não tem dica desse tema. ${osNutris(db, true)} soltam uma nova a cada treino.`}
         </p>
       )}
     </div>
@@ -199,9 +200,9 @@ function Dicas() {
       <div className="c-row" style={{ gap: 12 }}>
         <span className="c-stk" style={{ flex: 'none' }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="c-av m" src={roger?.foto ?? '/fotos/av8.jpg'} alt="Roger, nutricionista" />
+          <img className="c-av m" src={fotoNutri(db, 'roger')} alt={`${roger.nome}, nutricionista`} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="c-av m" src={ana?.foto ?? '/fotos/ana.jpg'} alt="Ana, nutricionista" />
+          <img className="c-av m" src={fotoNutri(db, 'ana')} alt={`${ana.nome}, nutricionista`} />
         </span>
         <div className="c-col c-f1">
           <span className="c-xs">
@@ -213,7 +214,7 @@ function Dicas() {
                 <span className="c-mute">{deQuemNovas} hoje</span>
               </>
             ) : (
-              <span className="c-mute">Do Roger e da Ana, nutricionistas</span>
+              <span className="c-mute">{`${dosNutris(db, true)}, nutricionistas`}</span>
             )}
           </span>
           <h1 className="c-d c-h1">Dicas</h1>
@@ -267,17 +268,17 @@ function Dicas() {
           </h2>
           <div className="c-row" style={{ alignItems: 'flex-end', gap: 8, paddingRight: 16 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="c-av s" src={roger?.foto ?? '/fotos/av8.jpg'} alt="Roger" style={{ borderColor: 'var(--c-inv-line)' }} />
+            <img className="c-av s" src={fotoNutri(db, 'roger')} alt={roger.nome} style={{ borderColor: 'var(--c-inv-line)' }} />
             <p className="c-f1" style={{ padding: '8px 12px 9px', borderRadius: '16px 16px 16px 5px', background: 'color-mix(in srgb, var(--c-inv-text) 7%, transparent)', lineHeight: 1.38 }}>
-              <b>Roger:</b> {minuscula(eleDisse.eleDisse.roger)}
+              <b>{roger.nome}:</b> {minuscula(eleDisse.eleDisse.roger)}
             </p>
           </div>
           <div className="c-row" style={{ alignItems: 'flex-end', gap: 8, paddingLeft: 16 }}>
             <p className="c-f1" style={{ padding: '8px 12px 9px', borderRadius: '16px 16px 5px 16px', background: 'color-mix(in srgb, var(--c-inv-text) 11%, transparent)', lineHeight: 1.38 }}>
-              <b>Ana:</b> {minuscula(eleDisse.eleDisse.ana)}
+              <b>{ana.nome}:</b> {minuscula(eleDisse.eleDisse.ana)}
             </p>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="c-av s" src={ana?.foto ?? '/fotos/ana.jpg'} alt="Ana" style={{ borderColor: 'var(--c-inv-line)' }} />
+            <img className="c-av s" src={fotoNutri(db, 'ana')} alt={ana.nome} style={{ borderColor: 'var(--c-inv-line)' }} />
           </div>
           <div className="c-row c-sb" style={{ gap: 8, marginBottom: -12 }}>
             <span className="c-mute c-xs">{eleDisse.aviso}</span>

@@ -8,6 +8,7 @@ import { horaCurta, ms } from '@/lib/economy'
 import { IconeLinha, SvgBone, SvgCheck, SvgEstrela } from '@/app/premium/_components/arte'
 import { dataCurta, detalhePremio, diaSemanaCurto, nomeModalidade, nomePremio, quandoEvento } from '@/app/premium/_lib/premio'
 import { fotoDoPremio, tipoResgate, treinosDaTrava } from '../_lib/resgate'
+import { gEu } from '@/lib/pessoa'
 
 /** Pulseira de silicone com TB3 MOVE JUNTO em baixo-relevo, sobre a foto escurecida. Dourada: cores do escopo t-brasa. */
 function PulseiraGrande({ dourada }: { dourada: boolean }) {
@@ -234,7 +235,7 @@ export function Ingresso({ db, r, coupon, nivel, atras, onAmpliar }: IngressoPro
           </div>
           {trava && r.travaTreinos ? (
             <div className="c-row" style={{ gap: 10 }}>
-              <div className="c-steps c-f1" role="img" aria-label={`${feitos} de ${r.travaTreinos} treinos fora de casa: ${trava.filter(Boolean).length} em grupo e ${trava.filter((g) => !g).length} sozinho`} style={{ gap: 4 }}>
+              <div className="c-steps c-f1" role="img" aria-label={`${feitos} de ${r.travaTreinos} treinos fora de casa: ${trava.filter(Boolean).length} em grupo e ${trava.filter((g) => !g).length} ${gEu(db, 'sozinho', 'sozinha')}`} style={{ gap: 4 }}>
                 {Array.from({ length: r.travaTreinos }, (_, i) => (
                   <i key={i} className={i >= feitos ? 'nx' : trava[i] ? undefined : 's'} />
                 ))}

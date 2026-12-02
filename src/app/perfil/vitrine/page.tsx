@@ -16,7 +16,8 @@ import { Moldura } from '../_components/Moldura'
 import { VitrinePreview } from '../_components/VitrinePreview'
 import { Grudada } from '../_components/Grudada'
 import { AlbumSheet } from '../_components/Folhas'
-import { CAPAS, amigosNoApp, partesDist, vitrineDe, juntar, lerFoto, nomeDaCapa, quemVeMeusGrupos, rascunhoDe, vitrinePadrao, type VitrineRascunho } from '../_lib/perfil'
+import { CAPAS, amigosNoApp, partesDist, vitrineDe, juntar, nomeDaCapa, quemVeMeusGrupos, rascunhoDe, vitrinePadrao, type VitrineRascunho } from '../_lib/perfil'
+import { fotoDeCapa } from '@/lib/foto'
 
 const fs = (px: number): CSSProperties => ({ fontSize: `calc(${px}px * var(--c-dz) * var(--c-fs))` })
 const Check = ({ s = 12, w = 3.6 }: { s?: number; w?: number }) => (
@@ -47,6 +48,9 @@ export default function Vitrine() {
   const [premiumVer, setPremiumVer] = useState<FrameItem | null>(null)
   const [aviso, setAviso] = useState<'' | 'figs' | 'nums'>('')
   const foto = useRef<HTMLInputElement>(null)
+  const camera = useRef<HTMLInputElement>(null)
+  const [origemCapa, setOrigemCapa] = useState(false)
+  const [lendoCapa, setLendoCapa] = useState(false)
   const bioSnap = useRef<VitrineRascunho | null>(null)
   const previa = useRef<HTMLElement>(null)
 
@@ -100,12 +104,20 @@ export default function Vitrine() {
   const capas = [...CAPAS.map((c) => c.src), ...(CAPAS.some((c) => c.src === r.capa) ? [] : [r.capa]), ...(CAPAS.some((c) => c.src === base.capa) || base.capa === r.capa ? [] : [base.capa])]
   async function escolherFoto(f: File | undefined) {
     if (!f) return
+    setLendoCapa(true)
     try {
-      const url = await lerFoto(f)
+      const url = await fotoDeCapa(f)
       mudar((x) => ({ ...x, capa: url }))
     } catch {
       toast('Não deu pra usar essa foto. Tenta outra.')
+    } finally {
+      setLendoCapa(false)
     }
+  }
+  // a capa vem do celular ou da câmera, como a foto do perfil (Ajustes > Editar perfil)
+  const abrirOrigem = (qual: 'celular' | 'camera') => {
+    setOrigemCapa(false)
+    ;(qual === 'camera' ? camera : foto).current?.click()
   }
 
   // ─── molduras: só as ganhas; as Premium já alcançadas aparecem com cadeado (sem Premium)
@@ -275,8 +287,10 @@ export default function Vitrine() {
         })}
         <button
           type="button"
-          aria-label="Capa: escolher uma foto do celular"
-          onClick={() => foto.current?.click()}
+          aria-label="Capa: usar uma foto do celular ou da câmera"
+          aria-haspopup="dialog"
+          aria-busy={lendoCapa}
+          onClick={() => setOrigemCapa(true)}
           style={{ aspectRatio: '1', padding: 0, borderRadius: 'var(--c-r2)', border: '1.5px dashed var(--c-line2)', background: 'transparent', color: 'var(--c-text)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 3 }}
         >
           <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -292,6 +306,17 @@ export default function Vitrine() {
           ref={foto}
           type="file"
           accept="image/*"
+          hidden
+          onChange={(e) => {
+            void escolherFoto(e.target.files?.[0])
+            e.target.value = ''
+          }}
+        />
+        <input
+          ref={camera}
+          type="file"
+          accept="image/*"
+          capture="environment"
           hidden
           onChange={(e) => {
             void escolherFoto(e.target.files?.[0])
@@ -677,6 +702,19 @@ export default function Vitrine() {
         </p>
       </div>
 
+      <Sheet open={origemCapa} onClose={() => setOrigemCapa(false)} eyebrow="Capa do perfil" title="Usar uma foto">
+        <div className="c-col" style={{ gap: 10 }}>
+          <p className="c-sm c-mute">A gente deixa a foto leve (até 1080 px de largura) pra caber no seu perfil.</p>
+          <div className="c-g2" style={{ gap: 8 }}>
+            <button type="button" className="c-btn sec in" onClick={() => abrirOrigem('celular')}>
+              Do celular
+            </button>
+            <button type="button" className="c-btn sec in" onClick={() => abrirOrigem('camera')}>
+              Câmera
+            </button>
+          </div>
+        </div>
+      </Sheet>
       <Sheet open={tela} onClose={() => setTela(false)} eyebrow={r.quemVeVitrine === 'eu' ? 'Só você vê' : 'Assim o grupo vê'} title="Sua vitrine" footer={<button type="button" className="c-btn sec in" onClick={() => setTela(false)}>Voltar a editar</button>}>
         <section className="c-card hi ph" aria-label="Vitrine em tela cheia" style={{ padding: 0 }}>
           <VitrinePreview r={r} grande />

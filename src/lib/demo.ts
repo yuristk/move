@@ -1,8 +1,10 @@
 // Painel de demonstração: pular entre os momentos da história do Yuri e ligar/desligar o Premium.
 // Tudo é feito com as funções da economia (src/data/momentos.ts), nunca com números soltos.
+// Nas contas do Roger e da Ana, a história é a mesma com a pessoa da conta no centro: o estado vai ao mundo
+// do Yuri, roda os passos e volta (src/data/mundo.ts). A identidade e o perfil editado das contas ficam.
 import type { DB } from './types'
-import { seedDB } from '@/data/seed'
 import { passosDepois, passosDomingo, passosFim } from '@/data/momentos'
+import { ehConta, mundoDe, noMundoDoYuri, nomesAtuaisNosTextos, preservarIdentidades, preservarPerfil, textoDaConta } from '@/data/mundo'
 import { buyPremium, cancelPremium, temPremium } from './economy'
 
 export type MomentId = 'antes' | 'depois' | 'domingo' | 'fim'
@@ -27,17 +29,22 @@ const PASSOS: Record<Exclude<MomentId, 'antes'>, (d: DB) => unknown> = { depois:
 
 /**
  * Leva o estado até o momento pedido. Pra frente, roda só os passos que faltam;
- * pra trás (ou vindo da persona iniciante), recomeça do seed do Yuri e roda até lá.
- * O visual escolhido (tema, paleta, modo, texto, densidade) é mantido.
+ * pra trás (ou vindo da persona iniciante), recomeça do mundo da conta e roda até lá.
+ * Ficam: a identidade das contas, o perfil editado e a personalização de quem está com o celular (modalidades,
+ * meta, quem vê a vitrine, moldura, figurinhas, tela de treino, avisos...) e o visual (tema, paleta, modo...).
  */
 export function applyMoment(draft: DB, id: MomentId) {
+  const conta = ehConta(draft.meta?.conta) ? draft.meta.conta : null
   const atual = (draft.meta?.momento ?? 'antes') as MomentId
   let i = ORDEM.indexOf(atual)
   const alvo = ORDEM.indexOf(id)
   if (draft.persona !== 'yuri' || i < 0 || alvo <= i) {
     const visual = { ...draft.settings }
     const premium = draft.persona === 'yuri' && !!temPremium(draft)
-    const novo = seedDB('yuri')
+    const antes = JSON.parse(JSON.stringify({ meId: draft.meId, people: draft.people, settings: draft.settings })) as Pick<DB, 'meId' | 'people' | 'settings'>
+    const novo = mundoDe(conta, 'yuri')
+    preservarIdentidades(antes, novo)
+    preservarPerfil(antes, novo, 'momento')
     for (const k of Object.keys(draft)) if (!(k in novo)) delete (draft as Record<string, unknown>)[k]
     Object.assign(draft, novo)
     if (draft.persona === 'yuri') {
@@ -49,9 +56,22 @@ export function applyMoment(draft: DB, id: MomentId) {
     if (premium) setPremium(draft, true)
     i = 0
   }
-  for (let k = i + 1; k <= alvo; k++) PASSOS[ORDEM[k] as Exclude<MomentId, 'antes'>](draft)
+  if (alvo > i) {
+    const passos = (d: DB) => {
+      for (let k = i + 1; k <= alvo; k++) PASSOS[ORDEM[k] as Exclude<MomentId, 'antes'>](d)
+    }
+    if (conta && conta !== 'yuri') {
+      // o estado da conta vai ao mundo do Yuri, roda os passos e volta
+      const plano = JSON.parse(JSON.stringify(draft)) as DB
+      const volta = noMundoDoYuri(plano, conta, passos)
+      for (const k of Object.keys(draft)) if (!(k in volta)) delete (draft as Record<string, unknown>)[k]
+      Object.assign(draft, volta)
+    } else passos(draft)
+  }
+  // os passos escrevem avisos com os nomes do seed: ficam com o nome atual (perfil editado)
+  nomesAtuaisNosTextos(draft)
   draft.meta.momento = id
-  return MOMENTS[alvo]
+  return momentosDe(draft)[alvo]
 }
 
 /** Liga (compra simulada do Passe da Temporada) ou desliga (estorno) o Premium. */
@@ -61,6 +81,14 @@ export function setPremium(draft: DB, on: boolean, plano: 'passe' | 'anual' | 'd
   return null
 }
 
+/** Os momentos com os nomes do mundo de quem está usando ("Roger já chegou na praça" vira "Yuri já chegou..." na conta do Roger). */
+export function momentosDe(db: Pick<DB, 'people' | 'meta'>): Moment[] {
+  const conta = ehConta(db.meta?.conta) ? db.meta.conta : null
+  if (!conta || conta === 'yuri') return MOMENTS
+  return MOMENTS.map((m) => ({ ...m, descricao: textoDaConta(m.descricao, db, conta) }))
+}
+
 export function momentoAtual(db: DB): Moment {
-  return MOMENTS.find((m) => m.id === db.meta?.momento) ?? MOMENTS[0]
+  const lista = momentosDe(db)
+  return lista.find((m) => m.id === db.meta?.momento) ?? lista[0]
 }

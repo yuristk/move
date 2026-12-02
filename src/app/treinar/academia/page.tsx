@@ -13,9 +13,10 @@ import { camposAcademia, type CampoAcademia } from '@/app/personalizar/tela-trei
 import { useTreinoVivo, type Ctx } from './_lib/useTreino'
 import { agoraSim, addRecado, apelido, falaTempo, partesTempo, uma, xpDoTreino, type Junto } from './_lib/treino'
 import { calar, falar, reduzirFoto, vibrar } from './_lib/aparelho'
-import { TITULO_FOCO, pro } from './_lib/texto'
+import { TITULO_FOCO, oa, pro } from './_lib/texto'
 import { Acabou, Cedo, Check, IcoGrupo } from './_components/comum'
 import { SheetEncerrar } from './_components/SheetEncerrar'
+import { doNutri, ele, gEu } from '@/lib/pessoa'
 
 export default function Page() {
   return (
@@ -222,7 +223,7 @@ function Academia() {
             </h1>
             <span className="c-row c-sm c-b" style={{ gap: 6, marginLeft: 'auto', minWidth: 0, textAlign: 'right' }}>
               <IcoGrupo />
-              <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{sessao?.grupoId && nomeGrupo ? nomeGrupo : aqui.length > 1 ? 'Juntos' : 'Sozinho'}</span>
+              <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{sessao?.grupoId && nomeGrupo ? nomeGrupo : aqui.length > 1 ? 'Juntos' : gEu(db, 'Sozinho', 'Sozinha')}</span>
             </span>
           </div>
 
@@ -308,7 +309,7 @@ function Academia() {
         {sistema && (
           <p role="status" className="c-row c-sm" style={{ flex: 'none', gap: 8, padding: '8px 12px', borderRadius: 'var(--c-r2)', background: 'var(--c-card2)', border: 'var(--c-bw) solid var(--c-line)' }}>
             <i className="c-dot live" style={{ width: 8, height: 8, flex: 'none' }} />
-            <span>{sistema.deId === 'ana' || sistema.deId === 'roger' ? `Voz ${sistema.deId === 'ana' ? 'da Ana' : 'do Roger'}: ${sistema.texto}` : sistema.texto}</span>
+            <span>{sistema.deId === 'ana' || sistema.deId === 'roger' ? `Voz ${doNutri(db, sistema.deId)}: ${sistema.texto}` : sistema.texto}</span>
           </p>
         )}
 
@@ -364,9 +365,9 @@ function Academia() {
             {praChamar ? (
               <>
                 <span className="c-sm c-f1">
-                  Manda um toque {pro(praChamar.person.nome).split(' ')[0]} <b>{praChamar.person.nome}</b>: {/(a|ú)$/i.test(praChamar.person.nome) ? 'ela' : 'ele'} vê que {aqui.length > 1 ? 'vocês tão' : 'você tá'} aqui.
+                  Manda um toque {pro(praChamar.person).split(' ')[0]} <b>{praChamar.person.nome}</b>: {ele(praChamar.person)} vê que {aqui.length > 1 ? 'vocês tão' : 'você tá'} aqui.
                 </span>
-                <button type="button" className="c-btn sec sm in" aria-label={`Chamar ${praChamar.person.nome.match(/(a|ú)$/i) ? 'a' : 'o'} ${praChamar.person.nome} pro treino`} style={{ padding: '0 14px', gap: 7 }} onClick={() => v.chamarPessoa(praChamar.person.id)}>
+                <button type="button" className="c-btn sec sm in" aria-label={`Chamar ${oa(praChamar.person)} pro treino`} style={{ padding: '0 14px', gap: 7 }} onClick={() => v.chamarPessoa(praChamar.person.id)}>
                   <IcoSino />
                   Chamar
                 </button>
@@ -381,7 +382,7 @@ function Academia() {
               </span>
             ) : (
               <>
-                <span className="c-sm c-f1">Treinando sozinho. Quer chamar alguém? Abre uma sala com QR.</span>
+                <span className="c-sm c-f1">{`Treinando ${gEu(db, 'sozinho', 'sozinha')}. Quer chamar alguém? Abre uma sala com QR.`}</span>
                 <Link className="c-btn sec sm in" href={R.treinar} style={{ padding: '0 14px' }}>
                   Abrir sala
                 </Link>

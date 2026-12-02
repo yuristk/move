@@ -17,6 +17,7 @@ import { Marca } from '@/app/dicas/_components/Marca'
 import { MandarSheet, doGrupo } from '@/app/dicas/_components/MandarSheet'
 import { useSalvar } from '@/app/dicas/_components/Linhas'
 import { alternarMarcado, ehMedida, limparMarcados, marcados, partesDoPasso, premioCurto, quantidade } from '../_lib/receita'
+import { dosNutris } from '@/lib/pessoa'
 
 const BTN_FOTO: CSSProperties = { height: 44, flex: 'none', whiteSpace: 'nowrap', padding: '0 13px 0 11px', borderRadius: 22, background: 'rgba(0, 0, 0, .46)', border: '1px solid rgba(255, 255, 255, .26)', display: 'flex', alignItems: 'center', gap: 6, color: '#FFFFFF', font: '600 calc(14px * var(--c-fs))/1 var(--c-font)', cursor: 'pointer' }
 const POS_CAPA: Record<string, string> = { '/fotos/omelete.jpg': '62% 36%' }
@@ -663,6 +664,7 @@ function FotoPratoSheet({ r, open, onClose }: { r: Recipe; open: boolean; onClos
 }
 
 function NaoAchou() {
+  const { db } = useDB()
   return (
     <Screen nav={false}>
       <div className="c-row" style={{ gap: 8, minHeight: 44 }}>
@@ -673,7 +675,7 @@ function NaoAchou() {
         </Link>
       </div>
       <h1 className="c-d c-h1">Essa receita não tá aqui</h1>
-      <p className="c-mute">As receitas do Roger e da Ana estão todas em Dicas.</p>
+      <p className="c-mute">{`As receitas ${dosNutris(db)} estão todas em Dicas.`}</p>
       <Link className="c-btn" href={`${R.dicas}?filtro=receitas`}>
         Ver as receitas
       </Link>

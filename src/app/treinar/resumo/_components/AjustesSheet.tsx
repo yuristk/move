@@ -6,6 +6,7 @@ import { Sheet } from '@/components'
 import { useDB } from '@/lib/store'
 import { R } from '@/lib/routes'
 import { BLOCOS, NUMEROS, RESUMO_PADRAO, ajustesResumo, type AjustesResumo, type NumeroResumo } from '../_lib/ajustes'
+import { doUmNutri } from '@/lib/pessoa'
 
 const NOME_MODO = { completo: 'Completo', leve: 'Leve', zen: 'Zen' } as const
 
@@ -65,7 +66,7 @@ export function AjustesSheet({ open, onClose, disponiveis }: { open: boolean; on
             <div key={b.id} className="c-li" style={{ cursor: 'default', minHeight: 56 }}>
               <span className="c-col c-f1" style={{ gap: 1 }}>
                 <span className="c-b">{b.nome}</span>
-                <span className="c-xs c-mute">{b.texto}</span>
+                <span className="c-xs c-mute">{b.id === 'dica' ? doUmNutri(db, true) : b.texto}</span>
               </span>
               <button type="button" className={`c-sw${on ? ' on' : ''}`} aria-pressed={on} aria-label={`${b.nome}: ${on ? 'aparece' : 'escondido'}`} onClick={() => salvar({ ...a, blocos: { ...a.blocos, [b.id]: !on } })} />
             </div>

@@ -27,7 +27,8 @@ export const BLOCOS: { id: BlocoResumo; nome: string; texto: string }[] = [
   { id: 'juntos', nome: 'Quem treinou junto', texto: 'Presença em destaque, sem ranking' },
   { id: 'comoFoi', nome: 'Como foi pra você', texto: 'Esforço e anotação, só você vê' },
   { id: 'cartao', nome: 'Cartão pra postar', texto: 'O atalho pro story' },
-  { id: 'dica', nome: 'Dica depois do treino', texto: 'Do Roger ou da Ana' },
+  // a folha mostra os nomes atuais (doUmNutri: "Do Roger ou da Ana", com o nome do perfil)
+  { id: 'dica', nome: 'Dica depois do treino', texto: 'De um dos nutricionistas' },
 ]
 
 export function ajustesResumo(s: Settings): AjustesResumo {

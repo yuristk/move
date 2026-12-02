@@ -17,6 +17,7 @@ import { deGrupo } from '@/app/treinar/resumo/_lib/treino'
 import { dadosRetro, NOME_STORY, retroAjustes, type StoryId } from './_lib/retro'
 import { Poster, descreverPoster } from './_components/Poster'
 import { ModeloSheet } from './_components/ModeloSheet'
+import { deArt } from '@/lib/pessoa'
 
 const DURACAO = 5200
 const DURACAO_RESUMO = 9000
@@ -152,7 +153,7 @@ export default function RetrospectivaPage() {
       {/* cabeçalho do story: quem, o quê e fechar */}
       <div className="c-row" style={{ position: 'relative', gap: 10, marginTop: -2 }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="c-av me" src={d.eu.foto} alt={`Foto do ${d.eu.nome}`} />
+        <img className="c-av me" src={d.eu.foto} alt={`Foto ${deArt(d.eu)} ${d.eu.nome}`} />
         <div className="c-col c-f1" style={{ gap: 1 }}>
           <h1 className="c-bb" style={{ fontSize: 'calc(15px * var(--c-fs))', lineHeight: 1.25 }}>
             {d.titulo}

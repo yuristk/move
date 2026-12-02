@@ -18,6 +18,7 @@ import { COM_MAPA, NOME_MOD, apelidoDoGrupo, doNome, comecarSessao, corredores, 
 import { addFoto, addRecado, avancar, completarMeta, lerCorrida, novaCorrida, recadoAgora, ritmoAgora, salvarCorrida, type Corrida } from './_lib/corrida'
 import { caminhoFeito, pontoNoPercurso, trecho, voltaDoLugar } from './_lib/rotas'
 import { calar, falar } from './_lib/voz'
+import { doNutri, gEu } from '@/lib/pessoa'
 
 const Mapa = dynamic(() => import('./_components/Mapa'), { ssr: false })
 
@@ -110,7 +111,7 @@ function AoVivo() {
     }
     const outros = sessao
       ? corredores(db, sessao).map((p) => {
-          const ritmo = ritmoDe(p.id, modalidade)
+          const ritmo = ritmoDe(db, p.id, modalidade)
           return { id: p.id, nome: p.nome, ritmo, km: atrasoSeg / ritmo, seg: atrasoSeg }
         })
       : []
@@ -128,7 +129,7 @@ function AoVivo() {
       metaKm,
       inicioSim,
       clockBase: db.clock,
-      ritmo: ritmoDe(db.meId, modalidade),
+      ritmo: ritmoDe(db, db.meId, modalidade),
       outros,
       vozId,
       passoVoz,
@@ -315,7 +316,7 @@ function AoVivo() {
   const mandarBoa = () => {
     addRecado(c, { deId: db.meId, texto: 'Boa!', em: c.segTotal, tipo: 'boa' })
     if (c.outros.length) {
-      const respostas = ['Boa! Bora que tá bonito.', 'Valeu! Tamo junto.', 'Boa, parceiro!', 'Isso! Segue assim.']
+      const respostas = ['Boa! Bora que tá bonito.', 'Valeu! Tamo junto.', gEu(db, 'Boa, parceiro!', 'Boa, parceira!'), 'Isso! Segue assim.']
       const n = c.recados.filter((r) => r.tipo === 'boa').length
       const quem = [...c.outros].sort((a, b) => Math.abs(a.km - c.km) - Math.abs(b.km - c.km))[0]
       addRecado(c, { deId: quem.id, texto: respostas[n % respostas.length], em: c.segTotal + 3, tipo: 'msg' })
@@ -472,9 +473,9 @@ function AoVivo() {
           Pausado
         </span>
       ) : (
-        <button type="button" className="c-live" onClick={() => setFolha('recados')} aria-label={`${sozinho ? 'Ao vivo, sozinho' : `Ao vivo, ${juntos} juntos`}. Ver os recados e mandar um Salve`} style={{ height: 'auto', minHeight: 30, padding: '4px 12px', lineHeight: 1.15, whiteSpace: 'nowrap', cursor: 'pointer', background: 'color-mix(in srgb, var(--c-live) 10%, var(--c-card))' }}>
+        <button type="button" className="c-live" onClick={() => setFolha('recados')} aria-label={`${sozinho ? `Ao vivo, ${gEu(db, 'sozinho', 'sozinha')}` : `Ao vivo, ${juntos} juntos`}. Ver os recados e mandar um Salve`} style={{ height: 'auto', minHeight: 30, padding: '4px 12px', lineHeight: 1.15, whiteSpace: 'nowrap', cursor: 'pointer', background: 'color-mix(in srgb, var(--c-live) 10%, var(--c-card))' }}>
           <i style={{ boxShadow: '0 0 0 4px color-mix(in srgb, var(--c-live) 25%, transparent)' }} />
-          {sozinho ? 'Ao vivo · sozinho' : `Ao vivo · ${juntos} juntos`}
+          {sozinho ? `Ao vivo · ${gEu(db, 'sozinho', 'sozinha')}` : `Ao vivo · ${juntos} juntos`}
         </button>
       )}
       <TagLocal texto={sozinho ? 'Só você vê' : 'Só o grupo vê'} onClick={() => setFolha('privacidade')} />
@@ -512,7 +513,7 @@ function AoVivo() {
           {recado && (
             <button type="button" onClick={() => setFolha('recados')} aria-label={`${nomeDe(recado.deId)}: ${recado.texto}. Ver todos os recados`} style={{ display: 'block', width: 150, padding: '7px 11px 8px', borderRadius: '14px 14px 4px 14px', border: 0, textAlign: 'left', font: 'inherit', cursor: 'pointer', background: 'var(--c-inv)', color: 'var(--c-inv-text)', boxShadow: '0 8px 18px rgba(0, 0, 0, .3)' }}>
               <span className="c-xs c-b" style={{ display: 'block', color: 'var(--c-inv-mute)' }}>
-                {recado.tipo === 'voz' ? `Voz ${recado.deId === 'ana' ? 'da Ana' : 'do Roger'}` : nomeDe(recado.deId)} · agora
+                {recado.tipo === 'voz' ? `Voz ${doNutri(db, recado.deId)}` : nomeDe(recado.deId)} · agora
               </span>
               {/* uma frase por linha, como no desenho ("Bora, Yuri!" / "Tô logo ali.") */}
               {frases(recado.texto).map((f, i) => (
@@ -579,7 +580,7 @@ function AoVivo() {
           <h1 className="c-row c-sm c-mute" style={{ gap: 6, fontWeight: 500, minWidth: 0 }}>
             {iconeMod}
             <span style={{ minWidth: 0 }}>
-              {NOME_MOD[modalidade]} · {grupo?.nome ?? (sozinho ? 'sozinho' : (S.pessoa(db, sessao!.criadorId)?.nome ?? 'galera'))} · saiu {horaCurta(c.inicioSim)}
+              {NOME_MOD[modalidade]} · {grupo?.nome ?? (sozinho ? gEu(db, 'sozinho', 'sozinha') : (S.pessoa(db, sessao!.criadorId)?.nome ?? 'galera'))} · saiu {horaCurta(c.inicioSim)}
             </span>
           </h1>
           <Link className="c-lk" href={R.telaTreino} style={{ gap: 5, color: 'var(--c-mute)', flex: 'none' }}>
@@ -747,7 +748,7 @@ function AoVivo() {
       <Sheet
         open={folha === 'fim'}
         onClose={() => setFolha(null)}
-        eyebrow={sozinho ? `${NOME_MOD[modalidade]} sozinho` : `${NOME_MOD[modalidade]} · ${grupo?.nome ?? 'sala'}`}
+        eyebrow={sozinho ? `${NOME_MOD[modalidade]} ${gEu(db, 'sozinho', 'sozinha')}` : `${NOME_MOD[modalidade]} · ${grupo?.nome ?? 'sala'}`}
         title={`Finalizar ${oque}?`}
         footer={
           motivo ? (
@@ -800,7 +801,7 @@ function AoVivo() {
       </Sheet>
 
       <Sheet open={folha === 'privacidade'} onClose={() => setFolha(null)} eyebrow="Localização" title={sozinho ? 'Só você vê o seu mapa' : 'Só quem tá na sala vê'}>
-        <p className="c-sm c-mute">{sozinho ? `Treinando sozinho, ninguém vê sua posição. No feed aparece só o resumo${db.settings.privacidade.esconderPontas ? ', sem o começo e o fim da rota' : ''}.` : `A posição ao vivo aparece só pra quem tá nessa sala${grupo ? ` ${doNome(grupo.nome)}` : ''}. Fora da sala, o grupo vê só o status que você marca.`}</p>
+        <p className="c-sm c-mute">{sozinho ? `Treinando ${gEu(db, 'sozinho', 'sozinha')}, ninguém vê sua posição. No feed aparece só o resumo${db.settings.privacidade.esconderPontas ? ', sem o começo e o fim da rota' : ''}.` : `A posição ao vivo aparece só pra quem tá nessa sala${grupo ? ` ${doNome(grupo.nome)}` : ''}. Fora da sala, o grupo vê só o status que você marca.`}</p>
         <div className="c-li" style={{ paddingLeft: 0, paddingRight: 0 }}>
           <span className="c-col c-f1" style={{ gap: 2 }}>
             <span className="c-b">Usar meu GPS de verdade</span>
@@ -867,7 +868,7 @@ function AoVivo() {
                   {p ? <img className={r.deId === db.meId ? 'c-av s me' : 'c-av s g'} src={p.foto} alt="" /> : <span className="c-lico" style={{ width: 28, height: 28 }} aria-hidden="true" />}
                   <div className="c-col c-f1" style={{ gap: 1 }}>
                     <span className="c-xs c-mute">
-                      {r.tipo === 'voz' ? `Voz ${r.deId === 'ana' ? 'da Ana' : 'do Roger'}` : nomeDe(r.deId)} · {fmtTempo(r.em)}
+                      {r.tipo === 'voz' ? `Voz ${doNutri(db, r.deId)}` : nomeDe(r.deId)} · {fmtTempo(r.em)}
                     </span>
                     <span className="c-sm">{r.texto}</span>
                     {url && (
@@ -1120,6 +1121,7 @@ function QuemTaComVoce({ outros, meFoto, grupoNome, total, mapaSala }: { outros:
 
 /** Treino dessa sessão já terminou. */
 function Acabou({ s }: { s: Session }) {
+  const { db } = useDB()
   return (
     <Screen nav={false} padTop={52}>
       <div className="c-hd">
@@ -1137,7 +1139,7 @@ function Acabou({ s }: { s: Session }) {
           Ver o resumo
         </Link>
         <Link className="c-btn sec" href={`${R.aoVivo}?sozinho=1&mod=${s.modalidade === 'caminhada' ? 'caminhada' : 'corrida'}`}>
-          Treinar sozinho agora
+          {`Treinar ${gEu(db, 'sozinho', 'sozinha')} agora`}
         </Link>
         <Link className="c-lk" href={R.treinar} style={{ alignSelf: 'center' }}>
           Abrir uma sala nova

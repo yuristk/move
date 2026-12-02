@@ -4,6 +4,7 @@
 import type { Activity, DB, FeedAjustes, Modalidade, Person, Post } from '@/lib/types'
 import * as S from '@/lib/selectors'
 import { addDias, diaBR, diaSemana, horaCurta, ms, segundaDe, sendBoa, MESES_CURTOS } from '@/lib/economy'
+import { praArt } from '@/lib/pessoa'
 
 export const FILTROS_FIXOS = [
   { id: 'todos', nome: 'Todos' },
@@ -198,9 +199,8 @@ export const temBoa = (it: ItemFeed) => it.post.tipo === 'desafio' || !it.autorE
 
 /** Pra quem vai o "Boa!": "pro Roger e pra Ana". */
 export function praQuem(db: DB, it: ItemFeed) {
-  const art = (p: Person) => (['Ana', 'Jú', 'Duda', 'Bia', 'Carla', 'Thaís', 'Thais'].includes(p.nome) ? 'pra' : 'pro')
   const ps = pessoasDoPost(db, it).filter((p) => p.id !== db.meId)
-  return ps.map((p) => `${art(p)} ${p.nome}`).join(' e ')
+  return ps.map((p) => `${praArt(p)} ${p.nome}`).join(' e ')
 }
 
 // ─────────────────────────── ações (use dentro de update) ───────────────────────────

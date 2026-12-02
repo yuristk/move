@@ -7,6 +7,7 @@ import type { ReactNode } from 'react'
 import { useDB } from '@/lib/store'
 import { R } from '@/lib/routes'
 import * as S from '@/lib/selectors'
+import { deArt } from '@/lib/pessoa'
 
 export function useConviteDoLink() {
   const { db } = useDB()
@@ -25,7 +26,7 @@ export function ConviteBanner() {
   const { pessoa, grupo } = c
   const no = grupo ? (/^\S+a\b/i.test(grupo.nome) ? 'na' : 'no') : ''
   return (
-    <section className="c-card hi" aria-label={`Convite d${/a$/i.test(pessoa.nome) ? 'a' : 'o'} ${pessoa.nome}`} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: '12px 14px' }}>
+    <section className="c-card hi" aria-label={`Convite ${deArt(pessoa)} ${pessoa.nome}`} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: '12px 14px' }}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className="c-av g" src={pessoa.foto} alt="" style={{ width: 44, height: 44 }} />
       <span className="c-col c-f1" style={{ gap: 2 }}>

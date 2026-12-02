@@ -35,6 +35,7 @@ import {
   MESES,
 } from './economy'
 import { pontoNaRota, rotaVolta, hash } from '@/data/geo'
+import { comNome, g as concorda, gEu } from './pessoa'
 
 export { levelProgress, nextFreePrize, nextMilestone, patenteForXP, previsaoXP, progressoDesafio, projecaoFim, temPremium, treinosParaXP }
 
@@ -196,7 +197,7 @@ export function podio(db: DB, grupoId?: string) {
   if (eu > 0) {
     const acima = linhas[eu - 1]
     const dif = acima.treinos - linhas[eu].treinos
-    frase = dif === 0 ? `Você tá empatado com ${acima.person.nome === 'Ana' ? 'a Ana' : acima.person.nome}.` : `Mais ${dif} ${dif === 1 ? 'treino' : 'treinos'} e você empata com ${acima.person.nome === 'Ana' || acima.person.nome === 'Jú' || acima.person.nome === 'Duda' || acima.person.nome === 'Bia' ? 'a' : 'o'} ${acima.person.nome}.`
+    frase = dif === 0 ? `Você tá ${gEu(db, 'empatado', 'empatada')} ${comNome(acima.person)}.` : `Mais ${dif} ${dif === 1 ? 'treino' : 'treinos'} e você empata ${comNome(acima.person)}.`
   } else if (eu === 0) frase = 'Você é quem mais apareceu no mês.'
   return { mes, top, resto, frase, total: linhas.reduce((s, l) => s + l.treinos, 0), posicaoEu: eu + 1 }
 }
@@ -633,7 +634,7 @@ export function vitrine(db: DB, personId = db.meId) {
   const valores: Record<string, { valor: string; label: string }> = {
     treinos: { valor: String(t.treinos), label: 'treinos' },
     emGrupo: { valor: String(t.emGrupo), label: 'em grupo' },
-    sozinho: { valor: String(t.sozinho), label: 'sozinho' },
+    sozinho: { valor: String(t.sozinho), label: concorda(p, 'sozinho', 'sozinha') },
     pctGalera: { valor: `${t.pctGalera}%`, label: 'com a galera' },
     nivelPasse: { valor: String(levelForXP(p.xp)), label: 'nível no passe' },
     kmMes: { valor: fmtKm(resumoMes(db, personId).km), label: `km em ${resumoMes(db, personId).mes}` },

@@ -14,6 +14,7 @@ import { ModoGate, TemporadaEncerrada } from './_components/Gate'
 import { CancelarPremiumSheet, RegulamentoSheet } from './_components/Folhas'
 import { ArteTile, TilePremium, agruparPremium, fraseResto, linkDoTile, rotuloTile } from './_components/Tiles'
 import { dataCurta, diaSemanaCurto, figurinhaDoPremio, liberadosDaCompra } from './_lib/premio'
+import { fotoNutri, nomesNutris } from '@/lib/pessoa'
 
 type Plano = 'passe' | 'anual' | 'digital'
 
@@ -316,12 +317,12 @@ export default function PremiumPage() {
             </tr>
             <tr style={{ borderTop: 'var(--c-bw) solid var(--c-div)' }}>
               <th scope="row" style={{ padding: '6px 0', verticalAlign: 'top', textAlign: 'left', fontWeight: 400 }}>
-                <span className="c-stk" role="img" aria-label="Roda de conversa com Roger e Ana e seus dados" style={{ display: 'flex', flexDirection: 'column' }}>
-                  <img className="c-av xs g" src={S.pessoa(db, 'roger')?.foto ?? '/fotos/av8.jpg'} alt="" />
-                  <img className="c-av xs g" src={S.pessoa(db, 'ana')?.foto ?? '/fotos/ana.jpg'} alt="" style={{ margin: '-9px 0 0 5px' }} />
+                <span className="c-stk" role="img" aria-label={`Roda de conversa com ${nomesNutris(db)} e seus dados`} style={{ display: 'flex', flexDirection: 'column' }}>
+                  <img className="c-av xs g" src={fotoNutri(db, 'roger')} alt="" />
+                  <img className="c-av xs g" src={fotoNutri(db, 'ana')} alt="" style={{ margin: '-9px 0 0 5px' }} />
                 </span>
               </th>
-              <td style={{ padding: '6px 8px 6px 0', verticalAlign: 'top' }}>Roda com Roger e Ana e histórico completo</td>
+              <td style={{ padding: '6px 8px 6px 0', verticalAlign: 'top' }}>{`Roda com ${nomesNutris(db)} e histórico completo`}</td>
               <td style={{ padding: '6px 0', verticalAlign: 'top' }}>Igual, + retrospectiva em vídeo</td>
             </tr>
           </tbody>

@@ -12,6 +12,8 @@ import { Avatar, XPTag, useModoJogo } from '@/components'
 import { MapaRota, RotaMini, cortarPontas } from './Rota'
 import { resumoPremio } from '../../avisos/_lib/avisos'
 import { ajustesFeed, fraseBoa, nomesDoPost, NOME_MOD, pessoasDoPost, praQuem, quandoPost, temBoa, type ItemFeed } from '../_lib/feed'
+import { art, deArt, g } from '@/lib/pessoa'
+import { doGrupo } from '@/app/grupos/_lib/grupos'
 
 const NUM = (px: number): CSSProperties => ({ fontSize: `calc(${px}px * var(--c-dz) * var(--c-fs))` })
 const CHAMA = <path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z" />
@@ -147,7 +149,7 @@ function TreinoCard({ it, destaque, onBoa, onComentar, onOpcoes, onCompartilhar 
   const passe = p.passe && !zen && !silNivel ? p.passe : null
   const pr = passe ? partesPremio(passe.liberou, passe.nome) : null
   const nivelAgora = S.passe(db)
-  const ariaCard = `${a ? `${mod}${emGrupo ? ' em grupo' : ''}` : mod} ${it.autorEu && !it.com.length ? 'sua' : `de ${nomes}`}${it.grupo ? ` do ${it.grupo.nome}` : ''}, ${quando.toLowerCase()}`
+  const ariaCard = `${a ? `${mod}${emGrupo ? ' em grupo' : ''}` : mod} ${it.autorEu && !it.com.length ? 'sua' : `de ${nomes}`}${it.grupo ? ` ${doGrupo(it.grupo)}` : ''}, ${quando.toLowerCase()}`
 
   const grande = (() => {
     if (!a) return null
@@ -156,8 +158,8 @@ function TreinoCard({ it, destaque, onBoa, onComentar, onOpcoes, onCompartilhar 
     return { valor: String(a.duracaoMin), unidade: 'min de treino' }
   })()
 
-  const opcoesLabel = it.autorEu ? 'Opções do post: esconder o mapa, a foto ou os números' : `Opções do post ${['Ana', 'Jú', 'Duda', 'Bia'].includes(it.autor.nome) ? 'da' : 'do'} ${it.autor.nome}: silenciar ${['Ana', 'Jú', 'Duda', 'Bia'].includes(it.autor.nome) ? 'a' : 'o'} ${it.autor.nome} ou silenciar ${a ? (emGrupo || a.modalidade === 'academia' || a.modalidade === 'natacao' ? `treinos de ${mod.toLowerCase()}` : `${mod.toLowerCase()}s sozinho`) : 'esse tipo'}`
-  const comentarLabel = it.meu ? 'Comentar' : `Comentar no post ${['Ana', 'Jú', 'Duda', 'Bia'].includes(it.autor.nome) ? 'da' : 'do'} ${it.autor.nome}`
+  const opcoesLabel = it.autorEu ? 'Opções do post: esconder o mapa, a foto ou os números' : `Opções do post ${deArt(it.autor)} ${it.autor.nome}: silenciar ${art(it.autor)} ${it.autor.nome} ou silenciar ${a ? (emGrupo || a.modalidade === 'academia' || a.modalidade === 'natacao' ? `treinos de ${mod.toLowerCase()}` : `${mod.toLowerCase()}s sozinho`) : 'esse tipo'}`
+  const comentarLabel = it.meu ? 'Comentar' : `Comentar no post ${deArt(it.autor)} ${it.autor.nome}`
 
   const compartilhar = it.autorEu ? (
     ehUltimo ? (
@@ -181,7 +183,7 @@ function TreinoCard({ it, destaque, onBoa, onComentar, onOpcoes, onCompartilhar 
       ) : (
         <>
           {' · '}
-          <b className="c-ts">sozinho</b>
+          <b className="c-ts">{g(it.autor, 'sozinho', 'sozinha')}</b>
           {a && variante !== 'compacto' ? ` · ${mod}` : ''}
         </>
       )}
@@ -443,7 +445,7 @@ function TreinoCard({ it, destaque, onBoa, onComentar, onOpcoes, onCompartilhar 
               )}
             </span>
           </div>
-          {aj.mostrar.mapa && !esc.mapa && rota && <RotaMini rota={rota} cor={corRota} label={`Rota ${a.modalidade === 'corrida' ? 'da corrida' : 'do treino'} ${it.autorEu ? 'sua' : `${['Ana', 'Jú', 'Duda', 'Bia'].includes(it.autor.nome) ? 'da' : 'do'} ${it.autor.nome}`}`} />}
+          {aj.mostrar.mapa && !esc.mapa && rota && <RotaMini rota={rota} cor={corRota} label={`Rota ${a.modalidade === 'corrida' ? 'da corrida' : 'do treino'} ${it.autorEu ? 'sua' : `${deArt(it.autor)} ${it.autor.nome}`}`} />}
         </div>
       )}
       {!mostraNum && (

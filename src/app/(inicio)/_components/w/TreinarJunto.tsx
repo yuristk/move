@@ -8,6 +8,7 @@ import { R } from '@/lib/routes'
 import { XP, diaMesCurto, horaCurta } from '@/lib/economy'
 import { ENTRAR_MODALIDADE, NOME_MODALIDADE, estadoTreinar, juntar, rotuloTrio } from '../../_lib/inicio'
 import { quebra, quebraXL, useTextoGrande, wattr, type WProps } from './comum'
+import { gEu } from '@/lib/pessoa'
 
 const SOZINHO = `${R.aoVivo}?sozinho=1`
 
@@ -51,7 +52,7 @@ export function TreinarJunto(p: WProps) {
       </Link>
       <Link className="c-btn sec sm" href={SOZINHO} style={btnSec}>
         <Icon name="treinar" size={20} color="var(--c-solo-t)" strokeWidth={2} />
-        Treinar sozinho
+        {`Treinar ${gEu(db, 'sozinho', 'sozinha')}`}
       </Link>
     </div>
   )

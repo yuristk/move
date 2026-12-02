@@ -10,6 +10,7 @@ import { XP, fmtKm, fmtRitmo, horaCurta, setWeeklyGoal } from '@/lib/economy'
 import type { Activity } from '@/lib/types'
 import { Figurinha } from './Figurinha'
 import { KM_MI, NOME_MODALIDADE, compartilhar, diaCurto, juntar, ritmoNa, tempoTreino, tituloTreino, unidadeDe, vitrineDe } from '../_lib/perfil'
+import { nomesNutris } from '@/lib/pessoa'
 
 const Seta = () => (
   <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
@@ -416,7 +417,7 @@ export function SalvasSheet({ open, onClose }: { open: boolean; onClose: () => v
   const dicas = db.tips.filter((t) => t.salva || tirados.includes(chave('dica', t.id)))
   const receitas = db.recipes.filter((r) => r.salva || tirados.includes(chave('receita', r.id)))
   const total = db.tips.filter((t) => t.salva).length + db.recipes.filter((r) => r.salva).length
-  const autor = (id: string) => (id === 'ambos' ? 'Roger e Ana' : S.pessoa(db, id)?.nome ?? '')
+  const autor = (id: string) => (id === 'ambos' ? nomesNutris(db) : S.pessoa(db, id)?.nome ?? '')
   const marcar = (tipo: 'dica' | 'receita', id: string, salva: boolean) => {
     update((d) => {
       const x = tipo === 'dica' ? d.tips.find((t) => t.id === id) : d.recipes.find((r) => r.id === id)

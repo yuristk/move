@@ -14,6 +14,7 @@ import { SvgBandeira, SvgEstrela } from '@/app/premium/_components/arte'
 import { dataCurta, diaSemanaCurto, diasAte, faltamTreinosTxt } from '@/app/premium/_lib/premio'
 import { CartaoFim } from './_components/CartaoFim'
 import { cartaoPNG } from './_lib/imagem'
+import { listaNomes } from '@/lib/pessoa'
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
@@ -163,11 +164,15 @@ export default function PasseFimPage() {
 
   const hero: CSSProperties = { height: 152, WebkitMaskImage: 'linear-gradient(180deg, rgba(0,0,0,1) 62%, rgba(0,0,0,0) 100%)', maskImage: 'linear-gradient(180deg, rgba(0,0,0,1) 62%, rgba(0,0,0,0) 100%)' }
 
+  // o Trio da foto: os outros dois e, no fim, quem está com o celular ("Roger, Ana e Yuri" no mundo do Yuri)
+  const trio = S.membros(db, 'trio')
+  const altTrio = listaNomes([...trio.filter((x) => x.id !== db.meId), ...trio.filter((x) => x.id === db.meId)]) || 'O Trio das 6h'
+
   return (
     <Screen nav={false}>
       {/* foto do trio sangrando no topo e sumindo no fundo do tema; texto branco só onde a foto está escurecida */}
       <div className="c-hero" style={hero}>
-        <img src="/fotos/hero.jpg" alt="Roger, Ana e Yuri correndo juntos ao amanhecer" style={{ objectPosition: '50% 36%' }} />
+        <img src="/fotos/hero.jpg" alt={`${altTrio} correndo juntos ao amanhecer`} style={{ objectPosition: '50% 36%' }} />
         <span aria-hidden="true" style={{ position: 'absolute', inset: 0, zIndex: 1, background: 'linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.22) 50%, rgba(0,0,0,0) 75%)' }} />
         <div className="c-row c-sb" style={{ position: 'absolute', zIndex: 2, top: 14, left: 18, right: 10 }}>
           <span className="c-tag ov" style={{ height: 30, padding: '0 12px 0 9px', gap: 6 }}>

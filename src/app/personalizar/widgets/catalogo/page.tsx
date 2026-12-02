@@ -6,7 +6,7 @@ import { useDB } from '@/lib/store'
 import { R } from '@/lib/routes'
 import { BackButton, Screen, Sheet, effectiveTema } from '@/components'
 import { nomePaleta } from '../../temas/_lib/visual'
-import { COMO_POR, MODELOS, TELAS, type Modelo, type SO, type Tela } from '../_lib/modelos'
+import { COMO_POR, MODELOS, TELAS, sobreDaConta, type Modelo, type SO, type Tela } from '../_lib/modelos'
 
 export default function CatalogoWidgets() {
   const { db } = useDB()
@@ -91,14 +91,14 @@ export default function CatalogoWidgets() {
             key={t.id}
             type="button"
             onClick={() => setTela(t)}
-            aria-label={`${t.nome}: ${t.sobre} Toque pra ver grande`}
+            aria-label={`${t.nome}: ${sobreDaConta(db, t.sobre)} Toque pra ver grande`}
             className="c-col"
             style={{ gap: 6, padding: 8, borderRadius: 'var(--c-r2)', border: 'var(--c-bw) solid var(--c-line)', background: 'var(--c-card-bg)', cursor: 'pointer', textAlign: 'left', gridColumn: t.deitada ? 'span 2' : undefined }}
           >
             <img src={t.mini} alt="" loading="lazy" style={{ width: '100%', aspectRatio: t.deitada ? '844 / 390' : '390 / 844', objectFit: 'cover', borderRadius: 10, display: 'block', background: 'var(--c-card2)' }} />
             <span className="c-b c-sm">{t.nome}</span>
             <span className="c-xs c-mute" style={{ lineHeight: 1.3 }}>
-              {t.sobre}
+              {sobreDaConta(db, t.sobre)}
             </span>
           </button>
         ))}
@@ -111,7 +111,7 @@ export default function CatalogoWidgets() {
       </div>
       <div className="c-list" style={{ padding: '4px 14px' }}>
         {MODELOS[so].map((m) => (
-          <button key={m.id} type="button" className="c-li" onClick={() => setModelo(m)} aria-label={`${m.nome}, ${m.tamanho}: ${m.sobre} Toque pra ver em cada tema`} style={{ alignItems: 'flex-start', padding: '12px 0' }}>
+          <button key={m.id} type="button" className="c-li" onClick={() => setModelo(m)} aria-label={`${m.nome}, ${m.tamanho}: ${sobreDaConta(db, m.sobre)} Toque pra ver em cada tema`} style={{ alignItems: 'flex-start', padding: '12px 0' }}>
             <span className="c-col c-f1" style={{ gap: 6 }}>
               <span className="c-row c-sb" style={{ gap: 8 }}>
                 <span className="c-b">{m.nome}</span>
@@ -120,7 +120,7 @@ export default function CatalogoWidgets() {
                 </span>
               </span>
               <span className="c-xs c-mute" style={{ lineHeight: 1.35 }}>
-                {m.sobre}
+                {sobreDaConta(db, m.sobre)}
               </span>
               <span style={{ display: 'block', height: 64, borderRadius: 10, overflow: 'hidden', background: 'var(--c-card2)' }}>
                 <img src={m.img} alt="" loading="lazy" style={{ height: 64, width: 'auto', maxWidth: 'none', display: 'block' }} />
@@ -144,14 +144,14 @@ export default function CatalogoWidgets() {
         {tela && (
           <>
             <img src={tela.img} alt={tela.alt} style={{ width: '100%', height: 'auto', borderRadius: 'var(--c-r2)', display: 'block', border: 'var(--c-bw) solid var(--c-line)' }} />
-            <p className="c-sm">{tela.sobre}</p>
+            <p className="c-sm">{sobreDaConta(db, tela.sobre)}</p>
           </>
         )}
       </Sheet>
       <Sheet open={!!modelo} onClose={() => setModelo(null)} eyebrow={`${nomeSO} · ${modelo?.tamanho ?? ''}`} title={modelo?.nome} footer={<button type="button" className="c-btn in" onClick={() => setModelo(null)}>Fechar</button>}>
         {modelo && (
           <>
-            <p className="c-sm">{modelo.sobre}</p>
+            <p className="c-sm">{sobreDaConta(db, modelo.sobre)}</p>
             <div style={{ overflowX: 'auto', borderRadius: 'var(--c-r2)', border: 'var(--c-bw) solid var(--c-line)', overscrollBehaviorX: 'contain' }}>
               <img src={modelo.img} alt={modelo.alt} style={{ display: 'block', height: 200, width: 'auto', maxWidth: 'none' }} />
             </div>

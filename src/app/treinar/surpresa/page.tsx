@@ -15,6 +15,7 @@ import type { Surprise } from '@/lib/types'
 import { reduzirFoto } from '@/app/treinar/academia/_lib/aparelho'
 import { IcoCamera } from '@/app/treinar/academia/_components/comum'
 import { apelidoGrupo, diaData, diaHora, doGrupoCurto, idRegistro, lerRascunho, salvarRascunho, surpresasPassadas, textoDoMeuRegistro, vistaSurpresa, type Rascunho, type Registro } from './_lib/surpresa'
+import { deArt } from '@/lib/pessoa'
 
 export default function Page() {
   return (
@@ -253,7 +254,7 @@ function Surpresa() {
         </div>
         <div className="c-g3" style={{ gap: 10 }}>
           {outros.map((r) => (
-            <Tile key={r.personId} r={r} rotulo={`${r.person.nome} · ${horaCurta(r.em)}`} onClick={() => setVer(r)} aria={`Registro ${r.person.nome.match(/(a|ú)$/i) ? 'da' : 'do'} ${r.person.nome} às ${horaCurta(r.em)}${r.texto ? `: ${r.texto}` : ''}. Ver o registro`} />
+            <Tile key={r.personId} r={r} rotulo={`${r.person.nome} · ${horaCurta(r.em)}`} onClick={() => setVer(r)} aria={`Registro ${deArt(r.person)} ${r.person.nome} às ${horaCurta(r.em)}${r.texto ? `: ${r.texto}` : ''}. Ver o registro`} />
           ))}
           {meu ? (
             <Tile r={meu} rotulo={`Você · ${horaCurta(meu.em)}`} onClick={() => setVer(meu)} aria={`Seu registro às ${horaCurta(meu.em)}. Ver o registro`} />
@@ -358,7 +359,7 @@ function SheetRegistro({ r, s, onClose }: { r: Registro | null; s: Surprise; onC
       open={!!r}
       onClose={onClose}
       eyebrow={r ? `Treino surpresa · ${diaHora(r.em)}` : ''}
-      title={r ? (eu ? 'Seu registro' : `Registro ${r.person.nome.match(/(a|ú)$/i) ? 'da' : 'do'} ${r.person.nome}`) : ''}
+      title={r ? (eu ? 'Seu registro' : `Registro ${deArt(r.person)} ${r.person.nome}`) : ''}
       footer={
         r && (
           <div className="c-g2">

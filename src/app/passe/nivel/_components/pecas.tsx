@@ -11,6 +11,7 @@ import { R } from '@/lib/routes'
 import { AvatarStack, Screen, TopBar } from '@/components'
 import { esperaVista, estadoVista, linhaTemporada, MARCOS_REAIS, premioDe, premiumAtivo, rotuloCurto } from '../_lib/passe'
 import { HexNivel, Ic } from './art'
+import { deArt, doNutri, nutri } from '@/lib/pessoa'
 
 const cap = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s)
 const ROTULO_LINHA: Record<string, string> = { treino: 'treino', junto: 'junto', desafio: 'desafio', semana: 'sequência' }
@@ -265,7 +266,7 @@ export function PremiosDeVerdade({ db }: { db: DB }) {
         <div className="c-row" style={{ gap: 10, paddingTop: 10, borderTop: 'var(--c-bw) solid var(--c-div)', alignItems: 'flex-start' }}>
           <AvatarStack people={anfitrioes} size="xs" ring="grupo" style={{ paddingTop: 1 }} />
           <span className="c-xs c-mute c-f1">
-            Retira com documento com foto no encontro do <b style={{ color: 'var(--c-text)' }}>Roger e da Ana</b> ou num parceiro. Sem correio.
+            {`Retira com documento com foto no encontro ${deArt(nutri(db, 'roger'))} `}<b style={{ color: 'var(--c-text)' }}>{`${nutri(db, 'roger').nome} e ${doNutri(db, 'ana')}`}</b> ou num parceiro. Sem correio.
           </span>
         </div>
       </section>

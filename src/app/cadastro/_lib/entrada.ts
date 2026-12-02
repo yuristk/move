@@ -4,12 +4,12 @@
 import type { DB, Group, Modalidade, Person, Session } from '@/lib/types'
 import * as S from '@/lib/selectors'
 import { addDias, answerInvite, diaBR, diaSemana, horaCurta, LARGADA_TREINOS, levelForXP, meDe, ms, passLevel } from '@/lib/economy'
+import { art, g } from '@/lib/pessoa'
 
-const FEM = new Set(['ana', 'ju', 'duda', 'bia', 'carla', 'carol', 'patricia', 'renata', 'luciana'])
-/** "Ele" ou "Ela" (os nomes do seed; o resto pelo final do nome). */
-export const ele = (p: Person) => (FEM.has(p.id) || /a$/i.test(p.nome) ? 'Ela' : 'Ele')
+/** "Ele" ou "Ela" (pelo gênero da pessoa, src/lib/pessoa.ts). */
+export const ele = (p: Person) => g(p, 'Ele', 'Ela')
 /** "o Roger" ou "a Ana". */
-export const comArtigo = (p: Person) => `${ele(p) === 'Ela' ? 'a' : 'o'} ${p.nome}`
+export const comArtigo = (p: Person) => `${art(p)} ${p.nome}`
 /** "Roger", "Roger e Ana", "Jú, Lucas e Bia". */
 export function juntar(nomes: string[]) {
   if (nomes.length <= 1) return nomes[0] ?? ''

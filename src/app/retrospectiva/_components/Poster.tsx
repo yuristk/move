@@ -10,6 +10,7 @@ import { estiloFundo } from '@/app/treinar/cartao/_components/Cartao'
 import { fundosDisponiveis } from '@/app/treinar/cartao/_lib/cartao'
 import { MODALIDADE_NOME, deGrupo } from '@/app/treinar/resumo/_lib/treino'
 import type { DadosRetro, RetroStoryAjustes, StoryId } from '../_lib/retro'
+import { deArt, gEu } from '@/lib/pessoa'
 
 type Vars = CSSProperties & Record<`--${string}`, string | number>
 
@@ -59,7 +60,7 @@ export function descreverPoster(id: StoryId, d: DadosRetro, db: DB) {
   const nome = d.eu.nome
   switch (id) {
     case 'treinos':
-      return `O ${r.mes} do ${nome}: ${plural(r.treinos, 'treino', 'treinos')}, ${r.emGrupo} em grupo e ${r.sozinho} sozinho, ${fmtKm(r.km)} km.`
+      return `O ${r.mes} ${deArt(d.eu)} ${nome}: ${plural(r.treinos, 'treino', 'treinos')}, ${r.emGrupo} em grupo e ${r.sozinho} ${gEu(db, 'sozinho', 'sozinha')}, ${fmtKm(r.km)} km.`
     case 'dupla':
       return r.dupla ? `Dupla do mês: ${r.dupla.person.nome}, ${plural(r.dupla.juntos, 'treino junto', 'treinos juntos')}.` : ''
     case 'horario':
@@ -69,10 +70,10 @@ export function descreverPoster(id: StoryId, d: DadosRetro, db: DB) {
     case 'figurinhas':
       return `${plural(r.figurinhas.length, 'figurinha nova', 'figurinhas novas')} no mês: ${r.figurinhas.map((f) => f.nome).join(', ')}; álbum ${r.album.ganhas} de ${r.album.total}.`
     case 'vazio':
-      return `O ${r.mes} do ${nome} tá só começando.`
+      return `O ${r.mes} ${deArt(d.eu)} ${nome} tá só começando.`
     case 'resumo':
       return [
-        `Pôster do ${r.mes} do ${nome}: ${plural(r.treinos, 'treino', 'treinos')}, ${r.emGrupo} em grupo e ${r.sozinho} sozinho, ${fmtKm(r.km)} km${r.encontros ? ` e ${plural(r.encontros, 'encontro TB3', 'encontros TB3')}` : ''}.`,
+        `Pôster do ${r.mes} ${deArt(d.eu)} ${nome}: ${plural(r.treinos, 'treino', 'treinos')}, ${r.emGrupo} em grupo e ${r.sozinho} ${gEu(db, 'sozinho', 'sozinha')}, ${fmtKm(r.km)} km${r.encontros ? ` e ${plural(r.encontros, 'encontro TB3', 'encontros TB3')}` : ''}.`,
         r.dupla ? `Dupla do mês: ${r.dupla.person.nome}, ${plural(r.dupla.juntos, 'treino junto', 'treinos juntos')}.` : '',
         r.horarioFavorito ? `Horário favorito: ${r.horarioFavorito}.` : '',
         !zen && r.sequencia && d.g ? `Sequência ${deGrupo(d.g.nome)}: ${plural(r.sequencia.semanas, 'semana seguida', 'semanas seguidas')}.` : '',
@@ -166,7 +167,7 @@ export const Poster = forwardRef<HTMLElement, PosterProps>(function Poster({ id,
         </span>
         <span>
           <i className="c-dot s" />
-          {r.sozinho} sozinho
+          {r.sozinho}{` ${gEu(db, 'sozinho', 'sozinha')}`}
         </span>
       </div>
     </div>
@@ -205,7 +206,7 @@ export const Poster = forwardRef<HTMLElement, PosterProps>(function Poster({ id,
               {fmtKm(r.km)} km{r.encontros ? ` · ${plural(r.encontros, 'encontro TB3', 'encontros TB3')}` : ''}
             </span>
           </span>,
-          `O ${mes} do ${d.eu.nome}`,
+          `O ${mes} ${deArt(d.eu)} ${d.eu.nome}`,
           '/fotos/hero.jpg',
           220,
         )}
@@ -354,7 +355,7 @@ export const Poster = forwardRef<HTMLElement, PosterProps>(function Poster({ id,
             {fmtKm(r.km)} km{r.encontros ? ` · ${plural(r.encontros, 'encontro TB3', 'encontros TB3')}` : ''}
           </span>
         </span>,
-        `O ${mes} do ${d.eu.nome}`,
+        `O ${mes} ${deArt(d.eu)} ${d.eu.nome}`,
       )}
       {corpo(
         <>
@@ -376,7 +377,7 @@ export const Poster = forwardRef<HTMLElement, PosterProps>(function Poster({ id,
                 <div className="c-row" style={{ minHeight: 34 }}>
                   <span className="c-num" style={{ fontSize: 'calc(32px * var(--c-dz) * var(--c-fs))' }}>{r.sozinho}</span>
                 </div>
-                <span className="c-xs">treinos sozinho</span>
+                <span className="c-xs">{`treinos ${gEu(db, 'sozinho', 'sozinha')}`}</span>
               </div>
             )}
             <div className="c-col" style={{ gap: 5, padding: '8px 10px', borderRadius: 'var(--c-r2)', background: 'var(--c-card2)' }}>

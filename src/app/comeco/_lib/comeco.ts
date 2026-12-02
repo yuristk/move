@@ -4,6 +4,7 @@ import type { DB, HomeSlot, Invite, Modalidade, Notification, Person, PassLevel,
 import * as S from '@/lib/selectors'
 import { diaBR, diaSemana, levelForXP, ms, passLevel, treinosForaDeCasa, treinosParaXP } from '@/lib/economy'
 import { MOMENTOS, amigosNoApp } from '../../cadastro/_lib/entrada'
+import { g } from '@/lib/pessoa'
 
 // ─────────────────────────── palavras ───────────────────────────
 const NUM_F = ['nenhuma', 'uma', 'duas', 'três', 'quatro', 'cinco', 'seis', 'sete']
@@ -32,9 +33,8 @@ export const PALAVRA: Record<Modalidade, { nome: string; plural: string; fem: bo
 /** "minutos de caminhada", "minutos de academia" */
 export const MINUTOS_DE: Record<Modalidade, string> = { caminhada: 'caminhada', corrida: 'corrida', academia: 'academia', natacao: 'natação', funcional: 'funcional', 'em-casa': 'treino em casa' }
 
-/** "Ele"/"Ela" pelo nome (os nomes do seed; o resto pela última letra). */
-const FEM = new Set(['ana', 'ju', 'duda', 'bia', 'carla', 'carol', 'patricia', 'renata', 'luciana'])
-export const ele = (p: Person) => (FEM.has(p.id) || /a$/i.test(p.nome) ? 'Ela' : 'Ele')
+/** "Ele"/"Ela" pelo gênero da pessoa (src/lib/pessoa.ts). */
+export const ele = (p: Person) => g(p, 'Ele', 'Ela')
 
 // ─────────────────────────── cabeçalho ───────────────────────────
 /** "Fala, Léo · começando do zero" e a rotina (semana 1 de 8). */

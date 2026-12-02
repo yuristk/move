@@ -1,7 +1,7 @@
 -- TB3 Move Junto · banco da demonstração (gerado por scripts/gen-sql.ts; não edite à mão).
--- Versão do seed: 2. Personas: yuri, iniciante.
+-- Versão do seed: 3. Personas: yuri, iniciante.
 -- Como usar: Supabase > SQL Editor > New query > cole este arquivo inteiro > Run.
--- Pode rodar de novo: recria as tabelas do seed e mantém a viewer_state (o estado de cada aparelho).
+-- Pode rodar de novo: recria as tabelas do seed e mantém a viewer_state (o estado de cada aparelho) e as contas, sessoes, estados e perfis.
 
 begin;
 
@@ -30,66 +30,68 @@ create table "people" (
   "de_molho" boolean,
   "convidado_por" text,
   "nome" text,
+  "genero" text,
   "foto" text,
   "cidade" text,
   "bairro" text,
   "nascimento" text,
   "xp_vida" bigint,
   "crn" text,
+  "socio" boolean,
   "sobrenome" text,
   primary key ("persona", "id")
 );
 alter table "people" enable row level security;
 create policy "leitura publica" on "people" for select to anon, authenticated using (true);
 grant select on "people" to anon, authenticated;
-insert into "people" ("persona", "_ordem", "id", "bio", "desde", "xp", "papel", "amigo", "modalidades", "meta_semana", "momento", "capa", "titulo", "moldura", "figurinhas_destaque", "numeros_vitrine", "vitrine_extras", "quem_ve_vitrine", "status", "de_molho", "convidado_por", "nome", "foto", "cidade", "bairro", "nascimento", "xp_vida", "crn", "sobrenome") values
-('yuri', 0, 'yuri', 'Treinava e parava. Agora tem grupo.', '2026-10-05', 6620, 'usuario', true, '["corrida","academia","caminhada"]'::jsonb, 3, 'para', '/fotos/grupo.jpg', 'bonde-da-largada', 'chama', '["f01","f11","f07"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Yuri', '/fotos/av4.jpg', 'Duque de Caxias', 'Centro', '1996-03-14', 6620, null, null),
-('yuri', 1, 'roger', 'Nutricionista e sócio da TB3. No Trio eu treino de colega, não de professor.', '2026-10-05', 8240, 'nutricionista', true, '["corrida","academia"]'::jsonb, 4, 'firme', '/fotos/academia.jpg', 'chama-firme', 'onda', '["f10","f12","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', '{"texto":"cheguei na praça","tipo":"cheguei","em":"2026-11-28T05:46:00-03:00"}'::jsonb, false, null, 'Roger', '/fotos/av8.jpg', 'Duque de Caxias', 'Jardim 25 de Agosto', null, 8240, 'CRN-4 18102233', null),
-('yuri', 2, 'ana', 'Nutricionista e sócia da TB3. Gosto de gente que tá começando.', '2026-10-05', 7310, 'nutricionista', true, '["corrida","academia","caminhada"]'::jsonb, 3, 'firme', '/fotos/caminhada.jpg', 'constante', 'chama', '["f02","f12","f07"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', '{"texto":"tô indo","tipo":"indo","em":"2026-11-28T05:47:00-03:00"}'::jsonb, false, null, 'Ana', '/fotos/ana.jpg', 'Duque de Caxias', 'Jardim 25 de Agosto', null, 7310, 'CRN-4 18102234', null),
-('yuri', 3, 'ju', 'Começando do zero, uma caminhada de cada vez.', '2026-10-19', 4870, 'amigo', true, '["caminhada","natacao"]'::jsonb, 3, 'zero', '/fotos/caminhada.jpg', 'constante', 'largada', '["f01","f05","f09"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Jú', '/fotos/av6.jpg', 'Duque de Caxias', '25 de Agosto', null, 4870, null, 'Santos'),
-('yuri', 4, 'duda', 'Corredora de rua. Bora pros 10 km.', '2026-10-05', 6020, 'amigo', true, '["corrida"]'::jsonb, 4, 'firme', '/fotos/selfie.jpg', 'motor-da-largada', 'chama', '["f10","f06","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Duda', '/fotos/av5.jpg', 'Nova Iguaçu', 'Centro', null, 6020, null, null),
-('yuri', 5, 'marcos', 'Puxo a Corrida da Praça. Sábado é sagrado.', '2026-10-05', 3950, 'amigo', true, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/grupo.jpg', 'constante', 'largada', '["f03","f11","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Marcos', '/fotos/av9.jpg', 'Duque de Caxias', 'Centenário', null, 3950, null, null),
-('yuri', 6, 'lucas', 'Voltando a treinar depois de um tempo.', '2026-10-05', 2110, 'amigo', true, '["corrida","academia","em-casa"]'::jsonb, 2, 'para', '/fotos/amigos.jpg', null, null, '["f01","f02"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Lucas', '/fotos/av10.jpg', 'São João de Meriti', 'Vilar dos Teles', null, 2110, null, null),
-('yuri', 7, 'bia', 'Primeiro mês de academia e já viciei na corrida de sábado.', '2026-10-12', 2870, 'amigo', true, '["academia","corrida"]'::jsonb, 3, 'zero', '/fotos/amigas.jpg', null, null, '["f01","f03"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Bia', '/fotos/av2.jpg', 'Nova Iguaçu', 'Posse', null, 2870, null, null),
-('yuri', 8, 'thais', 'Rumo aos 10 km.', '2026-10-05', 5480, 'pessoa', false, '["corrida"]'::jsonb, 3, 'firme', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Thaís', '/fotos/av7.jpg', 'São João de Meriti', 'Centro', null, 5480, null, null),
-('yuri', 9, 'diego', 'Corro antes do trampo.', '2026-10-05', 4120, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Diego', '/fotos/av1.jpg', 'Duque de Caxias', 'Gramacho', null, 4120, null, null),
-('yuri', 10, 'carol', 'Fiz a rotina dos 5 km e não parei mais.', '2026-10-05', 3710, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Carol', '/fotos/av2.jpg', 'Belford Roxo', 'Centro', null, 3710, null, null),
-('yuri', 11, 'rafa', '', '2026-10-05', 2980, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Rafa', '/fotos/av10.jpg', 'Duque de Caxias', 'Vila São Luiz', null, 2980, null, null),
-('yuri', 12, 'priscila', 'Mãe de dois, corro quando dá.', '2026-10-05', 2240, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Priscila', '/fotos/av6.jpg', 'Nova Iguaçu', 'Comendador Soares', null, 2240, null, null),
-('yuri', 13, 'wesley', '', '2026-10-05', 3360, 'pessoa', false, '["corrida","academia"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Wesley', '/fotos/av9.jpg', 'Mesquita', 'Centro', null, 3360, null, null),
-('yuri', 14, 'jessica', 'Do sofá aos 5 km.', '2026-10-05', 2590, 'pessoa', false, '["corrida"]'::jsonb, 3, 'zero', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Jéssica', '/fotos/av5.jpg', 'Nilópolis', 'Olinda', null, 2590, null, null),
-('yuri', 15, 'bruno', '', '2026-10-05', 1980, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Bruno', '/fotos/av1.jpg', 'Queimados', 'Centro', null, 1980, null, null),
-('yuri', 16, 'leticia', '', '2026-10-05', 3020, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Letícia', '/fotos/av7.jpg', 'Duque de Caxias', 'Jardim Primavera', null, 3020, null, null),
-('yuri', 17, 'caio', '', '2026-10-05', 2650, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Caio', '/fotos/av10.jpg', 'Belford Roxo', 'Areia Branca', null, 2650, null, null),
-('yuri', 18, 'vanessa', 'Caminhada com as vizinhas.', '2026-10-05', 1430, 'pessoa', false, '["caminhada"]'::jsonb, 3, 'zero', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Vanessa', '/fotos/av2.jpg', 'Japeri', 'Engenheiro Pedreira', null, 1430, null, null),
-('yuri', 19, 'renan', '', '2026-10-05', 2210, 'pessoa', false, '["academia"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Renan', '/fotos/av9.jpg', 'Magé', 'Piabetá', null, 2210, null, null),
-('yuri', 20, 'kelly', 'Funcional em casa e marmita no domingo.', '2026-10-05', 1870, 'pessoa', false, '["funcional","em-casa"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Kelly', '/fotos/av6.jpg', 'Duque de Caxias', 'Jardim Primavera', null, 1870, null, null),
-('yuri', 21, 'aline', '', '2026-10-05', 1560, 'pessoa', false, '["caminhada","natacao"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Aline', '/fotos/av5.jpg', 'Nova Iguaçu', 'Cabuçu', null, 1560, null, null),
-('yuri', 22, 'joao', '', '2026-10-05', 1290, 'pessoa', false, '["caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'João', '/fotos/av10.jpg', 'São João de Meriti', 'Coelho da Rocha', null, 1290, null, null),
-('iniciante', 0, 'yuri', 'Treinava e parava. Agora tem grupo.', '2026-10-05', 7290, 'amigo', false, '["corrida","academia","caminhada"]'::jsonb, 3, 'para', '/fotos/grupo.jpg', 'bonde-da-largada', 'chama', '["f01","f11","f07"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Yuri', '/fotos/av4.jpg', 'Duque de Caxias', 'Centro', '1996-03-14', 7290, null, null),
-('iniciante', 1, 'roger', 'Nutricionista e sócio da TB3. No Trio eu treino de colega, não de professor.', '2026-10-05', 8610, 'nutricionista', true, '["corrida","academia"]'::jsonb, 4, 'firme', '/fotos/academia.jpg', 'chama-firme', 'onda', '["f10","f12","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Roger', '/fotos/av8.jpg', 'Duque de Caxias', 'Jardim 25 de Agosto', null, 8610, 'CRN-4 18102233', null),
-('iniciante', 2, 'ana', 'Nutricionista e sócia da TB3. Gosto de gente que tá começando.', '2026-10-05', 7680, 'nutricionista', true, '["corrida","academia","caminhada"]'::jsonb, 3, 'firme', '/fotos/caminhada.jpg', 'constante', 'chama', '["f02","f12","f07"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Ana', '/fotos/ana.jpg', 'Duque de Caxias', 'Jardim 25 de Agosto', null, 7680, 'CRN-4 18102234', null),
-('iniciante', 3, 'ju', 'Começando do zero, uma caminhada de cada vez.', '2026-10-19', 4970, 'amigo', true, '["caminhada","natacao"]'::jsonb, 3, 'zero', '/fotos/caminhada.jpg', 'constante', 'largada', '["f01","f05","f09"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Jú', '/fotos/av6.jpg', 'Duque de Caxias', '25 de Agosto', null, 4970, null, 'Santos'),
-('iniciante', 4, 'duda', 'Corredora de rua. Bora pros 10 km.', '2026-10-05', 6120, 'amigo', false, '["corrida"]'::jsonb, 4, 'firme', '/fotos/selfie.jpg', 'motor-da-largada', 'chama', '["f10","f06","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Duda', '/fotos/av5.jpg', 'Nova Iguaçu', 'Centro', null, 6120, null, null),
-('iniciante', 5, 'marcos', 'Puxo a Corrida da Praça. Sábado é sagrado.', '2026-10-05', 4050, 'amigo', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/grupo.jpg', 'constante', 'largada', '["f03","f11","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Marcos', '/fotos/av9.jpg', 'Duque de Caxias', 'Centenário', null, 4050, null, null),
-('iniciante', 6, 'lucas', 'Voltando a treinar depois de um tempo.', '2026-10-05', 2210, 'amigo', true, '["corrida","academia","em-casa"]'::jsonb, 2, 'para', '/fotos/amigos.jpg', null, null, '["f01","f02"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Lucas', '/fotos/av10.jpg', 'São João de Meriti', 'Vilar dos Teles', null, 2210, null, null),
-('iniciante', 7, 'bia', 'Primeiro mês de academia e já viciei na corrida de sábado.', '2026-10-12', 2970, 'amigo', true, '["academia","corrida"]'::jsonb, 3, 'zero', '/fotos/amigas.jpg', null, null, '["f01","f03"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Bia', '/fotos/av2.jpg', 'Nova Iguaçu', 'Posse', null, 2970, null, null),
-('iniciante', 8, 'thais', 'Rumo aos 10 km.', '2026-10-05', 5480, 'pessoa', false, '["corrida"]'::jsonb, 3, 'firme', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Thaís', '/fotos/av7.jpg', 'São João de Meriti', 'Centro', null, 5480, null, null),
-('iniciante', 9, 'diego', 'Corro antes do trampo.', '2026-10-05', 4120, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Diego', '/fotos/av1.jpg', 'Duque de Caxias', 'Gramacho', null, 4120, null, null),
-('iniciante', 10, 'carol', 'Fiz a rotina dos 5 km e não parei mais.', '2026-10-05', 3710, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Carol', '/fotos/av2.jpg', 'Belford Roxo', 'Centro', null, 3710, null, null),
-('iniciante', 11, 'rafa', '', '2026-10-05', 2980, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Rafa', '/fotos/av10.jpg', 'Duque de Caxias', 'Vila São Luiz', null, 2980, null, null),
-('iniciante', 12, 'priscila', 'Mãe de dois, corro quando dá.', '2026-10-05', 2240, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Priscila', '/fotos/av6.jpg', 'Nova Iguaçu', 'Comendador Soares', null, 2240, null, null),
-('iniciante', 13, 'wesley', '', '2026-10-05', 3360, 'pessoa', false, '["corrida","academia"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Wesley', '/fotos/av9.jpg', 'Mesquita', 'Centro', null, 3360, null, null),
-('iniciante', 14, 'jessica', 'Do sofá aos 5 km.', '2026-10-05', 2590, 'pessoa', false, '["corrida"]'::jsonb, 3, 'zero', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Jéssica', '/fotos/av5.jpg', 'Nilópolis', 'Olinda', null, 2590, null, null),
-('iniciante', 15, 'bruno', '', '2026-10-05', 1980, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Bruno', '/fotos/av1.jpg', 'Queimados', 'Centro', null, 1980, null, null),
-('iniciante', 16, 'leticia', '', '2026-10-05', 3020, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Letícia', '/fotos/av7.jpg', 'Duque de Caxias', 'Jardim Primavera', null, 3020, null, null),
-('iniciante', 17, 'caio', '', '2026-10-05', 2650, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Caio', '/fotos/av10.jpg', 'Belford Roxo', 'Areia Branca', null, 2650, null, null),
-('iniciante', 18, 'vanessa', 'Caminhada com as vizinhas.', '2026-10-05', 1430, 'pessoa', false, '["caminhada"]'::jsonb, 3, 'zero', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Vanessa', '/fotos/av2.jpg', 'Japeri', 'Engenheiro Pedreira', null, 1430, null, null),
-('iniciante', 19, 'renan', '', '2026-10-05', 2210, 'pessoa', false, '["academia"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Renan', '/fotos/av9.jpg', 'Magé', 'Piabetá', null, 2210, null, null),
-('iniciante', 20, 'kelly', 'Funcional em casa e marmita no domingo.', '2026-10-05', 1870, 'pessoa', false, '["funcional","em-casa"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Kelly', '/fotos/av6.jpg', 'Duque de Caxias', 'Jardim Primavera', null, 1870, null, null),
-('iniciante', 21, 'aline', '', '2026-10-05', 1560, 'pessoa', false, '["caminhada","natacao"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Aline', '/fotos/av5.jpg', 'Nova Iguaçu', 'Cabuçu', null, 1560, null, null),
-('iniciante', 22, 'joao', '', '2026-10-05', 1290, 'pessoa', false, '["caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'João', '/fotos/av10.jpg', 'São João de Meriti', 'Coelho da Rocha', null, 1290, null, null),
-('iniciante', 23, 'leo', 'Começando do zero.', '2026-11-30', 0, 'usuario', true, '["caminhada"]'::jsonb, 3, 'zero', '/fotos/caminhada.jpg', null, 'largada', '["f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, 'roger', 'Léo', '/fotos/av1.jpg', 'Belford Roxo', 'Centro', '1999-07-21', 0, null, null);
+insert into "people" ("persona", "_ordem", "id", "bio", "desde", "xp", "papel", "amigo", "modalidades", "meta_semana", "momento", "capa", "titulo", "moldura", "figurinhas_destaque", "numeros_vitrine", "vitrine_extras", "quem_ve_vitrine", "status", "de_molho", "convidado_por", "nome", "genero", "foto", "cidade", "bairro", "nascimento", "xp_vida", "crn", "socio", "sobrenome") values
+('yuri', 0, 'yuri', 'Treinava e parava. Agora tem grupo.', '2026-10-05', 6620, 'usuario', true, '["corrida","academia","caminhada"]'::jsonb, 3, 'para', '/fotos/grupo.jpg', 'bonde-da-largada', 'chama', '["f01","f11","f07"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Yuri', 'm', '/fotos/av4.jpg', 'Duque de Caxias', 'Centro', '1996-03-14', 6620, null, null, null),
+('yuri', 1, 'roger', 'Nutricionista e sócio da TB3. No Trio, treino de colega.', '2026-10-05', 8240, 'nutricionista', true, '["corrida","academia"]'::jsonb, 4, 'firme', '/fotos/academia.jpg', 'chama-firme', 'onda', '["f10","f12","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', '{"texto":"cheguei na praça","tipo":"cheguei","em":"2026-11-28T05:46:00-03:00"}'::jsonb, false, null, 'Roger', 'm', '/fotos/av8.jpg', 'Duque de Caxias', 'Jardim 25 de Agosto', '1989-08-21', 8240, 'CRN-4 18102233', true, null),
+('yuri', 2, 'ana', 'Nutricionista e sócia da TB3. Adoro quem tá começando.', '2026-10-05', 7310, 'nutricionista', true, '["corrida","academia","caminhada"]'::jsonb, 3, 'firme', '/fotos/caminhada.jpg', 'constante', 'chama', '["f02","f12","f07"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', '{"texto":"tô indo","tipo":"indo","em":"2026-11-28T05:47:00-03:00"}'::jsonb, false, null, 'Ana', 'f', '/fotos/ana.jpg', 'Duque de Caxias', 'Jardim 25 de Agosto', '1992-05-09', 7310, 'CRN-4 18102234', true, null),
+('yuri', 3, 'ju', 'Começando do zero, uma caminhada de cada vez.', '2026-10-19', 4870, 'amigo', true, '["caminhada","natacao"]'::jsonb, 3, 'zero', '/fotos/caminhada.jpg', 'constante', 'largada', '["f01","f05","f09"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Jú', 'f', '/fotos/av6.jpg', 'Duque de Caxias', '25 de Agosto', null, 4870, null, null, 'Santos'),
+('yuri', 4, 'duda', 'Corredora de rua. Bora pros 10 km.', '2026-10-05', 6020, 'amigo', true, '["corrida"]'::jsonb, 4, 'firme', '/fotos/selfie.jpg', 'motor-da-largada', 'chama', '["f10","f06","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Duda', 'f', '/fotos/av5.jpg', 'Nova Iguaçu', 'Centro', null, 6020, null, null, null),
+('yuri', 5, 'marcos', 'Puxo a Corrida da Praça. Sábado é sagrado.', '2026-10-05', 3950, 'amigo', true, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/grupo.jpg', 'constante', 'largada', '["f03","f11","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Marcos', 'm', '/fotos/av9.jpg', 'Duque de Caxias', 'Centenário', null, 3950, null, null, null),
+('yuri', 6, 'lucas', 'Voltando a treinar depois de um tempo.', '2026-10-05', 2110, 'amigo', true, '["corrida","academia","em-casa"]'::jsonb, 2, 'para', '/fotos/amigos.jpg', null, null, '["f01","f02"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Lucas', 'm', '/fotos/av10.jpg', 'São João de Meriti', 'Vilar dos Teles', null, 2110, null, null, null),
+('yuri', 7, 'bia', 'Primeiro mês de academia e já viciei na corrida de sábado.', '2026-10-12', 2870, 'amigo', true, '["academia","corrida"]'::jsonb, 3, 'zero', '/fotos/amigas.jpg', null, null, '["f01","f03"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Bia', 'f', '/fotos/av2.jpg', 'Nova Iguaçu', 'Posse', null, 2870, null, null, null),
+('yuri', 8, 'thais', 'Rumo aos 10 km.', '2026-10-05', 5480, 'pessoa', false, '["corrida"]'::jsonb, 3, 'firme', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Thaís', 'f', '/fotos/av7.jpg', 'São João de Meriti', 'Centro', null, 5480, null, null, null),
+('yuri', 9, 'diego', 'Corro antes do trampo.', '2026-10-05', 4120, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Diego', 'm', '/fotos/av1.jpg', 'Duque de Caxias', 'Gramacho', null, 4120, null, null, null),
+('yuri', 10, 'carol', 'Fiz a rotina dos 5 km e não parei mais.', '2026-10-05', 3710, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Carol', 'f', '/fotos/av2.jpg', 'Belford Roxo', 'Centro', null, 3710, null, null, null),
+('yuri', 11, 'rafa', '', '2026-10-05', 2980, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Rafa', 'm', '/fotos/av10.jpg', 'Duque de Caxias', 'Vila São Luiz', null, 2980, null, null, null),
+('yuri', 12, 'priscila', 'Mãe de dois, corro quando dá.', '2026-10-05', 2240, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Priscila', 'f', '/fotos/av6.jpg', 'Nova Iguaçu', 'Comendador Soares', null, 2240, null, null, null),
+('yuri', 13, 'wesley', '', '2026-10-05', 3360, 'pessoa', false, '["corrida","academia"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Wesley', 'm', '/fotos/av9.jpg', 'Mesquita', 'Centro', null, 3360, null, null, null),
+('yuri', 14, 'jessica', 'Do sofá aos 5 km.', '2026-10-05', 2590, 'pessoa', false, '["corrida"]'::jsonb, 3, 'zero', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Jéssica', 'f', '/fotos/av5.jpg', 'Nilópolis', 'Olinda', null, 2590, null, null, null),
+('yuri', 15, 'bruno', '', '2026-10-05', 1980, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Bruno', 'm', '/fotos/av1.jpg', 'Queimados', 'Centro', null, 1980, null, null, null),
+('yuri', 16, 'leticia', '', '2026-10-05', 3020, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Letícia', 'f', '/fotos/av7.jpg', 'Duque de Caxias', 'Jardim Primavera', null, 3020, null, null, null),
+('yuri', 17, 'caio', '', '2026-10-05', 2650, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Caio', 'm', '/fotos/av10.jpg', 'Belford Roxo', 'Areia Branca', null, 2650, null, null, null),
+('yuri', 18, 'vanessa', 'Caminhada com as vizinhas.', '2026-10-05', 1430, 'pessoa', false, '["caminhada"]'::jsonb, 3, 'zero', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Vanessa', 'f', '/fotos/av2.jpg', 'Japeri', 'Engenheiro Pedreira', null, 1430, null, null, null),
+('yuri', 19, 'renan', '', '2026-10-05', 2210, 'pessoa', false, '["academia"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Renan', 'm', '/fotos/av9.jpg', 'Magé', 'Piabetá', null, 2210, null, null, null),
+('yuri', 20, 'kelly', 'Funcional em casa e marmita no domingo.', '2026-10-05', 1870, 'pessoa', false, '["funcional","em-casa"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Kelly', 'f', '/fotos/av6.jpg', 'Duque de Caxias', 'Jardim Primavera', null, 1870, null, null, null),
+('yuri', 21, 'aline', '', '2026-10-05', 1560, 'pessoa', false, '["caminhada","natacao"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Aline', 'f', '/fotos/av5.jpg', 'Nova Iguaçu', 'Cabuçu', null, 1560, null, null, null),
+('yuri', 22, 'joao', '', '2026-10-05', 1290, 'pessoa', false, '["caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'João', 'm', '/fotos/av10.jpg', 'São João de Meriti', 'Coelho da Rocha', null, 1290, null, null, null),
+('iniciante', 0, 'yuri', 'Treinava e parava. Agora tem grupo.', '2026-10-05', 7290, 'amigo', false, '["corrida","academia","caminhada"]'::jsonb, 3, 'para', '/fotos/grupo.jpg', 'bonde-da-largada', 'chama', '["f01","f11","f07"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Yuri', 'm', '/fotos/av4.jpg', 'Duque de Caxias', 'Centro', '1996-03-14', 7290, null, null, null),
+('iniciante', 1, 'roger', 'Nutricionista e sócio da TB3. No Trio, treino de colega.', '2026-10-05', 8610, 'nutricionista', true, '["corrida","academia"]'::jsonb, 4, 'firme', '/fotos/academia.jpg', 'chama-firme', 'onda', '["f10","f12","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Roger', 'm', '/fotos/av8.jpg', 'Duque de Caxias', 'Jardim 25 de Agosto', '1989-08-21', 8610, 'CRN-4 18102233', true, null),
+('iniciante', 2, 'ana', 'Nutricionista e sócia da TB3. Adoro quem tá começando.', '2026-10-05', 7680, 'nutricionista', true, '["corrida","academia","caminhada"]'::jsonb, 3, 'firme', '/fotos/caminhada.jpg', 'constante', 'chama', '["f02","f12","f07"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Ana', 'f', '/fotos/ana.jpg', 'Duque de Caxias', 'Jardim 25 de Agosto', '1992-05-09', 7680, 'CRN-4 18102234', true, null),
+('iniciante', 3, 'ju', 'Começando do zero, uma caminhada de cada vez.', '2026-10-19', 4970, 'amigo', true, '["caminhada","natacao"]'::jsonb, 3, 'zero', '/fotos/caminhada.jpg', 'constante', 'largada', '["f01","f05","f09"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Jú', 'f', '/fotos/av6.jpg', 'Duque de Caxias', '25 de Agosto', null, 4970, null, null, 'Santos'),
+('iniciante', 4, 'duda', 'Corredora de rua. Bora pros 10 km.', '2026-10-05', 6120, 'amigo', false, '["corrida"]'::jsonb, 4, 'firme', '/fotos/selfie.jpg', 'motor-da-largada', 'chama', '["f10","f06","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Duda', 'f', '/fotos/av5.jpg', 'Nova Iguaçu', 'Centro', null, 6120, null, null, null),
+('iniciante', 5, 'marcos', 'Puxo a Corrida da Praça. Sábado é sagrado.', '2026-10-05', 4050, 'amigo', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/grupo.jpg', 'constante', 'largada', '["f03","f11","f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Marcos', 'm', '/fotos/av9.jpg', 'Duque de Caxias', 'Centenário', null, 4050, null, null, null),
+('iniciante', 6, 'lucas', 'Voltando a treinar depois de um tempo.', '2026-10-05', 2210, 'amigo', true, '["corrida","academia","em-casa"]'::jsonb, 2, 'para', '/fotos/amigos.jpg', null, null, '["f01","f02"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Lucas', 'm', '/fotos/av10.jpg', 'São João de Meriti', 'Vilar dos Teles', null, 2210, null, null, null),
+('iniciante', 7, 'bia', 'Primeiro mês de academia e já viciei na corrida de sábado.', '2026-10-12', 2970, 'amigo', true, '["academia","corrida"]'::jsonb, 3, 'zero', '/fotos/amigas.jpg', null, null, '["f01","f03"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Bia', 'f', '/fotos/av2.jpg', 'Nova Iguaçu', 'Posse', null, 2970, null, null, null),
+('iniciante', 8, 'thais', 'Rumo aos 10 km.', '2026-10-05', 5480, 'pessoa', false, '["corrida"]'::jsonb, 3, 'firme', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Thaís', 'f', '/fotos/av7.jpg', 'São João de Meriti', 'Centro', null, 5480, null, null, null),
+('iniciante', 9, 'diego', 'Corro antes do trampo.', '2026-10-05', 4120, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Diego', 'm', '/fotos/av1.jpg', 'Duque de Caxias', 'Gramacho', null, 4120, null, null, null),
+('iniciante', 10, 'carol', 'Fiz a rotina dos 5 km e não parei mais.', '2026-10-05', 3710, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Carol', 'f', '/fotos/av2.jpg', 'Belford Roxo', 'Centro', null, 3710, null, null, null),
+('iniciante', 11, 'rafa', '', '2026-10-05', 2980, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Rafa', 'm', '/fotos/av10.jpg', 'Duque de Caxias', 'Vila São Luiz', null, 2980, null, null, null),
+('iniciante', 12, 'priscila', 'Mãe de dois, corro quando dá.', '2026-10-05', 2240, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Priscila', 'f', '/fotos/av6.jpg', 'Nova Iguaçu', 'Comendador Soares', null, 2240, null, null, null),
+('iniciante', 13, 'wesley', '', '2026-10-05', 3360, 'pessoa', false, '["corrida","academia"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Wesley', 'm', '/fotos/av9.jpg', 'Mesquita', 'Centro', null, 3360, null, null, null),
+('iniciante', 14, 'jessica', 'Do sofá aos 5 km.', '2026-10-05', 2590, 'pessoa', false, '["corrida"]'::jsonb, 3, 'zero', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Jéssica', 'f', '/fotos/av5.jpg', 'Nilópolis', 'Olinda', null, 2590, null, null, null),
+('iniciante', 15, 'bruno', '', '2026-10-05', 1980, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Bruno', 'm', '/fotos/av1.jpg', 'Queimados', 'Centro', null, 1980, null, null, null),
+('iniciante', 16, 'leticia', '', '2026-10-05', 3020, 'pessoa', false, '["corrida","caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Letícia', 'f', '/fotos/av7.jpg', 'Duque de Caxias', 'Jardim Primavera', null, 3020, null, null, null),
+('iniciante', 17, 'caio', '', '2026-10-05', 2650, 'pessoa', false, '["corrida"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Caio', 'm', '/fotos/av10.jpg', 'Belford Roxo', 'Areia Branca', null, 2650, null, null, null),
+('iniciante', 18, 'vanessa', 'Caminhada com as vizinhas.', '2026-10-05', 1430, 'pessoa', false, '["caminhada"]'::jsonb, 3, 'zero', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Vanessa', 'f', '/fotos/av2.jpg', 'Japeri', 'Engenheiro Pedreira', null, 1430, null, null, null),
+('iniciante', 19, 'renan', '', '2026-10-05', 2210, 'pessoa', false, '["academia"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Renan', 'm', '/fotos/av9.jpg', 'Magé', 'Piabetá', null, 2210, null, null, null),
+('iniciante', 20, 'kelly', 'Funcional em casa e marmita no domingo.', '2026-10-05', 1870, 'pessoa', false, '["funcional","em-casa"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Kelly', 'f', '/fotos/av6.jpg', 'Duque de Caxias', 'Jardim Primavera', null, 1870, null, null, null),
+('iniciante', 21, 'aline', '', '2026-10-05', 1560, 'pessoa', false, '["caminhada","natacao"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'Aline', 'f', '/fotos/av5.jpg', 'Nova Iguaçu', 'Cabuçu', null, 1560, null, null, null),
+('iniciante', 22, 'joao', '', '2026-10-05', 1290, 'pessoa', false, '["caminhada"]'::jsonb, 3, 'para', '/fotos/hero.jpg', null, null, '[]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, null, 'João', 'm', '/fotos/av10.jpg', 'São João de Meriti', 'Coelho da Rocha', null, 1290, null, null, null),
+('iniciante', 23, 'leo', 'Começando do zero.', '2026-11-30', 0, 'usuario', true, '["caminhada"]'::jsonb, 3, 'zero', '/fotos/caminhada.jpg', null, 'largada', '["f01"]'::jsonb, '["treinos","emGrupo","sozinho"]'::jsonb, '{"cidade":true,"ultimosTreinos":true,"metaSemana":false}'::jsonb, 'grupos', null, false, 'roger', 'Léo', 'm', '/fotos/av1.jpg', 'Belford Roxo', 'Centro', '1999-07-21', 0, null, null, null);
 
 -- groups
 drop table if exists "groups" cascade;
@@ -2889,8 +2891,8 @@ alter table "meta" enable row level security;
 create policy "leitura publica" on "meta" for select to anon, authenticated using (true);
 grant select on "meta" to anon, authenticated;
 insert into "meta" ("persona", "seed_version", "version", "me_id", "clock", "data") values
-('yuri', '2', '2', 'yuri', '2026-11-28T05:50:00-03:00', '{"seedVersion":"2","persona":"yuri","temporadaAtual":"T1","proximoId":1000,"proximoCupom":0,"momento":"antes","premiumAvisos":0,"aoVivoHoje":1284}'::jsonb),
-('iniciante', '2', '2', 'leo', '2026-11-30T07:30:00-03:00', '{"seedVersion":"2","persona":"iniciante","temporadaAtual":"T1","proximoId":1022,"proximoCupom":0,"momento":"iniciante","premiumAvisos":0,"aoVivoHoje":1284}'::jsonb);
+('yuri', '3', '3', 'yuri', '2026-11-28T05:50:00-03:00', '{"seedVersion":"3","persona":"yuri","temporadaAtual":"T1","proximoId":1000,"proximoCupom":0,"momento":"antes","premiumAvisos":0,"aoVivoHoje":1284}'::jsonb),
+('iniciante', '3', '3', 'leo', '2026-11-30T07:30:00-03:00', '{"seedVersion":"3","persona":"iniciante","temporadaAtual":"T1","proximoId":1022,"proximoCupom":0,"momento":"iniciante","premiumAvisos":0,"aoVivoHoje":1284}'::jsonb);
 
 -- viewer_state: o estado salvo de cada aparelho (viewer_id vem do cookie/localStorage do navegador)
 create table if not exists "viewer_state" (
@@ -2908,9 +2910,273 @@ create policy "aparelho le" on "viewer_state" for select to anon, authenticated 
 create policy "aparelho cria" on "viewer_state" for insert to anon, authenticated with check (true);
 create policy "aparelho atualiza" on "viewer_state" for update to anon, authenticated using (true) with check (true);
 grant select, insert, update on "viewer_state" to anon, authenticated;
+-- um limite de tamanho por linha (a chave anon é pública: ninguém enche o banco com um estado gigante)
+alter table "viewer_state" drop constraint if exists "viewer_state_tamanho";
+alter table "viewer_state" add constraint "viewer_state_tamanho" check (length("viewer_id") <= 80 and octet_length("data"::text) <= 3000000) not valid;
+
+-- ───────────── contas da demonstração (Yuri, Roger e Ana) ─────────────
+-- Cada conta tem o seu estado (tabela estados, por persona) e o seu perfil público (tabela perfis).
+-- RLS ligado e nenhuma policy de escrita: anon e authenticated só chegam nas tabelas pelas funções
+-- security definer abaixo (e leem perfis). As senhas são conferidas com bcrypt (pgcrypto).
+create extension if not exists pgcrypto with schema extensions;
+
+create table if not exists public.contas (
+  id text primary key,
+  usuario text not null unique,
+  senha_hash text not null,
+  criado timestamptz not null default now()
+);
+create table if not exists public.sessoes (
+  token uuid primary key default gen_random_uuid(),
+  conta text not null references public.contas (id) on delete cascade,
+  criado timestamptz not null default now(),
+  ultimo_uso timestamptz not null default now()
+);
+create index if not exists sessoes_conta_idx on public.sessoes (conta);
+-- tentativas erradas de entrar (limite: 20 em 10 minutos por usuário)
+create table if not exists public.tentativas (
+  usuario text not null,
+  em timestamptz not null default now()
+);
+create index if not exists tentativas_usuario_idx on public.tentativas (usuario, em);
+create table if not exists public.estados (
+  conta text not null references public.contas (id) on delete cascade,
+  persona text not null,
+  seed_version text not null,
+  data jsonb not null,
+  atualizado timestamptz not null default now(),
+  primary key (conta, persona)
+);
+create table if not exists public.perfis (
+  conta text primary key references public.contas (id) on delete cascade,
+  nome text not null,
+  sobrenome text,
+  apelido text,
+  foto text,
+  capa text,
+  bio text,
+  bairro text,
+  cidade text,
+  genero text,
+  atualizado timestamptz not null default now()
+);
+alter table public.contas enable row level security;
+alter table public.sessoes enable row level security;
+alter table public.estados enable row level security;
+alter table public.perfis enable row level security;
+alter table public.tentativas enable row level security;
+revoke all on table public.contas, public.sessoes, public.estados, public.perfis, public.tentativas from anon, authenticated;
+grant select on table public.perfis to anon, authenticated;
+drop policy if exists "perfis leitura publica" on public.perfis;
+create policy "perfis leitura publica" on public.perfis for select to anon, authenticated using (true);
+
+insert into public.contas (id, usuario, senha_hash) values
+('yuri', 'yuri', '$2a$10$EdnHXyM9rQF/z8GztOr25u2u5hWyRRnYhoz9YLJGde7SX2g7bCJ1m'),
+('roger', 'roger', '$2a$10$30stN7Ayp7vnyJ0ajrM48.jaaleQAd5VSFaE.6B8S.jc1E3QckbW6'),
+('ana', 'ana', '$2a$10$SEQ3QWc2ZoDDooLJ9hX5aeYexNjzcQ.o2IurWB20MWPdRHcR6Y.wW')
+on conflict do nothing;
+
+-- a conta dona de um token (e marca o último uso). Só as outras funções chamam.
+-- A sessão vence depois de 60 dias sem uso.
+create or replace function public._conta_da_sessao(p_token uuid)
+returns text
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $fn$
+declare
+  v_conta text;
+begin
+  update public.sessoes s set ultimo_uso = now() where s.token = p_token and s.ultimo_uso > now() - interval '60 days' returning s.conta into v_conta;
+  if v_conta is null then
+    raise exception 'sessao invalida' using errcode = '28000';
+  end if;
+  return v_conta;
+end;
+$fn$;
+revoke all on function public._conta_da_sessao(uuid) from public, anon, authenticated;
+
+-- entrar(usuario, senha) → { token, conta, nome } ou null (usuário ou senha não conferem).
+-- Usuário que não existe leva o mesmo tempo (um bcrypt de mentira). Depois de 20 tentativas erradas em
+-- 10 minutos, o usuário fica bloqueado por um tempo (erro 'muitas tentativas').
+create or replace function public.entrar(usuario text, senha text)
+returns jsonb
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $fn$
+#variable_conflict use_column
+declare
+  v_usuario text := left(lower(btrim(coalesce(entrar.usuario, ''))), 40);
+  v_conta public.contas%rowtype;
+  v_token uuid;
+  v_nome text;
+begin
+  delete from public.tentativas t where t.em < now() - interval '1 day';
+  if (select count(*) from public.tentativas t where t.usuario = v_usuario and t.em > now() - interval '10 minutes') >= 20 then
+    raise exception 'muitas tentativas' using errcode = 'P0001';
+  end if;
+  select * into v_conta from public.contas c where c.usuario = v_usuario;
+  if not found then
+    perform extensions.crypt(coalesce(entrar.senha, ''), extensions.gen_salt('bf', 10));
+    insert into public.tentativas (usuario) values (v_usuario);
+    return null;
+  end if;
+  if v_conta.senha_hash is distinct from extensions.crypt(coalesce(entrar.senha, ''), v_conta.senha_hash) then
+    insert into public.tentativas (usuario) values (v_usuario);
+    return null;
+  end if;
+  delete from public.tentativas t where t.usuario = v_usuario;
+  delete from public.sessoes s where s.conta = v_conta.id and s.ultimo_uso < now() - interval '60 days';
+  insert into public.sessoes (conta) values (v_conta.id) returning token into v_token;
+  select p.nome into v_nome from public.perfis p where p.conta = v_conta.id;
+  return jsonb_build_object('token', v_token, 'conta', v_conta.id, 'nome', coalesce(v_nome, initcap(v_conta.id)));
+end;
+$fn$;
+
+-- sair(token): encerra a sessão
+create or replace function public.sair(token uuid)
+returns void
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $fn$
+#variable_conflict use_column
+begin
+  delete from public.sessoes s where s.token = sair.token;
+end;
+$fn$;
+
+-- carregar_estado(token, persona) → { seed_version, data, atualizado } ou null (nada salvo ainda)
+create or replace function public.carregar_estado(token uuid, persona text)
+returns jsonb
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $fn$
+#variable_conflict use_column
+declare
+  v_conta text;
+  v_estado public.estados%rowtype;
+begin
+  v_conta := public._conta_da_sessao(carregar_estado.token);
+  select * into v_estado from public.estados e where e.conta = v_conta and e.persona = carregar_estado.persona;
+  if not found then
+    return null;
+  end if;
+  return jsonb_build_object('seed_version', v_estado.seed_version, 'data', v_estado.data, 'atualizado', v_estado.atualizado);
+end;
+$fn$;
+
+-- salvar_estado(token, persona, seed_version, data, base) → { atualizado } ou { conflito: true, atualizado }.
+-- base: o "atualizado" da versão do banco em que a cópia do aparelho se baseia. Se outro aparelho gravou
+-- depois (ou o aparelho nunca viu a versão que está no banco), não grava: devolve conflito e o app abre a do banco.
+drop function if exists public.salvar_estado(uuid, text, text, jsonb);
+create or replace function public.salvar_estado(token uuid, persona text, seed_version text, data jsonb, base text default null)
+returns jsonb
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $fn$
+#variable_conflict use_column
+declare
+  v_conta text;
+  v_quando timestamptz := clock_timestamp();
+  v_atual public.estados%rowtype;
+begin
+  v_conta := public._conta_da_sessao(salvar_estado.token);
+  if salvar_estado.persona is null or salvar_estado.persona not in ('yuri', 'iniciante') then
+    raise exception 'persona invalida' using errcode = '22023';
+  end if;
+  if salvar_estado.data is null or jsonb_typeof(salvar_estado.data) <> 'object' then
+    raise exception 'estado invalido' using errcode = '22023';
+  end if;
+  if pg_column_size(salvar_estado.data) > 8000000 then
+    raise exception 'estado grande demais' using errcode = '54000';
+  end if;
+  select * into v_atual from public.estados e where e.conta = v_conta and e.persona = salvar_estado.persona for update;
+  if found and v_atual.seed_version = coalesce(salvar_estado.seed_version, '')
+     and (nullif(salvar_estado.base, '') is null or v_atual.atualizado is distinct from nullif(salvar_estado.base, '')::timestamptz) then
+    return jsonb_build_object('conflito', true, 'atualizado', v_atual.atualizado);
+  end if;
+  insert into public.estados as e (conta, persona, seed_version, data, atualizado)
+  values (v_conta, salvar_estado.persona, coalesce(salvar_estado.seed_version, ''), salvar_estado.data, v_quando)
+  on conflict on constraint estados_pkey do update
+    set seed_version = excluded.seed_version, data = excluded.data, atualizado = excluded.atualizado;
+  return jsonb_build_object('atualizado', v_quando);
+end;
+$fn$;
+
+-- salvar_perfil(token, perfil): o perfil público da conta (os colegas veem no Trio deles).
+-- Campo que não vem no perfil fica como está; campo que vem vazio apaga (foto, capa, bairro, cidade).
+-- Foto e capa: um caminho de /fotos do app ou uma imagem JPEG/PNG/WebP em data URL (base64 inteiro, sem nada
+-- depois), até 400 mil (foto) e 600 mil (capa) caracteres. Fora disso, erro 22023 (nada é gravado).
+create or replace function public.salvar_perfil(token uuid, perfil jsonb)
+returns jsonb
+language plpgsql
+security definer
+set search_path = public, pg_temp
+as $fn$
+#variable_conflict use_column
+declare
+  v_conta text;
+  v_foto text := nullif(btrim(salvar_perfil.perfil ->> 'foto'), '');
+  v_capa text := nullif(btrim(salvar_perfil.perfil ->> 'capa'), '');
+  v_quando timestamptz := clock_timestamp();
+begin
+  v_conta := public._conta_da_sessao(salvar_perfil.token);
+  if salvar_perfil.perfil is null or jsonb_typeof(salvar_perfil.perfil) <> 'object' then
+    raise exception 'perfil invalido' using errcode = '22023';
+  end if;
+  if v_foto is not null and not ((v_foto ~ '^/fotos/[A-Za-z0-9._-]+$') or (length(v_foto) <= 400000 and v_foto ~ '^data:image/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$')) then
+    raise exception 'foto invalida' using errcode = '22023';
+  end if;
+  if v_capa is not null and not ((v_capa ~ '^/fotos/[A-Za-z0-9._-]+$') or (length(v_capa) <= 600000 and v_capa ~ '^data:image/(jpeg|png|webp);base64,[A-Za-z0-9+/]+={0,2}$')) then
+    raise exception 'capa invalida' using errcode = '22023';
+  end if;
+  insert into public.perfis as p (conta, nome, sobrenome, apelido, foto, capa, bio, bairro, cidade, genero, atualizado)
+  values (
+    v_conta,
+    coalesce(left(nullif(btrim(salvar_perfil.perfil ->> 'nome'), ''), 40), initcap(v_conta)),
+    left(nullif(btrim(salvar_perfil.perfil ->> 'sobrenome'), ''), 60),
+    left(nullif(btrim(salvar_perfil.perfil ->> 'apelido'), ''), 40),
+    v_foto,
+    v_capa,
+    left(coalesce(salvar_perfil.perfil ->> 'bio', ''), 200),
+    left(nullif(btrim(salvar_perfil.perfil ->> 'bairro'), ''), 60),
+    left(nullif(btrim(salvar_perfil.perfil ->> 'cidade'), ''), 60),
+    case when salvar_perfil.perfil ->> 'genero' in ('m', 'f') then salvar_perfil.perfil ->> 'genero' end,
+    v_quando
+  )
+  on conflict on constraint perfis_pkey do update set
+    nome = excluded.nome,
+    sobrenome = excluded.sobrenome,
+    apelido = excluded.apelido,
+    foto = case when salvar_perfil.perfil ? 'foto' then excluded.foto else p.foto end,
+    capa = case when salvar_perfil.perfil ? 'capa' then excluded.capa else p.capa end,
+    bio = case when salvar_perfil.perfil ? 'bio' then excluded.bio else p.bio end,
+    bairro = case when salvar_perfil.perfil ? 'bairro' then excluded.bairro else p.bairro end,
+    cidade = case when salvar_perfil.perfil ? 'cidade' then excluded.cidade else p.cidade end,
+    genero = coalesce(excluded.genero, p.genero),
+    atualizado = excluded.atualizado;
+  return jsonb_build_object('atualizado', v_quando);
+end;
+$fn$;
+
+revoke all on function public.entrar(text, text) from public;
+revoke all on function public.sair(uuid) from public;
+revoke all on function public.carregar_estado(uuid, text) from public;
+revoke all on function public.salvar_estado(uuid, text, text, jsonb, text) from public;
+revoke all on function public.salvar_perfil(uuid, jsonb) from public;
+grant execute on function public.entrar(text, text) to anon, authenticated;
+grant execute on function public.sair(uuid) to anon, authenticated;
+grant execute on function public.carregar_estado(uuid, text) to anon, authenticated;
+grant execute on function public.salvar_estado(uuid, text, text, jsonb, text) to anon, authenticated;
+grant execute on function public.salvar_perfil(uuid, jsonb) to anon, authenticated;
 
 commit;
 
 -- Conferência rápida (rode depois, se quiser):
 -- select persona, seed_version, me_id, clock from meta;
 -- select count(*) from activities where persona = 'yuri';  -- 157
+-- select id, usuario from contas;  -- yuri, roger, ana

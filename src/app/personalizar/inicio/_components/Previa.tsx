@@ -8,6 +8,7 @@ import { fmtHoras, fmtKm, fmtNum, horaCurta } from '@/lib/economy'
 import type { Tamanho, WidgetId } from '@/lib/types'
 import { ENTRAR_MODALIDADE, FOTO_MODALIDADE, NOME_MODALIDADE, estadoSequencia, estadoTreinar, fraseTreino, grupoAgora, podioInicio, premiosGratisGanhos, proximoGratis, proximoPremioReal } from '@/app/(inicio)/_lib/inicio'
 import { Copo, DiasSemana } from '@/app/(inicio)/_components/w/comum'
+import { gEu, nomesNutris } from '@/lib/pessoa'
 
 export function Previa({ id, size }: { id: WidgetId; size: Tamanho }) {
   const { db } = useDB()
@@ -76,7 +77,7 @@ export function Previa({ id, size }: { id: WidgetId; size: Tamanho }) {
                 Entrar com QR
               </div>
               <div className="c-btn sec sm in" style={{ height: 38, fontSize: 'calc(13px * var(--c-fs))' }}>
-                Treinar sozinho
+                {`Treinar ${gEu(db, 'sozinho', 'sozinha')}`}
               </div>
             </div>
           )}
@@ -92,7 +93,7 @@ export function Previa({ id, size }: { id: WidgetId; size: Tamanho }) {
           <span className="c-col c-f1">
             <span className="c-b">{t?.titulo ?? 'Dica do dia'}</span>
             <span className="c-xs" style={{ color: 'var(--c-inv-mute)' }}>
-              {autor?.nome ?? 'Roger e Ana'} · orientação geral
+              {autor?.nome ?? nomesNutris(db)} · orientação geral
             </span>
           </span>
         </div>

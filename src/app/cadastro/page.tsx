@@ -15,6 +15,7 @@ import { Visual } from './_components/Visual'
 import { FotoSheet } from './_components/FotoSheet'
 import { DIAS_OPCOES, MODALIDADES_FOTO, MODALIDADES_OPT, formDe, mascaraData, salvarPerfil, validar, type Erros, type Escolha, type FormPerfil } from './_lib/cadastro'
 import { MOMENTOS, amigosNoApp, ele, genteQueTreinaJunto, juntar, noGrupo, quemTeEspera } from './_lib/entrada'
+import { eles } from '@/lib/pessoa'
 
 const fs = (px: number) => `calc(${px}px * var(--c-dz) * var(--c-fs))`
 
@@ -276,7 +277,7 @@ function Formulario() {
             </span>
             <span className="c-sm c-f1">
               {juntar(espera.pessoas.map((p) => p.nome))} já {espera.pessoas.length === 1 ? 'tá' : 'tão'} {noGrupo(espera.grupo).slice(0, 2)} <b className="c-tg">{espera.grupo.nome}</b>. Com foto,{' '}
-              {espera.pessoas.length === 1 ? `${ele(espera.pessoas[0]).toLowerCase()} te acha` : 'eles te acham'} rapidinho.
+              {espera.pessoas.length === 1 ? `${ele(espera.pessoas[0]).toLowerCase()} te acha` : `${eles(espera.pessoas)} te acham`} rapidinho.
             </span>
           </div>
         )}

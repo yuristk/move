@@ -7,6 +7,7 @@ import { useDB, useMe } from '@/lib/store'
 import { now, fmtDiaLongo } from '@/lib/clock'
 import { R } from '@/lib/routes'
 import * as S from '@/lib/selectors'
+import { deArt } from '@/lib/pessoa'
 
 export function InicioHeader({ preview }: { preview?: boolean }) {
   const { db, update } = useDB()
@@ -24,7 +25,7 @@ export function InicioHeader({ preview }: { preview?: boolean }) {
   return (
     <div className="c-row" style={{ gap: 12 }}>
       <Link href={R.perfil} aria-label="Seu perfil" style={{ flex: 'none', display: 'flex', borderRadius: '50%' }}>
-        <img className="c-av me" src={me?.foto || '/fotos/av1.jpg'} alt={`Foto ${me?.id === 'ana' ? 'da' : 'do'} ${nome}`} style={{ width: 52, height: 52 }} />
+        <img className="c-av me" src={me?.foto || '/fotos/av1.jpg'} alt={`Foto ${deArt(me)} ${nome}`} style={{ width: 52, height: 52 }} />
       </Link>
       <div className="c-col c-f1">
         <span className="c-mute c-xs">{fmtDiaLongo(now(db))}</span>

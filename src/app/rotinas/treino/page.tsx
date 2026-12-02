@@ -17,8 +17,11 @@ import { ALTURA_BLOCO, FALA_BLOCO, NOME_BLOCO, TOM_BLOCO, kmEstimado, lugarDoTre
 import { calar, falar, temVoz, vibrar } from '../_lib/voz'
 import { SeloVerificado } from '../_components/icones'
 import { FotoPro } from '@/app/profissionais/_components/FotoPro'
+import { gEu } from '@/lib/pessoa'
+import { chaveDaSessao } from '@/lib/persist'
 
-const CHAVE = 'tb3:rotina-player:v1'
+// por sessão (conta ou visitante): o player de uma conta não aparece pra outra no mesmo aparelho
+const CHAVE = () => chaveDaSessao('tb3:rotina-player:v1')
 
 interface Estado {
   v: 1
@@ -35,7 +38,7 @@ interface Estado {
 
 function ler(): Estado | null {
   try {
-    const x = JSON.parse(localStorage.getItem(CHAVE) ?? 'null') as Estado | null
+    const x = JSON.parse(localStorage.getItem(CHAVE()) ?? 'null') as Estado | null
     return x && x.v === 1 ? x : null
   } catch {
     return null
@@ -43,8 +46,8 @@ function ler(): Estado | null {
 }
 function gravar(e: Estado | null) {
   try {
-    if (e) localStorage.setItem(CHAVE, JSON.stringify(e))
-    else localStorage.removeItem(CHAVE)
+    if (e) localStorage.setItem(CHAVE(), JSON.stringify(e))
+    else localStorage.removeItem(CHAVE())
   } catch {
     // aparelho sem armazenamento: o player segue só na memória
   }
@@ -298,7 +301,7 @@ function Player() {
       <div className="c-hd" style={{ alignItems: 'flex-end' }}>
         <BackButton href={R.rotinas} label={e.rodando ? 'Voltar pras rotinas (o treino continua rodando)' : 'Voltar pras rotinas'} />
         <div className="c-col c-f1" style={{ gap: 2, minWidth: 0 }}>
-          <span className="c-lbl">Sozinho com áudio guiado</span>
+          <span className="c-lbl">{`${gEu(db, 'Sozinho', 'Sozinha')} com áudio guiado`}</span>
           <h1 className="c-d c-h1">Treino {t.n}</h1>
         </div>
         <button type="button" className="c-icobtn" aria-pressed={som} aria-label={som ? 'Voz no fone ligada. Desligar' : 'Voz no fone desligada. Ligar'} onClick={() => setSom((s) => !s)}>

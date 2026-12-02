@@ -11,6 +11,7 @@ import type { Challenge, Group } from '@/lib/types'
 import { ateQuando, capaPos, comecaQuando, doGrupo, doGrupoCurto, emQuanto, fmtValor, meuRsvp, nomeModalidade, nomesComVoce, periodo, quandoCurto, seloArte, sessoesDoGrupo, treinoDeHojeDoGrupo, treinosNoPeriodo, unidadeDesafio } from '@/app/grupos/_lib/grupos'
 import { Chama, SeloIcone } from '@/app/grupos/_components/ui'
 import { useRsvp } from '@/app/grupos/_components/useRsvp'
+import { gEu } from '@/lib/pessoa'
 
 const NOME_DIA = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado']
 const IcoGrupo = () => (
@@ -105,7 +106,7 @@ export function SemanalCard({ g }: { g: Group }) {
                     <div key={i} className="c-col c-ctr" style={{ gap: 4 }}>
                       <span
                         role="img"
-                        aria-label={`${nomeDia}: ${nomeModalidade(x.modalidade).toLowerCase()} ${x.emGrupo ? 'em grupo' : 'sozinho'}`}
+                        aria-label={`${nomeDia}: ${nomeModalidade(x.modalidade).toLowerCase()} ${x.emGrupo ? 'em grupo' : gEu(db, 'sozinho', 'sozinha')}`}
                         style={{ width: '100%', height: 40, borderRadius: 12, background: x.emGrupo ? 'var(--c-grp)' : 'var(--c-solo-pat), var(--c-solo)', color: x.emGrupo ? 'var(--c-grp-ink)' : 'var(--c-solo-ink)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}
                       >
                         {x.emGrupo ? <IcoGrupo /> : <IcoSozinho />}

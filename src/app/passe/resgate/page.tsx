@@ -16,6 +16,7 @@ import { dataCurta, diaSemanaCurto, hhmm, nomeModalidade, nomePremio, quandoEven
 import { Ingresso } from './_components/Ingresso'
 import { AcademiaSheet, AutorizarSheet, AvisarSheet, QRSheet, TurmaSheet } from './_components/Folhas'
 import { ajustesResgate, encontroDeRetirada, idLembrete, mexerResgate, pontosDeRetirada, quandoLembrar, tipoResgate, xpDoEncontro } from './_lib/resgate'
+import { fotoNutri, nomesNutris, nutri } from '@/lib/pessoa'
 
 const chev = (
   <svg className="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
@@ -372,10 +373,10 @@ function Resgate() {
           )}
           {dica && (
             <Link className="c-li" href={R.dica(dica.id)}>
-              <img className="c-av" src={S.pessoa(db, dica.autorId === 'roger' ? 'roger' : 'ana')?.foto ?? '/fotos/ana.jpg'} alt={`${dica.autorId === 'roger' ? 'Roger' : 'Ana'}, nutricionista`} />
+              <img className="c-av" src={fotoNutri(db, dica.autorId === 'roger' ? 'roger' : 'ana')} alt={`${dica.autorId === 'ambos' ? `${nomesNutris(db)}, nutricionistas` : `${nutri(db, dica.autorId).nome}, nutricionista`}`} />
               <span className="c-col c-f1">
                 <b className="c-b">
-                  {dica.autorId === 'roger' ? 'Roger' : 'Ana'}: {dica.titulo.charAt(0).toLowerCase() + dica.titulo.slice(1)}
+                  {dica.autorId === 'ambos' ? nomesNutris(db) : nutri(db, dica.autorId).nome}: {dica.titulo.charAt(0).toLowerCase() + dica.titulo.slice(1)}
                 </b>
                 <span className="c-xs c-mute">{dica.aviso}</span>
               </span>

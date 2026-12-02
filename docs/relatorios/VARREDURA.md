@@ -19,6 +19,8 @@ Como rodar de novo: `node scripts/varredura.cjs` (matriz completa) ou `node scri
 
 ## erro (6)
 
+> Nota da medição independente (2 dez, 15h25 UTC): os 6 erros abaixo são do mesmo instante, no estado yuri/antes/completo/dourada, quando o processo do servidor de desenvolvimento reiniciou sozinho (14h51; ERR_CONNECTION_RESET/REFUSED e o chunk do HMR). Reabertas depois em Dourada, /personalizar/widgets, /personalizar/widgets/catalogo e /premium respondem 200 sem pageerror, console.error nem requisição falha. Não são defeito do código. tsc --noEmit: 0 erros. NEXT_DIST_DIR=.next-build npm run build: ok (56 páginas).
+
 - **personalizacao** · pageerror: Failed to load chunk /_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js from module [turbopack]/browser/dev/hmr-client/hmr-client.ts [app-client] (ecmascript, async loader)
   - 1 rota(s): `/personalizar/widgets` · 1 estado(s): yuri/antes/completo/dourada
 - **personalizacao** · console.error: Failed to load resource: net::ERR_CONNECTION_RESET

@@ -9,6 +9,7 @@ import type { Sticker } from '@/lib/types'
 import { Figurinha } from './Figurinha'
 import { Moldura, SeloSequencia } from './Moldura'
 import { diaCurto, juntar, nomeDaCapa, partesDist, posDaCapa, tempoTreino, tituloTreino, unidadeDe, vitrineDe, type VitrineRascunho } from '../_lib/perfil'
+import { deArt, gEu } from '@/lib/pessoa'
 
 const fs = (px: number): CSSProperties => ({ fontSize: `calc(${px}px * var(--c-dz) * var(--c-fs))` })
 
@@ -36,7 +37,7 @@ export function VitrinePreview({ r, topo, grande }: { r: VitrineRascunho; topo?:
       </div>
       <div className="c-col" style={{ position: 'relative', padding: '0 16px 14px', gap: 0 }}>
         <div className="c-row" style={{ marginTop: grande ? -56 : -50, alignItems: 'flex-end', gap: 8 }}>
-          <Moldura id={r.moldura} foto={me.foto} size={lado} anel={5} aro="var(--c-card)" aroW={3} alt={`Foto ${me.nome === 'Yuri' ? 'do' : 'de'} ${me.nome}${moldura ? ` com a moldura ${moldura.nome}` : ''}`}>
+          <Moldura id={r.moldura} foto={me.foto} size={lado} anel={5} aro="var(--c-card)" aroW={3} alt={`Foto ${deArt(me)} ${me.nome}${moldura ? ` com a moldura ${moldura.nome}` : ''}`}>
             {modo.passe && seq && seq.semanas > 0 ? <SeloSequencia semanas={seq.semanas} label={`Sequência do ${g!.nome}: ${seq.semanas} semanas`} /> : null}
           </Moldura>
           {figs.length ? (
@@ -124,7 +125,7 @@ export function VitrinePreview({ r, topo, grande }: { r: VitrineRascunho; topo?:
                 <i className={`c-dot${a.emGrupo ? '' : ' s'}`} aria-hidden="true" />
                 <b className="c-f1">{tituloTreino(a, unidadeDe(db))}</b>
                 <span className="c-xs c-mute">
-                  {diaCurto(a.inicio)} · {a.emGrupo ? 'em grupo' : 'sozinho'} · {tempoTreino(a)}
+                  {diaCurto(a.inicio)} · {a.emGrupo ? 'em grupo' : gEu(db, 'sozinho', 'sozinha')} · {tempoTreino(a)}
                 </span>
               </span>
             ))}

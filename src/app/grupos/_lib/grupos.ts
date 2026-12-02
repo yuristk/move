@@ -4,6 +4,7 @@ import type { Challenge, DB, Group, GroupMember, Modalidade, Person, Session, TB
 import * as S from '@/lib/selectors'
 import { answerInvite, addDias, diaBR, diaSemana, difDias, horaBR, horaCurta, ms, novoId, segundaDe, DIAS_CURTOS, MESES_CURTOS } from '@/lib/economy'
 import { distKm, hash } from '@/data/geo'
+import { generoDe } from '@/lib/pessoa'
 
 // ───────────────────────── cara do grupo ─────────────────────────
 /** A cor livre do grupo (o nome que o criador escolheu → a cor de referência; o tema corrige o contraste). */
@@ -63,8 +64,8 @@ export const nomeModalidade = (m: Modalidade) =>
   ({ corrida: 'Corrida', caminhada: 'Caminhada', academia: 'Academia', natacao: 'Natação', funcional: 'Funcional', 'em-casa': 'Treino em casa' })[m] ?? m
 
 // ───────────────────────── nomes e datas ─────────────────────────
-const FEMININOS = new Set(['ana', 'ju', 'duda', 'bia', 'thais', 'carol', 'priscila', 'jessica', 'leticia', 'vanessa', 'kelly', 'aline', 'carla', 'patricia', 'renata', 'luciana'])
-export const ehFeminino = (p: Pick<Person, 'id'> | undefined) => !!p && FEMININOS.has(p.id)
+/** Pelo gênero da pessoa (src/lib/pessoa.ts), nunca pelo nome. */
+export const ehFeminino = (p: Pick<Person, 'id' | 'nome'> & { genero?: Person['genero'] } | undefined) => !!p && generoDe(p) === 'f'
 /** "a Ana", "o Roger" */
 export const comArtigo = (p: Person | undefined) => (p ? `${ehFeminino(p) ? 'a' : 'o'} ${p.nome}` : '')
 /** "da Jú", "do Roger" */

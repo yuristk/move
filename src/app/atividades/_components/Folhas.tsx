@@ -9,6 +9,7 @@ import { addComment, addDias, diaBR, horaCurta, ms, MESES_CURTOS } from '@/lib/e
 import type { Modalidade } from '@/lib/types'
 import { Avatar, Sheet, useToast } from '@/components'
 import { ajustesFeed, apagarFiltro, chaveTipo, esconderNoPost, fraseBoa, NOME_MOD, nomesDoPost, nomeTipo, salvarFiltro, silenciar, silencios, type ItemFeed } from '../_lib/feed'
+import { art, deArt } from '@/lib/pessoa'
 
 /** "agora", "há 12 min", "há 3 h", "ontem, 20h", "25 nov". */
 export function haQuanto(iso: string, clock: string) {
@@ -36,12 +37,11 @@ const SEND = (
   </svg>
 )
 
-const FEM = ['Ana', 'Jú', 'Duda', 'Bia', 'Carla', 'Thaís', 'Thais']
 /** "Treino do Roger", "Seu treino", "Treino de Roger, Ana e você", "Desafio do Trio das 6h". */
 function tituloPost(meId: string, it: ItemFeed, nomes: string) {
   if (it.post.tipo === 'desafio') return it.grupo ? `Desafio do ${it.grupo.nome}` : 'Desafio fechado'
   const ps = [it.autor, ...it.com]
-  if (ps.length === 1) return ps[0].id === meId ? 'Seu treino' : `Treino ${FEM.includes(ps[0].nome) ? 'da' : 'do'} ${ps[0].nome}`
+  if (ps.length === 1) return ps[0].id === meId ? 'Seu treino' : `Treino ${deArt(ps[0])} ${ps[0].nome}`
   return `Treino de ${nomes}`
 }
 
@@ -131,7 +131,6 @@ export function FolhaOpcoes({ it, open, onClose, onCompartilhar }: { it: ItemFee
   const a = it.activity
   const ultimo = S.ultimoTreino(db)
   const ehUltimo = !!a && it.autorEu && ultimo?.id === a.id
-  const art = (n: string) => (['Ana', 'Jú', 'Duda', 'Bia'].includes(n) ? 'a' : 'o')
   if (it.autorEu) {
     const itens: { k: 'mapa' | 'foto' | 'numeros'; nome: string; tem: boolean }[] = [
       { k: 'mapa', nome: 'Mapa', tem: !!a?.rota?.length },
@@ -203,12 +202,12 @@ export function FolhaOpcoes({ it, open, onClose, onCompartilhar }: { it: ItemFee
   }
   const btn = { background: 'none', border: 0, borderBottom: 'var(--c-bw) solid var(--c-div)', textAlign: 'left' as const, cursor: 'pointer', font: 'inherit' }
   return (
-    <Sheet open={open} onClose={onClose} eyebrow={`Post ${art(autor.nome) === 'a' ? 'da' : 'do'} ${autor.nome}`} title="Opções do post">
+    <Sheet open={open} onClose={onClose} eyebrow={`Post ${deArt(autor)} ${autor.nome}`} title="Opções do post">
       <div className="c-col">
         <button type="button" className="c-li" style={btn} onClick={() => alternar(autor.id, !pessoaSil, autor.nome)}>
           <Avatar person={autor} size={40} ring="grupo" decorative />
           <span className="c-col c-f1" style={{ gap: 1 }}>
-            <span className="c-b">{pessoaSil ? `Voltar a ver ${art(autor.nome)} ${autor.nome}` : `Silenciar ${art(autor.nome)} ${autor.nome}`}</span>
+            <span className="c-b">{pessoaSil ? `Voltar a ver ${art(autor)} ${autor.nome}` : `Silenciar ${art(autor)} ${autor.nome}`}</span>
             <span className="c-xs c-mute">{pessoaSil ? 'Os treinos voltam pro seu feed.' : 'Os treinos somem só do seu feed. Ninguém é avisado.'}</span>
           </span>
         </button>

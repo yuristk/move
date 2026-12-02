@@ -12,7 +12,9 @@ import type { Activity } from '@/lib/types'
 import { Figurinha } from './_components/Figurinha'
 import { Moldura, SeloSequencia } from './_components/Moldura'
 import { AlbumSheet, CompartilharPerfilSheet, ConvidarSheet, MetaSheet, SalvasSheet, TreinoSheet } from './_components/Folhas'
+import { ContaSheet } from '@/app/config/_components/Folhas'
 import { faltaProNivel, diaCurto, diaMes, diaPorExtenso, intervaloCurto, juntar, nomeDaCapa, emTreinos, nomeDoMarco, posDaCapa, tempoTreino, tituloTreino, unidadeDe, vitrineDe, vitrinePersonalizada } from './_lib/perfil'
+import { deArt, gEu } from '@/lib/pessoa'
 
 const fs = (px: number): CSSProperties => ({ fontSize: `calc(${px}px * var(--c-dz) * var(--c-fs))` })
 const Estrela = ({ tipo }: { tipo: 'cheia' | 'proxima' | 'vazia' }) => (
@@ -72,7 +74,7 @@ const IcoModalidade = ({ m }: { m: Activity['modalidade'] }) =>
 export default function Perfil() {
   const { db, ready } = useDB()
   const modo = useModoJogo()
-  const [folha, setFolha] = useState<null | 'meta' | 'album' | 'convidar' | 'compartilhar' | 'salvas'>(null)
+  const [folha, setFolha] = useState<null | 'meta' | 'album' | 'convidar' | 'compartilhar' | 'salvas' | 'conta'>(null)
   const [treinoAberto, setTreinoAberto] = useState<Activity | null>(null)
   if (!ready) return <ScreenSkeleton nav="perfil" padTop={52} />
 
@@ -131,7 +133,7 @@ export default function Perfil() {
   const passosLabel = passos.length
     ? `Seus treinos da semana: ${passos
         .filter((p) => p.tipo !== 'nx')
-        .map((p) => `${p.rotulo.toLowerCase()} ${p.sozinho ? 'sozinho' : 'em grupo'}`)
+        .map((p) => `${p.rotulo.toLowerCase()} ${p.sozinho ? gEu(db, 'sozinho', 'sozinha') : 'em grupo'}`)
         .join(', ') || 'nenhum ainda'}${passos.some((p) => p.hoje) ? '; falta o de hoje' : ''}`
     : ''
   const desTexto = !des
@@ -188,9 +190,12 @@ export default function Perfil() {
       {/* a vitrine (o que o grupo vê): foto com a moldura, sequência, 3 figurinhas, nome, título, bio e 3 números */}
       <section className="c-col" aria-labelledby="perfil-nome" style={{ gap: 0, marginTop: -88, position: 'relative', zIndex: 2 }}>
         <div className="c-row" style={{ alignItems: 'flex-end', gap: 10 }}>
-          <Moldura id={me.moldura} variante="perfil" foto={me.foto} size={104} anel={4} aro="var(--c-bg)" aroW={4} alt={`Foto ${me.nome === 'Yuri' ? 'do' : 'de'} ${me.nome}${v.moldura ? ` com a moldura ${v.moldura.nome}` : ''}`}>
-            {modo.passe && seq && seq.semanas > 0 ? <SeloSequencia semanas={seq.semanas} grande label={`Sequência do ${g!.nome}: ${seq.semanas} ${seq.semanas === 1 ? 'semana' : 'semanas'}`} /> : null}
-          </Moldura>
+          {/* tocar na foto abre "Editar perfil" (foto do celular ou da câmera, nome, como te chamam, cidade, bairro, o que treina) */}
+          <button type="button" onClick={() => setFolha('conta')} aria-label="Editar perfil: foto, nome, bairro e o que você treina" style={{ padding: 0, border: 0, background: 'none', color: 'inherit', cursor: 'pointer', display: 'flex', flex: 'none', borderRadius: '50%' }}>
+            <Moldura id={me.moldura} variante="perfil" foto={me.foto} size={104} anel={4} aro="var(--c-bg)" aroW={4} alt={`Foto ${deArt(me)} ${me.nome}${v.moldura ? ` com a moldura ${v.moldura.nome}` : ''}`}>
+              {modo.passe && seq && seq.semanas > 0 ? <SeloSequencia semanas={seq.semanas} grande label={`Sequência do ${g!.nome}: ${seq.semanas} ${seq.semanas === 1 ? 'semana' : 'semanas'}`} /> : null}
+            </Moldura>
+          </button>
           {figs.length ? (
             <div className="c-f1" role="group" aria-label={`${figs.length} figurinhas em destaque do Álbum da Temporada: ${juntar(figs.map((f) => f.nome))}`} style={{ display: 'flex', justifyContent: 'flex-end', alignItems: 'flex-start', gap: 2 }}>
               {figs.map((f, i) => (
@@ -273,7 +278,7 @@ export default function Perfil() {
           ))}
         </div>
         <div className="c-row" style={{ gap: 10, marginTop: 8 }}>
-          <div className="c-row c-f1" role="img" aria-label={`Desde ${diaPorExtenso(temp.desde)}: ${temp.emGrupo} treinos em grupo e ${temp.sozinho} sozinho`} style={{ gap: 3 }}>
+          <div className="c-row c-f1" role="img" aria-label={`Desde ${diaPorExtenso(temp.desde)}: ${temp.emGrupo} treinos em grupo e ${temp.sozinho} ${gEu(db, 'sozinho', 'sozinha')}`} style={{ gap: 3 }}>
             {temp.treinos ? (
               <>
                 {temp.emGrupo ? (
@@ -659,7 +664,7 @@ export default function Perfil() {
                 type="button"
                 className="c-li"
                 onClick={() => setTreinoAberto(a)}
-                aria-label={`${tituloTreino(a, un)}, ${diaCurto(a.inicio)}, ${a.emGrupo ? `com ${juntar(com.map((p) => p.nome))}` : 'sozinho'}. ${tempoTreino(a)}${modo.completo && a.xp ? `. Mais ${a.xp} XP` : ''}. Ver o treino`}
+                aria-label={`${tituloTreino(a, un)}, ${diaCurto(a.inicio)}, ${a.emGrupo ? `com ${juntar(com.map((p) => p.nome))}` : gEu(db, 'sozinho', 'sozinha')}. ${tempoTreino(a)}${modo.completo && a.xp ? `. Mais ${a.xp} XP` : ''}. Ver o treino`}
                 style={{ minHeight: 56, padding: '6px 0', background: 'none', borderTop: 0, borderLeft: 0, borderRight: 0, textAlign: 'left', cursor: 'pointer', font: 'inherit' }}
               >
                 <span className={`c-lico${a.emGrupo ? ' g' : ''}`} style={a.emGrupo ? undefined : { color: 'var(--c-solo-t)', background: 'var(--c-solo-soft)' }}>
@@ -675,7 +680,7 @@ export default function Perfil() {
                         ))}
                       </span>
                     ) : null}
-                    {diaCurto(a.inicio)} · {a.emGrupo && com.length ? `com ${juntar(com.map((p) => p.nome))}` : 'sozinho'}
+                    {diaCurto(a.inicio)} · {a.emGrupo && com.length ? `com ${juntar(com.map((p) => p.nome))}` : gEu(db, 'sozinho', 'sozinha')}
                     {!a.validado ? ' · não validou' : ''}
                   </span>
                 </span>
@@ -774,6 +779,7 @@ export default function Perfil() {
       <ConvidarSheet open={folha === 'convidar'} onClose={() => setFolha(null)} />
       <CompartilharPerfilSheet open={folha === 'compartilhar'} onClose={() => setFolha(null)} />
       <SalvasSheet open={folha === 'salvas'} onClose={() => setFolha(null)} />
+      <ContaSheet open={folha === 'conta'} onClose={() => setFolha(null)} />
     </Screen>
   )
 }

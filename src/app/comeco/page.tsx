@@ -11,7 +11,8 @@ import { Screen, ScreenSkeleton, useModoJogo } from '@/components'
 import { Widget } from '@/app/(inicio)/_components/Widgets'
 import type { HomeSlot, WidgetId } from '@/lib/types'
 import { DicaDoDia, PasseLeve, PlanoSemana, ProximoTreino, SuaSemana, TreinarJunto } from './_components/Cartoes'
-import { cabecalho, ele, layoutComeco, linhas } from './_lib/comeco'
+import { cabecalho, layoutComeco, linhas } from './_lib/comeco'
+import { deArt } from '@/lib/pessoa'
 
 export default function Comeco() {
   const { ready } = useDB()
@@ -122,7 +123,7 @@ function Cabecalho() {
     <div className="c-row" style={{ gap: 10 }}>
       <Link href={R.perfil} aria-label="Seu perfil" style={{ flex: 'none', display: 'flex', borderRadius: '50%' }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="c-av me" src={eu.foto} alt={`Foto d${ele(eu) === 'Ela' ? 'a' : 'o'} ${c.nome}`} style={{ width: 52, height: 52 }} />
+        <img className="c-av me" src={eu.foto} alt={`Foto ${deArt(eu)} ${c.nome}`} style={{ width: 52, height: 52 }} />
       </Link>
       <Link
         className="c-col c-f1"

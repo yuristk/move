@@ -1,7 +1,16 @@
 // Catálogo dos widgets do TB3 fora do app (iPhone e Android), com as imagens de public/widgets/
 // (tiradas de docs/widgets-png, em WebP leve) e o passo a passo pra pôr cada um.
 
+import type { DB } from '@/lib/types'
+import { doUmNutri, gEu } from '@/lib/pessoa'
+
 export type SO = 'ios' | 'android'
+
+/** Os textos dos modelos com o nome dos nutricionistas do estado ("do Roger ou da Ana") e a concordância
+ *  com quem está com o celular ("com grupo e sozinho/sozinha"). */
+export function sobreDaConta(db: Pick<DB, 'people' | 'meId'>, texto: string) {
+  return texto.replace(/do Roger ou da Ana/g, doUmNutri(db)).replace(/\bsozinho\b/g, gEu(db, 'sozinho', 'sozinha'))
+}
 
 export interface Modelo {
   id: string

@@ -40,7 +40,7 @@ export interface AvatarProps {
 
 export function Avatar({ person, size = 'md', ring = 'auto', status, alt, decorative, href, className, style }: AvatarProps) {
   const { person: p, meId } = usePerson(person)
-  const nome = p?.apelido || p?.nome || 'Pessoa'
+  const nome = p?.nome || 'Pessoa' // o nome do perfil (o apelido fica pro "Fala, ...")
   const src = p?.foto || '/fotos/av1.jpg'
   const r = ring === 'auto' ? (p?.id === meId ? 'eu' : 'nenhum') : ring
   const cls = ['c-av', typeof size === 'string' ? SIZE_CLASS[size] : '', r === 'grupo' ? 'g' : r === 'eu' ? 'me' : r === 'acao' ? 'a' : '', className]

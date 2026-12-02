@@ -4,6 +4,7 @@ import { produce } from 'immer'
 import type { DB, Group, HomeSlot, Modalidade, ModoJogo, PassLevel, Person, Tamanho, WidgetId } from '@/lib/types'
 import * as S from '@/lib/selectors'
 import { addDias, diaBR, diaSemana, horaCurta, levelForXP, ms, passLevel, treinosForaDeCasa, treinosParaXP } from '@/lib/economy'
+import { art, gEu } from '@/lib/pessoa'
 
 // ─────────────────────────── nomes e fotos ───────────────────────────
 export const NOME_MODALIDADE: Record<Modalidade, string> = {
@@ -44,11 +45,11 @@ export const MODO_NOME: Record<ModoJogo, string> = { zen: 'Zen', leve: 'Leve', c
 const DIA_NOME = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado']
 const DIA_NOME_CAP = DIA_NOME.map((d) => d[0].toUpperCase() + d.slice(1))
 
-export const nomeDe = (p: Person | undefined | null) => p?.apelido || p?.nome || ''
-/** "Ana", "o Roger": artigo pro nome (as pessoas do seed). */
+/** Nome de outra pessoa nos textos: o nome do perfil (o apelido fica pro "Fala, ..." de quem está com o celular). */
+export const nomeDe = (p: Person | undefined | null) => p?.nome || ''
+/** "a Ana", "o Roger": artigo pelo gênero da pessoa (src/lib/pessoa.ts). */
 export function comArtigo(p: Person) {
-  const fem = ['ana', 'ju', 'duda', 'bia', 'carla', 'patricia', 'renata', 'luciana']
-  return `${fem.includes(p.id) || /a$/.test(p.nome) ? 'a' : 'o'} ${p.nome}`
+  return `${art(p)} ${p.nome}`
 }
 /** "do Trio", "da Caminhada com a Jú" — o grupo dito curto no rótulo. */
 export function doGrupo(g: Group) {
@@ -160,18 +161,19 @@ export function estadoSequencia(db: DB) {
   return { grupo: g, seq, caso, des, agora, prev, dias, membros, temporada: t, prox: proximoGratis(db) }
 }
 
-/** aria-label de um dia da semana do widget: "Segunda, 23: treino em grupo". */
-export function rotuloDia(d: ReturnType<typeof S.semanaAtual>[number]) {
+/** aria-label de um dia da semana do widget: "Segunda, 23: treino em grupo". `sozinho`: "sozinho" ou "sozinha"
+ *  (concorda com quem está com o celular: gEu(db, 'sozinho', 'sozinha')). */
+export function rotuloDia(d: ReturnType<typeof S.semanaAtual>[number], sozinho = 'sozinho') {
   const nome = DIA_NOME_CAP[diaSemana(d.dia)]
   if (d.ehHoje) {
     const base = `Hoje, ${DIA_NOME[diaSemana(d.dia)]} ${d.numero}`
     if (d.tipo === 'grupo') return `${base}: treino em grupo`
-    if (d.tipo === 'sozinho') return `${base}: treino sozinho`
+    if (d.tipo === 'sozinho') return `${base}: treino ${sozinho}`
     const s = d.sessaoHoje
     return s ? `${base}: ${s.titulo.toLowerCase().startsWith(NOME_MODALIDADE[s.modalidade].toLowerCase()) ? `${NOME_MODALIDADE[s.modalidade].toLowerCase()} às ${horaCurta(s.inicio)}` : `${s.titulo} às ${horaCurta(s.inicio)}`}` : `${base}: ainda sem treino`
   }
   if (d.tipo === 'grupo') return `${nome}, ${d.numero}: treino em grupo`
-  if (d.tipo === 'sozinho') return `${nome}, ${d.numero}: treino sozinho`
+  if (d.tipo === 'sozinho') return `${nome}, ${d.numero}: treino ${sozinho}`
   if (d.tipo === 'futuro') return `${nome}, ${d.numero}: ainda não chegou`
   return `${nome}, ${d.numero}: sem treino`
 }
@@ -228,8 +230,8 @@ export function podioInicio(db: DB) {
   if (eu > 0) {
     const acima = linhas[eu - 1]
     const dif = acima.treinos - linhas[eu].treinos
-    frase = dif === 0 ? `Você tá empatado com ${comArtigo(acima.person)}.` : `Mais ${dif} ${dif === 1 ? 'treino' : 'treinos'} e você empata com ${comArtigo(acima.person)}.`
-  } else if (eu === 0) frase = linhas[1] && linhas[1].treinos === linhas[0].treinos ? `Você tá empatado com ${comArtigo(linhas[1].person)}.` : 'Você é quem mais apareceu no mês.'
+    frase = dif === 0 ? `Você tá ${gEu(db, 'empatado', 'empatada')} com ${comArtigo(acima.person)}.` : `Mais ${dif} ${dif === 1 ? 'treino' : 'treinos'} e você empata com ${comArtigo(acima.person)}.`
+  } else if (eu === 0) frase = linhas[1] && linhas[1].treinos === linhas[0].treinos ? `Você tá ${gEu(db, 'empatado', 'empatada')} com ${comArtigo(linhas[1].person)}.` : 'Você é quem mais apareceu no mês.'
   return { mes, top, resto, frase, euNoPodio: eu >= 0 && eu < 3 }
 }
 

@@ -5,7 +5,7 @@ Leia este arquivo inteiro antes de começar. Ele é o contrato comum de todos os
 ## O que é
 
 O app TB3 Move Junto funcionando de verdade, publicado na Vercel para o time ver no celular antes das lojas. É uma **simulação completa e preenchida**:
-- quem abre entra direto como **Yuri**, uma pessoa ativa, sem login;
+- quem abre cai na tela **`/acesso`**: os três sócios (**Yuri, Roger e Ana**) entram com usuário e senha de teste e cada um vê o app completo **com ele no centro** (o mesmo mundo do Yuri, com os papéis trocados: veja "Contas" no `docs/DADOS.md`), com o próprio perfil e personalização; o resto do time usa "Só olhar, sem conta" (o mundo do Yuri, salvo só no aparelho);
 - existem outras pessoas fictícias (Roger, Ana, Jú, Duda, Marcos e mais umas 20 da Baixada Fluminense) com treinos, posts, grupos e presença;
 - **todas as funções das telas desenhadas funcionam**: botões fazem o que dizem e mudam o estado, que fica salvo no aparelho;
 - nada pede pagamento de verdade: a compra do Premium é simulada e libera na hora.
@@ -68,12 +68,24 @@ node scripts/comparar.cjs --tela CPainel --rota / --tema neon
 
 Diferença que sobra precisa ter motivo, por exemplo um dado que mudou de verdade pela regra do estado. Uma diferença de visual sem motivo é defeito: corrija.
 
+## Contas (pedido do dono)
+
+- **Yuri, Roger e Ana** têm cada um o seu acesso (`/acesso`, usuário e senha de teste, guardados só como hash) e o seu estado: personalização, perfil (nome, apelido, foto, capa, bio, bairro, cidade, nascimento, modalidades, meta), histórico, prêmios, momentos da demonstração. Com o Supabase ligado, o estado acompanha a pessoa em qualquer aparelho.
+- No mundo de cada conta, os outros dois aparecem como colegas do Trio com o **perfil real** deles (a foto nova que a Ana pôs aparece no Trio do Yuri e do Roger).
+- Roger e Ana continuam nutricionistas e sócios (CRN) também quando são eles com o celular: as dicas e receitas são deles, e no Trio treinam como colegas (nunca conduzem treino).
+- Sem sessão, qualquer rota leva para `/acesso?volta=<rota>` (só caminhos do próprio app: `src/lib/destino.ts`). "Sair" fica no `/config` ("Sair do modo visitante" no visitante) e no `/demo`.
+- Trocar de momento ou de pessoa no `/demo` mantém o perfil e a personalização da conta; "Reiniciar a demonstração" mantém o perfil (identidade, modalidades, meta, privacidade) e volta o resto ao começo.
+- O que fica no aparelho e é de quem está usando (treino ao vivo em andamento, player da rotina, rascunho da surpresa) usa `chaveDaSessao('tb3:...')` de `src/lib/persist.ts`: nunca uma chave só do aparelho.
+- Textos fixos que citam o Roger e a Ana usam os ajudantes de `src/lib/pessoa.ts` (`nomesNutris`, `semNutris`, `doUmNutri`): o nome que a pessoa pôs no perfil aparece em tudo. O nome de outra pessoa nos textos é o `nome` (o apelido é só do "Fala, ...").
+- **Nas telas, quem está com o celular é `db.meId`**, nunca o id `'yuri'`. Nomes vêm de `db.people`; artigo e concordância, de `src/lib/pessoa.ts` (`oNome`, `doNome`, `proNome`, `g(p, 'sozinho', 'sozinha')`, `gEu(db, 'pronto', 'pronta')`). Nada de adivinhar o gênero pelo nome. A lista do que ainda falta nas telas está em `docs/relatorios/NOMES.md`.
+
 ## Pilha
 
 Next.js 15 (App Router, TypeScript, Turbopack), React 19, sem Tailwind. O CSS é o `src/styles/c.css` (motor de temas), importado globalmente.
 
 - **Todas as páginas são client components** (`'use client'`) que leem do store. O app é estático e todo o estado vive no navegador.
-- **Supabase é opcional.** Com `NEXT_PUBLIC_SUPABASE_URL` e `NEXT_PUBLIC_SUPABASE_ANON_KEY` definidos, o conteúdo vem das tabelas do Supabase e o estado de cada aparelho é salvo na tabela `viewer_state`. Sem as variáveis, tudo vem do seed em código (`src/data/`) e do `localStorage`.
+- **Supabase é opcional.** Com `NEXT_PUBLIC_SUPABASE_URL` e a chave pública (`NEXT_PUBLIC_SUPABASE_ANON_KEY` ou `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`) definidos, as contas entram e salvam pelo banco (tabelas `contas`, `sessoes`, `estados`, `perfis`, só por funções; `salvar_estado` recusa uma cópia velha), o visitante salva na `viewer_state` e o conteúdo pode vir das tabelas. Sem as variáveis (ou sem as funções no banco), tudo vem do seed em código (`src/data/`) e do `localStorage` (estados comprimidos, fotos uma vez só), e a senha é conferida no aparelho. Detalhes em "Contas" e "Supabase" no `docs/DADOS.md`.
+- **Vercel:** o `vercel.json` fixa o preset Next.js (`"framework": "nextjs"`).
 - **As telas não sabem qual backend está ativo.** Elas só usam o store.
 - Bibliotecas disponíveis: `@supabase/supabase-js`, `immer`, `qrcode` (gerar QR), `leaflet` (mapa com tiles do OpenStreetMap, com atribuição), `html-to-image` (gerar o cartão para postar), `jsqr` (ler QR pela câmera). **Não instale outras sem necessidade real.**
 
@@ -84,9 +96,12 @@ import { useDB, useMe } from '@/lib/store'
 const { db, update, reset, setPersona } = useDB()
 // db: DB (src/lib/types.ts) — todas as coleções
 // update(fn): aplica fn(draft) com immer, salva no aparelho (e no Supabase, se configurado)
-// reset(): volta tudo ao seed da persona atual
-// setPersona('yuri' | 'iniciante')
+// reset(): volta tudo ao começo da persona atual (na conta, mantém o perfil editado)
+// setPersona('yuri' | 'iniciante')  — 'yuri' é a persona ativa: a pessoa da conta (Yuri, Roger ou Ana)
 const me = useMe() // Person do usuário atual (db.people.find(p => p.id === db.meId))
+
+import { useConta } from '@/lib/store'
+const { sessao, conta, entrar, entrarComoVisitante, sair } = useConta() // conta: 'yuri' | 'roger' | 'ana' | null (visitante)
 ```
 
 - `db.clock` é a hora da simulação, uma string ISO. Ela começa no **sábado, 28 nov 2026, 05h50** (fuso -03:00), antes da corrida das 6h15.
@@ -106,6 +121,7 @@ const me = useMe() // Person do usuário atual (db.people.find(p => p.id === db.
 |---|---|---|---|---|
 | CPainel (+ CPainelClaro: o mesmo em Simply e modo Leve) | `/` | | CPerfil | `/perfil` |
 | CBoas | `/boas-vindas` | | CVitrine | `/perfil/vitrine` |
+| (contas: entrar ou só olhar) | `/acesso` | | | |
 | CCadastro | `/cadastro` | | CConfig | `/config` |
 | CPermissoes | `/permissoes` | | CPersonalizar | `/personalizar` |
 | CComeco | `/comeco` | | CEditarPainel | `/personalizar/inicio` |
@@ -210,6 +226,9 @@ Use estas chamadas dentro de `page.evaluate`, depois que a página carregar:
 - `window.__tb3.setPersona('iniciante')`: troca para a persona iniciante.
 - `window.__tb3.reset()`: volta tudo ao seed.
 - `window.__tb3.db`: o estado atual, só para leitura.
+- `window.__tb3.entrar('roger', senha)`, `window.__tb3.visitante()`, `window.__tb3.sair()` e `window.__tb3.sessao`: contas.
+
+No Playwright, o app entra sozinho como visitante (as ferramentas de medição continuam iguais). Para testar o `/acesso`, grave antes `localStorage.setItem('tb3-testar-acesso', '1')` num `addInitScript`.
 
 Para comparar com o desenho, use uma janela alta, por exemplo 390×1800, sem `fullPage`, porque a barra inferior é *sticky*.
 

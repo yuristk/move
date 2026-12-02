@@ -13,6 +13,7 @@ import { FigIcone, PinCadeado } from './FigIcone'
 import { OutroDiaSheet, MudarSheet } from './Folhas'
 import { MINUTOS_DE, PALAVRA, cartaoTreino, ele, figurinhaDoTreino, frasePlano, naDia, plano, proximaFigurinha, proximoPremioReal, treinarJunto, diaNome } from '../_lib/comeco'
 import { juntar, quando } from '../../cadastro/_lib/entrada'
+import { art, deArt, gEu } from '@/lib/pessoa'
 
 const fs = (px: number) => `calc(${px}px * var(--c-dz) * var(--c-fs))`
 const FOTO_ALT: Record<string, string> = {
@@ -75,7 +76,7 @@ export function PlanoSemana() {
               <li
                 key={it.n}
                 className="c-col c-ctr"
-                aria-label={`${ordinal(it.n)}: feita ${naDia(it.dia)}, ${it.junto ? 'junto' : 'sozinho'}`}
+                aria-label={`${ordinal(it.n)}: feita ${naDia(it.dia)}, ${it.junto ? 'junto' : gEu(db, 'sozinho', 'sozinha')}`}
                 style={{ gap: 6, padding: '10px 4px 9px', borderRadius: 'var(--c-r2)', border: `var(--c-bw) solid var(${it.junto ? '--c-grp' : '--c-solo'})`, background: `var(${it.junto ? '--c-grp-soft' : '--c-solo-soft'})` }}
               >
                 <span className={`c-dayck ${it.junto ? 'g' : 's'}`} aria-hidden="true">
@@ -83,7 +84,7 @@ export function PlanoSemana() {
                 </span>
                 <span className="c-sm c-b">{diaNome(it.dia)}</span>
                 <span className={`c-xs c-b ${it.junto ? 'c-tg' : 'c-ts'}`}>
-                  {w.fem ? 'feita' : 'feito'} · {it.junto ? 'junto' : 'sozinho'}
+                  {w.fem ? 'feita' : 'feito'} · {it.junto ? 'junto' : gEu(db, 'sozinho', 'sozinha')}
                 </span>
               </li>
             ) : (
@@ -189,7 +190,7 @@ export function TreinarJunto() {
             <circle cx="14" cy="5" r="2" />
             <path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3" />
           </svg>
-          {cap1(w.verbo)} sozinho
+          {cap1(w.verbo)}{` ${gEu(db, 'sozinho', 'sozinha')}`}
         </Link>
       </div>
       {/* Leve: a dica do Completo numa linha. Completo: o quanto vale junto. Zen: nada de jogo */}
@@ -223,7 +224,7 @@ export function TreinarJunto() {
 
 // ─────────────────────────── 3. convite / próximo treino ───────────────────────────
 const NOME_MOD: Record<Modalidade, string> = { corrida: 'Corrida', caminhada: 'Caminhada', academia: 'Academia', natacao: 'Natação', funcional: 'Funcional', 'em-casa': 'Treino em casa' }
-const artigo = (p: Person) => (ele(p) === 'Ela' ? 'a' : 'o')
+const artigo = (p: Person) => art(p)
 
 export function ProximoTreino() {
   const { db, update } = useDB()
@@ -398,7 +399,7 @@ export function DicaDoDia() {
   const primeira = !db.tips.some((t) => t.lidaEm)
   const rotulo = `${primeira ? 'Primeira dica' : 'Dica do dia'}${autor ? ` · ${autor.nome}` : ''}`
   return (
-    <section className="c-card inv c-w" aria-label={`${primeira ? 'Primeira dica' : 'Dica do dia'}${autor ? ` d${autor.id === 'ana' || /a$/.test(autor.nome) ? 'a' : 'o'} ${autor.nome}` : ''}`} style={{ overflow: 'hidden' }}>
+    <section className="c-card inv c-w" aria-label={`${primeira ? 'Primeira dica' : 'Dica do dia'}${autor ? ` ${deArt(autor)} ${autor.nome}` : ''}`} style={{ overflow: 'hidden' }}>
       <svg aria-hidden="true" width="76" height="76" viewBox="0 0 24 24" fill="var(--c-inv-mute)" style={{ position: 'absolute', right: 12, top: 10, opacity: 0.12 }}>
         <path d="M4 17c0-5 2-8 6-10l1 2c-2 1-3 3-3 4h3v6H4zM13 17c0-5 2-8 6-10l1 2c-2 1-3 3-3 4h3v6h-7z" />
       </svg>

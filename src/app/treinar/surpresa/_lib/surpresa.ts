@@ -3,6 +3,7 @@
 import type { DB, Group, Person, Surprise } from '@/lib/types'
 import * as S from '@/lib/selectors'
 import { DIAS_CURTOS, MESES_CURTOS, diaBR, diaSemana, horaCurta, ms } from '@/lib/economy'
+import { chaveDaSessao } from '@/lib/persist'
 
 export interface Registro {
   personId: string
@@ -90,10 +91,11 @@ export interface Rascunho {
   em: string | null // hora da simulação em que tirou a foto
   trocado: boolean
 }
-const CHAVE = 'tb3:surpresa-rascunho:v1'
+// por sessão (conta ou visitante): o rascunho de uma conta não aparece pra outra no mesmo aparelho
+const CHAVE = () => chaveDaSessao('tb3:surpresa-rascunho:v1')
 export function lerRascunho(surpriseId: string, meId: string): Rascunho | null {
   try {
-    const r = JSON.parse(sessionStorage.getItem(CHAVE) ?? 'null') as Rascunho | null
+    const r = JSON.parse(sessionStorage.getItem(CHAVE()) ?? 'null') as Rascunho | null
     return r && r.surpriseId === surpriseId && r.meId === meId ? r : null
   } catch {
     return null
@@ -101,8 +103,8 @@ export function lerRascunho(surpriseId: string, meId: string): Rascunho | null {
 }
 export function salvarRascunho(r: Rascunho | null) {
   try {
-    if (r) sessionStorage.setItem(CHAVE, JSON.stringify(r))
-    else sessionStorage.removeItem(CHAVE)
+    if (r) sessionStorage.setItem(CHAVE(), JSON.stringify(r))
+    else sessionStorage.removeItem(CHAVE())
   } catch {
     // sem espaço: segue só na memória
   }

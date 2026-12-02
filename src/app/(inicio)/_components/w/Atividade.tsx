@@ -9,10 +9,11 @@ import * as S from '@/lib/selectors'
 import { sendBoa } from '@/lib/economy'
 import type { FeedItem } from '@/lib/selectors'
 import type { Person } from '@/lib/types'
-import { comArtigo, fraseTreino, grupoAgora, metaTreino, podioInicio } from '../../_lib/inicio'
+import { fraseTreino, grupoAgora, metaTreino, podioInicio } from '../../_lib/inicio'
+import { praArt } from '@/lib/pessoa'
 import { wattr, type WProps } from './comum'
 
-const pra = (x: Person) => (comArtigo(x).startsWith('a ') ? `pra ${x.nome}` : `pro ${x.nome}`)
+const pra = (x: Person) => `${praArt(x)} ${x.nome}`
 
 export function Atividade(p: WProps) {
   const { completo } = useModoJogo()

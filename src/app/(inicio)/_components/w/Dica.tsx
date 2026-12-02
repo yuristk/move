@@ -6,25 +6,26 @@ import { useDB } from '@/lib/store'
 import { R } from '@/lib/routes'
 import * as S from '@/lib/selectors'
 import { wattr, type WProps } from './comum'
+import { dosNutris, nomesNutris } from '@/lib/pessoa'
 
 export function Dica(p: WProps) {
   const { db } = useDB()
   const t = S.dicaDoDia(db)
   if (!t) {
     return (
-      <Link {...wattr(p)} className={`c-card inv c-w${p.size === 'P' ? ' sm' : ''}`} href={R.dicas} aria-label="Dicas do Roger e da Ana. Ver dicas">
+      <Link {...wattr(p)} className={`c-card inv c-w${p.size === 'P' ? ' sm' : ''}`} href={R.dicas} aria-label={`Dicas ${dosNutris(db)}. Ver dicas`}>
         <span className="c-lbl">Dica do dia</span>
-        <span className="c-b">As dicas do Roger e da Ana ficam em Dicas.</span>
+        <span className="c-b">{`As dicas ${dosNutris(db)} ficam em Dicas.`}</span>
         <span className="c-lk c-mta">Ver dicas</span>
       </Link>
     )
   }
   const autor = t.autorId === 'ambos' ? null : S.pessoa(db, t.autorId)
-  const nomeAutor = autor ? autor.nome : 'Roger e Ana'
+  const nomeAutor = autor ? autor.nome : nomesNutris(db)
   const foto = autor ? (
     <Avatar person={autor} size="m" alt={`${autor.nome}, nutricionista`} style={{ borderColor: 'var(--c-inv-line)' }} />
   ) : (
-    <AvatarStack people={['roger', 'ana']} size="s" label="Roger e Ana, nutricionistas" />
+    <AvatarStack people={['roger', 'ana']} size="s" label={`${nomesNutris(db)}, nutricionistas`} />
   )
 
   if (p.size === 'P') {

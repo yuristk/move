@@ -15,6 +15,7 @@ import { NOME_MOD, comecarSessao, doNome, jaTreinei, quandoSessao, sessaoVencida
 import { lerCorrida } from '../ao-vivo/_lib/corrida'
 import { DEFAULT_TELA_TREINO } from '@/data/catalogo'
 import { Leitor } from './_components/Leitor'
+import { deArt, doNutri, gEu, porArt } from '@/lib/pessoa'
 
 export default function Page() {
   return (
@@ -136,7 +137,7 @@ function Entrar() {
 
   const tt = db.settings.telaTreino
   const nDados = tt.dados.length
-  const vozNome = tt.voz === 'ana' ? 'voz da Ana' : tt.voz === 'roger' ? 'voz do Roger' : 'sem voz'
+  const vozNome = tt.voz === 'ana' || tt.voz === 'roger' ? `voz ${doNutri(db, tt.voz)}` : 'sem voz'
   const padrao = tt.dados.join() === DEFAULT_TELA_TREINO.dados.join() && tt.voz === DEFAULT_TELA_TREINO.voz && tt.mapa === DEFAULT_TELA_TREINO.mapa && tt.layout === DEFAULT_TELA_TREINO.layout && tt.frequenciaVoz === DEFAULT_TELA_TREINO.frequenciaVoz
 
   return (
@@ -268,7 +269,7 @@ function Entrar() {
           </svg>
         </span>
         <p className="c-sm c-mute c-f1" style={{ lineHeight: 1.4 }}>
-          <b style={{ color: 'var(--c-text)' }}>Chegou atrasado?</b> Dá pra entrar com a sessão já rolando. Seu treino conta a partir de quando você entra
+          <b style={{ color: 'var(--c-text)' }}>{`Chegou ${gEu(db, 'atrasado', 'atrasada')}?`}</b> Dá pra entrar com a sessão já rolando. Seu treino conta a partir de quando você entra
           {completo ? (
             <>
               , e o <b className="c-ta">+{XP.junto}</b> junto vale se você ficar 70% do treino com o grupo.
@@ -355,7 +356,7 @@ function CartaoDestaque({ info, completo, onEntrar }: { info: Aberta; completo: 
   const verbo = s.modalidade === 'corrida' ? 'Entrar na corrida' : s.modalidade === 'caminhada' ? 'Entrar na caminhada' : 'Entrar no treino'
   const curto: Record<string, string> = { treino: 'treino', junto: 'junto', desafio: 'desafio', semana: 'sequência' }
   return (
-    <section className="c-card hi" aria-label={`${s.titulo}${grupo ? ` ${doNome(grupo.nome)}` : ''}, sala aberta ${souCriador ? 'por você' : `pelo ${criador?.nome ?? ''}`}`}>
+    <section className="c-card hi" aria-label={`${s.titulo}${grupo ? ` ${doNome(grupo.nome)}` : ''}, sala aberta ${souCriador ? 'por você' : `${porArt(criador)} ${criador?.nome ?? ''}`}`}>
       <div className="c-col" style={{ gap: 4 }}>
         <span className="c-lbl">
           {grupo ? `${grupo.nome} · ` : ''}
@@ -458,7 +459,7 @@ function CartaoCompacto({ info, completo, onEntrar }: { info: Aberta; completo: 
   const prev = S.previsaoXP(db, s.id)
   const titulo = NOME_MOD[s.modalidade]
   return (
-    <section className="c-card" aria-label={`${titulo} ${criador ? `do ${criador.nome}` : ''}, ${q.rolando ? 'rolando agora' : q.texto}`} style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 14, padding: '12px 12px 12px 14px' }}>
+    <section className="c-card" aria-label={`${titulo} ${criador ? `${deArt(criador)} ${criador.nome}` : ''}, ${q.rolando ? 'rolando agora' : q.texto}`} style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 14, padding: '12px 12px 12px 14px' }}>
       <div style={{ position: 'relative', flex: 'none' }}>
         <img className="c-av l" src={criador?.foto ?? '/fotos/av1.jpg'} alt={criador?.nome ?? ''} />
         {outros.length > 0 && (
@@ -484,7 +485,7 @@ function CartaoCompacto({ info, completo, onEntrar }: { info: Aberta; completo: 
         </span>
       </div>
       <div className="c-col c-ctr" style={{ gap: 4, flex: 'none', marginLeft: 'auto' }}>
-        <button type="button" className="c-btn sec sm" aria-label={`Entrar na ${titulo.toLowerCase()} ${criador ? `do ${criador.nome}` : ''}${completo && prev.total > 0 ? `, vale ${prev.total} XP hoje` : ''}`} onClick={onEntrar}>
+        <button type="button" className="c-btn sec sm" aria-label={`Entrar na ${titulo.toLowerCase()} ${criador ? `${deArt(criador)} ${criador.nome}` : ''}${completo && prev.total > 0 ? `, vale ${prev.total} XP hoje` : ''}`} onClick={onEntrar}>
           Entrar
         </button>
         {completo && prev.total > 0 && (

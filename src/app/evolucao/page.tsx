@@ -33,6 +33,7 @@ import {
   type NumeroId,
   type Periodo,
 } from './_lib/evolucao'
+import { deArt, gEu } from '@/lib/pessoa'
 
 const NUM = (px: number): CSSProperties => ({ fontSize: `calc(${px}px * var(--c-dz) * var(--c-fs))` })
 const PERIODOS: { id: Periodo; nome: string }[] = [
@@ -303,7 +304,7 @@ export default function Evolucao() {
           <h1 className="c-d c-h1">Sua evolução</h1>
         </div>
         <Link href={R.perfil} aria-label="Seu perfil" style={{ width: 48, height: 48, flex: 'none', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%', marginRight: -4 }}>
-          <Avatar person={me} size={44} ring="eu" alt={`Foto ${me.nome === 'Ana' ? 'da' : 'do'} ${me.nome}`} />
+          <Avatar person={me} size={44} ring="eu" alt={`Foto ${deArt(me)} ${me.nome}`} />
         </Link>
       </div>
 
@@ -356,7 +357,7 @@ export default function Evolucao() {
           </span>
           <span>
             <i className="c-dot s" />
-            sozinho
+            {gEu(db, 'sozinho', 'sozinha')}
           </span>
           {cols.some((c) => c.hoje) && (
             <span>
@@ -510,7 +511,7 @@ export default function Evolucao() {
             </span>
             <span>
               <i className="c-dot s" />
-              Sozinho <b style={{ color: 'var(--c-text)' }}>{cal.sozinho}</b>
+              {`${gEu(db, 'Sozinho', 'Sozinha')} `}<b style={{ color: 'var(--c-text)' }}>{cal.sozinho}</b>
             </span>
           </div>
         </div>

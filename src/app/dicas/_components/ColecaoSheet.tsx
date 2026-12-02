@@ -7,6 +7,7 @@ import { useDB } from '@/lib/store'
 import { R } from '@/lib/routes'
 import { ms } from '@/lib/economy'
 import { TOTAL_CARTAS, autorDe } from '../_lib/dicas'
+import { dosNutris } from '@/lib/pessoa'
 
 export function ColecaoSheet({ open, onClose, atual }: { open: boolean; onClose: () => void; atual?: string }) {
   const { db } = useDB()
@@ -15,7 +16,7 @@ export function ColecaoSheet({ open, onClose, atual }: { open: boolean; onClose:
   const porNumero = new Map(cartas.map((t) => [t.carta as number, t]))
   const tenho = cartas.filter((t) => ms(t.publicadaEm) <= agora && t.lidaEm).length
   return (
-    <Sheet open={open} onClose={onClose} eyebrow="Dicas do Roger e da Ana" title="Coleção de cartas">
+    <Sheet open={open} onClose={onClose} eyebrow={`Dicas ${dosNutris(db)}`} title="Coleção de cartas">
       <p className="c-sm c-mute">
         <b style={{ color: 'var(--c-text)' }}>
           {tenho} de {TOTAL_CARTAS}

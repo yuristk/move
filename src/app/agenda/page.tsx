@@ -19,6 +19,7 @@ import { useRsvp } from '@/app/grupos/_components/useRsvp'
 import { Emblema } from '@/app/grupos/_components/ui'
 import { COMOS, LEMBRETE_PADRAO, QUANDOS, ehPadrao, emQuantoTexto, lembreteMaisPerto, lembreteSalvo, salvarLembrete, ultimoLembrete, type Como, type Lembrete, type Quando } from './_lib/lembrete'
 import { amigosParaChamar, fraseCurta, jaTemNoDia } from './_lib/agenda'
+import { gEu } from '@/lib/pessoa'
 
 const MODS: { id: Modalidade; nome: string; d: ReactNode; sw: number }[] = [
   { id: 'caminhada', nome: 'Caminhada', sw: 2, d: <><circle cx="13" cy="4" r="2" /><path d="M12.5 8L11 14l-3 7M11 14l3 3 1 4M12.5 8L9 10.5 8 13M12.5 8l2.5 3 2.5.5" /></> },
@@ -371,7 +372,7 @@ function MarcarTreino() {
             </span>
             <span>
               <i className="c-dot s" />
-              sozinho
+              {gEu(db, 'sozinho', 'sozinha')}
             </span>
           </span>
         </div>
@@ -383,7 +384,7 @@ function MarcarTreino() {
             const n = Number(x.dia.slice(8))
             const numTxt = n === 1 ? `1º de ${MESES[Number(x.dia.slice(5, 7)) - 1]}` : String(n)
             const temTxt = x.itens
-              .map((i) => (i.tipo === 'evento' ? `${i.event?.tipo === 'encontro' ? 'o' : 'a'} ${fraseCurta(i)}${i.event?.cidade && i.event.cidade !== 'online' ? `, em ${i.event.cidade}` : ''}` : i.sozinho ? `você tem ${nomeModalidade(i.session!.modalidade).toLowerCase()} sozinho` : `a ${fraseCurta(i)}${i.grupo ? ` ${doGrupo(i.grupo)}` : ''}`))
+              .map((i) => (i.tipo === 'evento' ? `${i.event?.tipo === 'encontro' ? 'o' : 'a'} ${fraseCurta(i, db)}${i.event?.cidade && i.event.cidade !== 'online' ? `, em ${i.event.cidade}` : ''}` : i.sozinho ? `você tem ${nomeModalidade(i.session!.modalidade).toLowerCase()} ${gEu(db, 'sozinho', 'sozinha')}` : `a ${fraseCurta(i, db)}${i.grupo ? ` ${doGrupo(i.grupo)}` : ''}`))
               .join(' e ')
             const label = `${ehHoje ? `Hoje, ${DIAS_LONGOS[diaSemana(x.dia)].toLowerCase()} ${numTxt}` : `${DIAS_LONGOS[diaSemana(x.dia)]}, ${numTxt}`}${temTxt ? `: ${temTxt.startsWith('você') ? temTxt : `já tem ${temTxt}`}` : ''}`
             return (
@@ -418,7 +419,7 @@ function MarcarTreino() {
                   {f.itens.map((i, j) => (
                     <span key={i.id}>
                       {j > 0 ? ' e ' : ''}
-                      <b className={i.sozinho ? 'c-ts' : 'c-tg'}>{fraseCurta(i)}</b>
+                      <b className={i.sozinho ? 'c-ts' : 'c-tg'}>{fraseCurta(i, db)}</b>
                     </span>
                   ))}
                   {k < frases.length - 1 ? ' · ' : ''}

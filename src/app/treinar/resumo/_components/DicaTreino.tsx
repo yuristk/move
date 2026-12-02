@@ -6,6 +6,7 @@ import { R } from '@/lib/routes'
 import { diaBR } from '@/lib/economy'
 import type { DB, Tip } from '@/lib/types'
 import type { TreinoResumo } from '../_lib/treino'
+import { autorDe } from '@/app/dicas/_lib/dicas'
 
 /** A dica que combina com o treino: pós-treino publicada no dia; senão a do dia. */
 export function dicaDoTreino(db: DB, r: TreinoResumo): Tip | null {
@@ -15,12 +16,16 @@ export function dicaDoTreino(db: DB, r: TreinoResumo): Tip | null {
   return pos.find((t) => diaBR(t.publicadaEm) === dia) ?? pos.find((t) => t.categoria === 'alimentacao') ?? S.dicaDoDia(db) ?? null
 }
 
-const AUTOR = { ana: { nome: 'da Ana', foto: '/fotos/ana.jpg', alt: 'Ana, nutricionista' }, roger: { nome: 'do Roger', foto: '/fotos/av8.jpg', alt: 'Roger, nutricionista' }, ambos: { nome: 'do Roger e da Ana', foto: '/fotos/ana.jpg', alt: 'Roger e Ana, nutricionistas' } } as const
+/** Quem assina a dica: sempre o Roger, a Ana ou os dois (nutricionistas); nome, foto e artigo vêm do estado. */
+function autorDaDica(db: DB, autorId: Tip['autorId']) {
+  const a = autorDe(db, autorId)
+  return { nome: a.da, foto: a.foto, alt: `${a.nome}, ${a.papel.toLowerCase()}` }
+}
 
 export function DicaTreino({ db, r, tituloDaDica = false, style }: { db: DB; r: TreinoResumo; tituloDaDica?: boolean; style?: React.CSSProperties }) {
   const t = dicaDoTreino(db, r)
   if (!t) return null
-  const a = AUTOR[t.autorId] ?? AUTOR.ana
+  const a = autorDaDica(db, t.autorId)
   return (
     <Link className="c-card inv" href={R.dica(t.id)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, padding: '12px 12px 12px 14px', ...style }}>
       {/* eslint-disable-next-line @next/next/no-img-element */}

@@ -3,6 +3,7 @@
 import type { Activity, DB, Modalidade, Person, VitrineNumero } from '@/lib/types'
 import { DIAS_CURTOS, MESES, diaBR, diaSemana, fmtKm, fmtTempo, horaCurta } from '@/lib/economy'
 import * as S from '@/lib/selectors'
+import { art } from '@/lib/pessoa'
 
 // ───────────────────────────── vitrine ─────────────────────────────
 /** Capas prontas da vitrine (fotos do app). */
@@ -115,10 +116,9 @@ export const amigosNoApp = (db: DB) => db.people.filter((p) => p.amigo && p.id !
 // ───────────────────────────── textos ─────────────────────────────
 export const NOME_MODALIDADE: Record<Modalidade, string> = { corrida: 'Corrida', caminhada: 'Caminhada', academia: 'Academia', natacao: 'Natação', funcional: 'Funcional', 'em-casa': 'Em casa' }
 
-/** "Ana" → "a Ana"; "Roger" → "o Roger". */
-export function comArtigo(nome: string) {
-  const fem = ['Ana', 'Jú', 'Duda', 'Bia', 'Carla', 'Patrícia', 'Renata', 'Luciana', 'Mari', 'Lu', 'Dani', 'Gabi', 'Rafa', 'Tati', 'Vivi', 'Nanda']
-  return `${fem.includes(nome) || nome.endsWith('a') ? 'a' : 'o'} ${nome}`
+/** "a Ana", "o Roger" (pelo gênero da pessoa, src/lib/pessoa.ts). */
+export function comArtigo(p: Person) {
+  return `${art(p)} ${p.nome}`
 }
 
 /** "Roger, Ana e Jú" */

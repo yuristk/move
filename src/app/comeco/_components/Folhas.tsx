@@ -7,9 +7,10 @@ import { answerInvite, createSession, rsvp } from '@/lib/economy'
 import { Sheet, useToast } from '@/components'
 import type { Modalidade, Person } from '@/lib/types'
 import { diaNome, ele, opcoesOutroDia, type CartaoTreino } from '../_lib/comeco'
+import { art, gEu } from '@/lib/pessoa'
 
 const NOME_MOD: Record<Modalidade, string> = { corrida: 'Corrida', caminhada: 'Caminhada', academia: 'Academia', natacao: 'Natação', funcional: 'Funcional', 'em-casa': 'Treino em casa' }
-const artigo = (p: Person) => (ele(p) === 'Ela' ? 'a' : 'o')
+const artigo = (p: Person) => art(p)
 /** '19:00' → '19h', '06:30' → '6h30' */
 const hora = (h: string) => {
   const [hh, mm] = h.split(':').map(Number)
@@ -70,7 +71,7 @@ export function OutroDiaSheet({ open, onClose, card }: { open: boolean; onClose:
       }
     >
       <p className="c-sm c-mute">
-        {de ? `${ele(de)} recebe o convite com o dia novo.` : 'O grupo recebe o convite com o dia novo.'} Sem cobrança: se não der, a semana continua valendo sozinho.
+        {de ? `${ele(de)} recebe o convite com o dia novo.` : 'O grupo recebe o convite com o dia novo.'}{` Sem cobrança: se não der, a semana continua valendo ${gEu(db, 'sozinho', 'sozinha')}.`}
       </p>
       <span className="c-lbl">Dia</span>
       <div className="c-row c-wrap" role="radiogroup" aria-label="Dia" style={{ gap: 8 }}>

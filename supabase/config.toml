@@ -1,0 +1,2 @@
+# Config mínimo do Supabase CLI: a integração com o GitHub aplica supabase/migrations ao dar push na main.
+project_id = "move"

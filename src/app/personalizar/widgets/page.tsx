@@ -13,7 +13,8 @@ import { aplicarIconeNaPagina } from '../temas/_lib/icone'
 import { faltamTexto, iconesInfo, nomePaleta, type IconeInfo } from '../temas/_lib/visual'
 import { AppIcon } from '../temas/_components/AppIcon'
 import { Cadeado, Ingresso } from '../temas/_components/TemaCard'
-import { COMO_POR, MODELOS, type SO } from './_lib/modelos'
+import { COMO_POR, MODELOS, sobreDaConta, type SO } from './_lib/modelos'
+import { nomesNutris } from '@/lib/pessoa'
 
 const MOD_NOME: Record<string, string> = { corrida: 'Corrida', caminhada: 'Caminhada', academia: 'Academia', natacao: 'Natação', funcional: 'Funcional', 'em-casa': 'Em casa' }
 // ícone genérico de outro app: cor do sistema, igual em todo tema (exceção do DESIGN-C, como a Ilha Dinâmica)
@@ -67,7 +68,7 @@ export default function Widgets() {
   const saude = S.saudeHoje(db)
   const semana = S.resumoSemana(db)
   const dica = S.dicaDoDia(db)
-  const autorDica = dica ? (dica.autorId === 'ambos' ? 'Roger e Ana' : S.pessoa(db, dica.autorId)?.nome ?? '') : ''
+  const autorDica = dica ? (dica.autorId === 'ambos' ? nomesNutris(db) : S.pessoa(db, dica.autorId)?.nome ?? '') : ''
   const efetivo = effectiveTema(s, { hour: new Date(Date.parse(db.clock) - 3 * 3600_000).getUTCHours() })
   const nomeTema = db.themes.find((t) => t.id === efetivo)?.nome ?? 'Petróleo'
   const icones = iconesInfo(db)
@@ -553,7 +554,7 @@ export default function Widgets() {
       >
         {pecaAtual && (
           <>
-            <p className="c-sm">{pecaAtual.sobre}</p>
+            <p className="c-sm">{sobreDaConta(db, pecaAtual.sobre)}</p>
             <div className="c-seg" role="radiogroup" aria-label="Celular">
               <button type="button" className={so === 'ios' ? 'on' : undefined} role="radio" aria-checked={so === 'ios'} onClick={() => setSo('ios')}>
                 iPhone · {pecaAtual.ios}

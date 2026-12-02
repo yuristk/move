@@ -385,7 +385,10 @@ if (!ready) return <ScreenSkeleton nav="grupos" />
   - `TEMAS` e `PALETAS`, com nome e paleta padrão de cada tema;
   - `THEME_BG`, a cor de fundo de cada tema;
   - `themeClasses(settings)` e `themeStyle(settings)`, para montar prévias `c-scope` iguais à raiz.
-- **`Providers`, `AppShell`, `ThemeRoot`, `ToastProvider`** já estão no `layout`. Não use nas telas.
+- **`Providers`, `AppShell`, `ThemeRoot`, `ToastProvider`, `Portao`** já estão no `layout`. Não use nas telas.
+  - O **`Portao`** é o portão das contas: sem sessão no aparelho, qualquer rota vai para `/acesso?volta=<rota>`; enquanto abre o estado da conta, mostra só o fundo do tema (sem o mundo de outra pessoa piscando). A única rota livre é o `/acesso`.
+- **Nome e gênero de uma pessoa** (`src/lib/pessoa.ts`, não é componente mas toda tela usa): `oNome(p)` "o Yuri"/"a Ana", `doNome(p)`, `noNome(p)`, `proNome(p)`, `comNome(p)`, `ele(p)`, `dele(p)`, `g(p, 'sozinho', 'sozinha')` e `gEu(db, 'pronto', 'pronta')` (concorda com quem está com o celular). Quem está com o celular pode ser o Yuri, o Roger ou a Ana: nunca adivinhe o gênero pelo nome.
+- **Fotos escolhidas pela pessoa** (`src/lib/foto.ts`): `fotoDePerfil(arquivo)` recorta quadrada e reduz para 256 px; `fotoDeCapa(arquivo)` reduz para até 1080 px de largura e ~80 KB. Use com `<input type="file" accept="image/*">` (com `capture="user"` ou `"environment"` para abrir a câmera).
 
 ## Atalhos para o time
 

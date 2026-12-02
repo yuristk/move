@@ -34,6 +34,7 @@ import { amostra, falaExemplo, nomesE, valorDe } from './_lib/previa'
 import { Mini } from './_components/Mini'
 import { ICONE } from './_components/icones'
 import css from './tela.module.css'
+import { doNutri, nutri, oNome } from '@/lib/pessoa'
 
 interface Mudanca {
   campo: Campo | null
@@ -100,9 +101,9 @@ function TelaTreino() {
   const lista = escolhidos(r, mod)
   const lim = LIMITES[mod]
   const tt = r.corrida
-  const vozNome = tt.voz === 'ana' ? 'da Ana' : tt.voz === 'roger' ? 'do Roger' : null
+  const vozNome = tt.voz === 'ana' || tt.voz === 'roger' ? doNutri(db, tt.voz) : null
   const freq = mod === 'corrida' ? (tt.frequenciaVoz === '500m' ? '500 m' : 'km') : mod === 'natacao' ? 'série' : '10 min'
-  const ana = S.pessoa(db, 'ana')
+  const ana = S.pessoa(db, 'ana') // a voz é sempre da Ana ou do Roger (nutricionistas); nome e foto vêm do estado
   const roger = S.pessoa(db, 'roger')
   const vozPessoa = tt.voz === 'ana' ? ana : tt.voz === 'roger' ? roger : null
   const fala = falaExemplo(mod, a, tt.voz)
@@ -212,7 +213,7 @@ function TelaTreino() {
       toast('Sem voz: o celular só vibra.')
       return
     }
-    if (!temVoz() || !falar(fala.texto, tt.voz, tt.volume)) toast(`Esse aparelho não fala pelo navegador. A ${tt.voz === 'ana' ? 'Ana' : 'voz do Roger'} diria: “${fala.texto}”`)
+    if (!temVoz() || !falar(fala.texto, tt.voz, tt.volume)) toast(`Esse aparelho não fala pelo navegador. ${tt.voz === 'ana' ? oNome(nutri(db, 'ana'), true) : `A voz ${doNutri(db, 'roger')}`} diria: “${fala.texto}”`)
   }
 
   // ── textos da prévia ──
@@ -255,7 +256,7 @@ function TelaTreino() {
         : 'o cronômetro, quem tá aqui, Boa!, Falta pouco, foto, Pausar e Encerrar.'
   const rodape =
     mod === 'corrida'
-      ? 'Voltar ao padrão: 5 dados, grande, com mapa e a voz do Roger. Seus treinos não mudam.'
+      ? `Voltar ao padrão: 5 dados, grande, com mapa e a voz ${doNutri(db, 'roger')}. Seus treinos não mudam.`
       : mod === 'natacao'
         ? 'Voltar ao padrão: metros, voltas e ritmo por 100 m. Seus treinos não mudam.'
         : 'Voltar ao padrão: começou e faltam, cronômetro circular. Seus treinos não mudam.'
@@ -521,7 +522,7 @@ function TelaTreino() {
           {(['ana', 'roger', 'nenhuma'] as const).map((v) => {
             const p = v === 'ana' ? ana : v === 'roger' ? roger : null
             return (
-              <button key={v} type="button" className={tt.voz === v ? 'on' : undefined} role="radio" aria-checked={tt.voz === v} onClick={() => tt.voz !== v && corrida({ voz: v }, { campo: null, texto: v === 'nenhuma' ? 'Sem voz' : `Voz ${v === 'ana' ? 'da Ana' : 'do Roger'}` })}>
+              <button key={v} type="button" className={tt.voz === v ? 'on' : undefined} role="radio" aria-checked={tt.voz === v} onClick={() => tt.voz !== v && corrida({ voz: v }, { campo: null, texto: v === 'nenhuma' ? 'Sem voz' : `Voz ${doNutri(db, v)}` })}>
                 {p ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img className="c-av xs" src={p.foto} alt="" style={{ width: 26, height: 26 }} />

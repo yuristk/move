@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { produce } from 'immer'
 import { useState, type CSSProperties } from 'react'
 import { useDB } from '@/lib/store'
+import { gEu } from '@/lib/pessoa'
 import * as S from '@/lib/selectors'
 import { claimMissions, fmtKm, fmtNum, levelForXP, levelProgress, passLevel, progressoDesafio, rsvp, TETO_DIARIO } from '@/lib/economy'
 import type { DB, Mission } from '@/lib/types'
@@ -327,7 +328,7 @@ export default function MissoesPage() {
           <div className="c-col" style={{ padding: '12px 16px 12px', gap: 10 }}>
             <div style={{ display: 'grid', gridTemplateColumns: `repeat(${Math.max(semana.meta, semana.dias.length)}, minmax(0, 1fr))`, gap: 6 }}>
               {semana.dias.map((dd) => (
-                <div key={dd.activityId} className={['c-day', dd.emGrupo ? 'g' : 's'].join(' ')} role="img" aria-label={`${diaLongo(dd.dia + 'T12:00:00-03:00').replace(/^./, (c) => c.toUpperCase())}: treino ${dd.emGrupo ? 'em grupo' : 'sozinho'}`} style={{ aspectRatio: 'auto', height: 36, gap: 6, fontSize: 'calc(13px * var(--c-fs))' }}>
+                <div key={dd.activityId} className={['c-day', dd.emGrupo ? 'g' : 's'].join(' ')} role="img" aria-label={`${diaLongo(dd.dia + 'T12:00:00-03:00').replace(/^./, (c) => c.toUpperCase())}: treino ${dd.emGrupo ? 'em grupo' : gEu(db, 'sozinho', 'sozinha')}`} style={{ aspectRatio: 'auto', height: 36, gap: 6, fontSize: 'calc(13px * var(--c-fs))' }}>
                   {dd.emGrupo ? <Ic.pessoas size={17} sw={2.2} /> : <Ic.pessoa />}
                   {dd.sigla}
                 </div>

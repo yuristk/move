@@ -7,6 +7,7 @@ import Link from 'next/link'
 import { Suspense, useState } from 'react'
 import { BackButton, Screen, ScreenSkeleton, Sheet, XPTag, useModoJogo, useToast } from '@/components'
 import { useDB } from '@/lib/store'
+import { nomesNutris, semNutris } from '@/lib/pessoa'
 import * as S from '@/lib/selectors'
 import { R } from '@/lib/routes'
 import { XP } from '@/lib/economy'
@@ -75,12 +76,12 @@ function Profissionais() {
       <aside className="c-row" role="note" aria-label="Quem ganha com esta lista" style={{ gap: 12, alignItems: 'flex-start', marginTop: -4 }}>
         <span className="c-stk" style={{ paddingTop: 2 }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="c-av s" src={roger?.foto ?? '/fotos/av8.jpg'} alt="Roger" />
+          <img className="c-av s" src={roger?.foto ?? '/fotos/av8.jpg'} alt={roger?.nome ?? 'Roger'} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="c-av s" src={ana?.foto ?? '/fotos/ana.jpg'} alt="Ana" />
+          <img className="c-av s" src={ana?.foto ?? '/fotos/ana.jpg'} alt={ana?.nome ?? 'Ana'} />
         </span>
         <p className="c-xs c-mute c-f1" style={{ lineHeight: 1.42 }}>
-          Roger e Ana são sócios da TB3. A TB3 cobra uma taxa fixa mensal dos profissionais listados e não cobra por indicação.
+          {nomesNutris(db)} são sócios da TB3. A TB3 cobra uma taxa fixa mensal dos profissionais listados e não cobra por indicação.
         </p>
       </aside>
 
@@ -403,7 +404,7 @@ function CartaoPro({ p }: { p: Professional }) {
       )}
       {ehNutri(p) && (
         <span className="c-xs c-mute" style={{ lineHeight: 1.42, paddingTop: 10, borderTop: 'var(--c-bw) solid var(--c-div)' }}>
-          Nutricionista aparece aqui sem preço, desconto ou cupom. Entra por critério público, sem Roger e sem Ana.
+          Nutricionista aparece aqui sem preço, desconto ou cupom. Entra por critério público, {semNutris(db)}.
         </span>
       )}
     </Link>

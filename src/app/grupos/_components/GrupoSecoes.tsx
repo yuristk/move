@@ -28,6 +28,7 @@ import {
 } from '../_lib/grupos'
 import { Chama, DiaBox } from './ui'
 import { useRsvp } from './useRsvp'
+import { g as conc, gEu } from '@/lib/pessoa'
 
 const NOME_DIA = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado']
 const SinoIcone = ({ cor = 'var(--c-grp-t)' }: { cor?: string }) => (
@@ -66,7 +67,7 @@ export function DesafioSemanaCard({ g }: { g: Group }) {
     .slice(0, d.meta)
     .map((x) => {
       const com = x.comIds.filter((c) => ids.has(c))
-      return `${NOME_DIA[diaSemana(x.dia)]} ${x.emGrupo ? (com.length ? `com ${S.juntarNomes(db, com)}` : 'em grupo') : 'sozinho'}`
+      return `${NOME_DIA[diaSemana(x.dia)]} ${x.emGrupo ? (com.length ? `com ${S.juntarNomes(db, com)}` : 'em grupo') : gEu(db, 'sozinho', 'sozinha')}`
     })
     .join(', ')}.${d.faltam ? (treinouHoje ? ` Faltam ${d.faltam}.` : d.faltam === 1 ? ' Falta o de hoje.' : ` Faltam ${d.faltam}.`) : ''}`
 
@@ -111,7 +112,7 @@ export function DesafioSemanaCard({ g }: { g: Group }) {
                       ))}
                     </span>
                   ) : (
-                    <span className="c-xs c-ts c-b">sozinho</span>
+                    <span className="c-xs c-ts c-b">{gEu(db, 'sozinho', 'sozinha')}</span>
                   )}
                 </span>
               </div>
@@ -412,7 +413,7 @@ export function MembrosCard({ g, onChamar, onConvidar, podeChamar }: { g: Group;
             <Avatar person={p} size="m" ring="nenhum" decorative style={{ opacity: 0.7 }} />
             <span className="c-col c-f1" style={{ gap: 1 }}>
               <span className="c-b">{p.nome}</span>
-              <span className="c-xs c-mute">convidado, ainda não entrou</span>
+              <span className="c-xs c-mute">{`${conc(p, 'convidado', 'convidada')}, ainda não entrou`}</span>
             </span>
           </div>
         ))}

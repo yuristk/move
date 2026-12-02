@@ -7,6 +7,7 @@ import { R } from '@/lib/routes'
 import * as S from '@/lib/selectors'
 import { DIAS_CURTOS, diaBR, diaSemana, horaCurta } from '@/lib/economy'
 import type { Session } from '@/lib/types'
+import { gEu } from '@/lib/pessoa'
 
 export function Check({ size = 12, w = 3.4 }: { size?: number; w?: number }) {
   return (
@@ -132,7 +133,7 @@ export function Cedo({ mod, sessao }: { mod: 'academia' | 'natacao'; sessao: Ses
         </p>
         <div className="c-col" style={{ gap: 8, width: '100%' }}>
           <Link className="c-btn" href={mod === 'academia' ? R.academia : R.natacao}>
-            Treinar agora sozinho
+            {`Treinar agora ${gEu(db, 'sozinho', 'sozinha')}`}
           </Link>
           <Link className="c-btn sec" href={R.agenda}>
             Ver na agenda

@@ -179,8 +179,11 @@ export interface Person {
   desde: DateStr // no app desde
   xp: number // XP da temporada atual (na T1, igual ao XP de vida)
   xpVida: number // XP de vida (decide a patente)
-  papel: 'usuario' | 'amigo' | 'nutricionista' | 'pessoa'
+  papel: 'usuario' | 'amigo' | 'nutricionista' | 'pessoa' // 'nutricionista' segue a pessoa real (Roger e Ana), mesmo quando é ela que está com o celular
   crn?: string // só Roger e Ana: 'CRN-4 …' (nunca conduzem treino)
+  socio?: boolean // só Roger e Ana: sócios da TB3 (anfitriões, treinam como colegas)
+  /** Como o app fala da pessoa: "o Yuri", "a Ana", "sozinho/sozinha" (src/lib/pessoa.ts). */
+  genero?: Genero
   amigo: boolean // está no círculo do usuário (aparece no pódio e no feed)
   modalidades: Modalidade[]
   metaSemana: number
@@ -198,6 +201,8 @@ export interface Person {
   convidadoPor?: string | null
   [k: string]: unknown
 }
+
+export type Genero = 'm' | 'f'
 
 export type VitrineNumero = 'treinos' | 'emGrupo' | 'sozinho' | 'pctGalera' | 'nivelPasse' | 'kmMes'
 
@@ -973,6 +978,8 @@ export interface Meta {
   momento: string // id do momento da demo
   premiumAvisos: number
   aoVivoHoje: number // "1.284 ao vivo: pessoas da Baixada treinaram juntas hoje" (CBoas)
+  /** Conta de quem está usando (yuri, roger ou ana); ausente no modo visitante (o mundo do Yuri). */
+  conta?: string
 }
 
 // ───────────────────────────── O BANCO ─────────────────────────────

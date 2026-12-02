@@ -12,6 +12,7 @@ import { XP } from '@/lib/economy'
 import { comecarRotina, etiquetaDa, fraseDa, linkPlayer, listaDias, horaBonita, pausadas, POS_FOTO_ROTINA, quemFazDa, retratoRotinas, treinoDa, voltarRetrato, xpDaMissao } from '../_lib/rotinas'
 import { PoolArte, SeloVerificado } from './icones'
 import { FotoPro } from '@/app/profissionais/_components/FotoPro'
+import { gEu } from '@/lib/pessoa'
 
 export function RotinaSheet({ id, onClose }: { id: string | null; onClose: () => void }) {
   const { db, update } = useDB()
@@ -70,7 +71,7 @@ export function RotinaSheet({ id, onClose }: { id: string | null; onClose: () =>
                     router.push(linkPlayer(r.id, primeiro.semana, primeiro.n))
                   }}
                 >
-                  Experimentar o treino {primeiro.n} sozinho
+                  Experimentar o treino {primeiro.n}{` ${gEu(db, 'sozinho', 'sozinha')}`}
                 </button>
               )}
             </div>

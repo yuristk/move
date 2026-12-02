@@ -20,6 +20,7 @@ import { oa, pro } from '@/app/treinar/academia/_lib/texto'
 import { Acabou, Cedo, IcoAjustes, IcoChama, IcoMinimizar, IcoPausa } from '@/app/treinar/academia/_components/comum'
 import { CheckinSheet } from './_components/CheckinSheet'
 import { megaQueFecha, metrosDe, minSeg, ondeNoPlano, piscinaDo, piscinaValida, planoDoDia, ritmo100, totalVoltas } from './_lib/natacao'
+import { gEu } from '@/lib/pessoa'
 
 const VALIDA_SEG = 20 * 60
 
@@ -189,7 +190,7 @@ function Natacao() {
     if (!parceiro) return
     v.mandar('boa', 'Boa!', ['Boa, {eu}! Bora mais uma série.', 'Valeu! Tô na pernada.', 'Isso aí, ritmo bom!'])
     setBoaAte(Date.now() + 8000)
-    toast(`Boa! enviado ${pro(parceiro.person.nome)}`)
+    toast(`Boa! enviado ${pro(parceiro.person)}`)
   }
   const alternarTrava = () => {
     setTrava((x) => !x)
@@ -341,7 +342,7 @@ function Natacao() {
         <span className="c-xs c-b c-mute c-tn" aria-hidden="true" style={{ position: 'absolute', left: 16, top: 174 }}>
           4
         </span>
-        <div role="img" aria-label={parceiro ? `Você na raia 3 e ${oa(parceiro.person.nome)} na raia 4` : 'Você na raia 3'} style={{ position: 'absolute', right: 18, top: 103, display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 31 }}>
+        <div role="img" aria-label={parceiro ? `Você na raia 3 e ${oa(parceiro.person)} na raia 4` : 'Você na raia 3'} style={{ position: 'absolute', right: 18, top: 103, display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 31 }}>
           <span className="c-row" style={{ gap: 6 }}>
             <span className="c-xs c-b">Você</span>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -477,7 +478,7 @@ function Natacao() {
         </section>
 
         {/* nadando junto + XP rolando (Completo) */}
-        <section className="c-card" aria-label={parceiro ? `Nadando junto: ${aqui.length > 2 ? `${aqui.length} pessoas` : `você e ${oa(parceiro.person.nome)}`}${nomeGrupo ? `, do grupo ${nomeGrupo}` : ''}, ${somados} metros somados.${completo ? ' XP deste treino' : ''}` : 'Quem nada com você'} style={{ flex: 'none', gap: 12, ...travado }}>
+        <section className="c-card" aria-label={parceiro ? `Nadando junto: ${aqui.length > 2 ? `${aqui.length} pessoas` : `você e ${oa(parceiro.person)}`}${nomeGrupo ? `, do grupo ${nomeGrupo}` : ''}, ${somados} metros somados.${completo ? ' XP deste treino' : ''}` : 'Quem nada com você'} style={{ flex: 'none', gap: 12, ...travado }}>
           {parceiro ? (
             <div className="c-row" style={{ gap: 12 }}>
               <div className="c-stk" style={{ flex: 'none', position: 'relative' }}>
@@ -496,12 +497,12 @@ function Natacao() {
                 )}
               </div>
               <div className="c-col c-f1" style={{ gap: 2, minWidth: 0 }}>
-                <span className="c-b">{aqui.length > 2 ? `Você e mais ${aqui.length - 1}` : `Você e ${oa(parceiro.person.nome)}`}</span>
+                <span className="c-b">{aqui.length > 2 ? `Você e mais ${aqui.length - 1}` : `Você e ${oa(parceiro.person)}`}</span>
                 <span className="c-xs c-mute">
                   nadando junto · <b className="c-tg">{somados} m</b>
                 </span>
               </div>
-              <button type="button" className={boaMandada ? 'c-react sent' : 'c-react'} aria-label={boaMandada ? 'Boa! enviado' : `Mandar Boa! ${pro(parceiro.person.nome)}`} onClick={boaMandada ? undefined : mandarBoa}>
+              <button type="button" className={boaMandada ? 'c-react sent' : 'c-react'} aria-label={boaMandada ? 'Boa! enviado' : `Mandar Boa! ${pro(parceiro.person)}`} onClick={boaMandada ? undefined : mandarBoa}>
                 <IcoChama size={18} color="var(--c-fire-t)" />
                 {boaMandada ? 'Mandou' : 'Boa!'}
               </button>
@@ -511,7 +512,7 @@ function Natacao() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img className="c-av me" src={me.foto} alt={`Você, ${me.nome}`} style={{ flex: 'none' }} />
               <div className="c-col c-f1" style={{ gap: 2, minWidth: 0 }}>
-                <span className="c-b">{chamadoPendente ? `Chamou ${oa(chamadoPendente.person.nome)}` : 'Nadando sozinho'}</span>
+                <span className="c-b">{chamadoPendente ? `Chamou ${oa(chamadoPendente.person)}` : `Nadando ${gEu(db, 'sozinho', 'sozinha')}`}</span>
                 <span className="c-xs c-mute">
                   {chamadoPendente ? (chamadoPendente.chamado?.respondeu ? (chamadoPendente.chamado.resposta === 'indo' ? 'tô indo · chega já já' : 'hoje não dá') : 'toque enviado agora') : praChamar ? `${praChamar.person.nome} ${praChamar.person.modalidades.includes('natacao') ? 'também nada' : `é ${grupo ? `do ${grupo.nome}` : 'do grupo'}`}` : 'Abra uma sala pra nadar junto'}
                   {' · '}
@@ -519,7 +520,7 @@ function Natacao() {
                 </span>
               </div>
               {praChamar ? (
-                <button type="button" className="c-react" aria-label={`Chamar ${oa(praChamar.person.nome)} pra nadar junto`} onClick={() => v.chamarPessoa(praChamar.person.id)}>
+                <button type="button" className="c-react" aria-label={`Chamar ${oa(praChamar.person)} pra nadar junto`} onClick={() => v.chamarPessoa(praChamar.person.id)}>
                   <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
                     <path d="M13.7 21a2 2 0 0 1-3.4 0" />
@@ -648,7 +649,7 @@ function Natacao() {
         }
       >
         <p className="c-sm c-mute">
-          {t.voltas} {t.voltas === 1 ? 'volta' : 'voltas'} de {piscinaM} m · {aqui.length > 1 ? `${aqui.length} nadando junto` : 'sozinho'}
+          {t.voltas} {t.voltas === 1 ? 'volta' : 'voltas'} de {piscinaM} m · {aqui.length > 1 ? `${aqui.length} nadando junto` : gEu(db, 'sozinho', 'sozinha')}
           {piscina ? ` · ${piscina.nome}` : ''}
         </p>
         {motivo ? (

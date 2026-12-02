@@ -18,6 +18,7 @@ import { Marca } from '../_components/Marca'
 import { VideoSheet } from '../_components/VideoSheet'
 import { ColecaoSheet } from '../_components/ColecaoSheet'
 import { useSalvar } from '../_components/Linhas'
+import { dosNutris, fotoNutri, gEu, nutri } from '@/lib/pessoa'
 
 const NOME_MOD: Record<string, string> = { corrida: 'Corrida', caminhada: 'Caminhada', academia: 'Academia', natacao: 'Natação', funcional: 'Funcional', 'em-casa': 'Treino em casa' }
 const DIAS_LONGOS = ['Domingo', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado']
@@ -72,7 +73,7 @@ export default function DicaPage() {
 }
 
 /** "A Ana", "O Roger", "O Roger e a Ana" */
-const comArtigo = (a: Autor) => (a.ids.length > 1 ? 'O Roger e a Ana' : a.ids[0] === 'roger' ? `O ${a.nome}` : `A ${a.nome}`)
+const comArtigo = (a: Autor) => a.o.charAt(0).toUpperCase() + a.o.slice(1)
 
 function Dica() {
   const params = useParams<{ id: string }>()
@@ -217,7 +218,7 @@ function Dica() {
               <span className="c-lbl" style={{ color: 'var(--c-inv-acc)' }}>
                 {t.carta ? nomeCarta(t.carta) : t.formato === 'ele-disse' ? 'Ele disse, ela disse' : 'Dica'}
               </span>
-              <span className="c-d c-h2">{a.ids.length > 1 ? 'Roger e Ana' : `Dica ${a.da}`}</span>
+              <span className="c-d c-h2">{a.ids.length > 1 ? a.nome : `Dica ${a.da}`}</span>
               <span className="c-xs c-mute">
                 {a.papel} · {sub}
               </span>
@@ -229,8 +230,8 @@ function Dica() {
               <p className="c-d" style={textoGrande}>
                 {t.titulo}
               </p>
-              <Bolha quem="Roger" foto={S.pessoa(db, 'roger')?.foto ?? '/fotos/av8.jpg'} texto={t.eleDisse.roger} lado="e" />
-              <Bolha quem="Ana" foto={S.pessoa(db, 'ana')?.foto ?? '/fotos/ana.jpg'} texto={t.eleDisse.ana} lado="d" />
+              <Bolha quem={nutri(db, 'roger').nome} foto={fotoNutri(db, 'roger')} texto={t.eleDisse.roger} lado="e" />
+              <Bolha quem={nutri(db, 'ana').nome} foto={fotoNutri(db, 'ana')} texto={t.eleDisse.ana} lado="d" />
               <p className="c-sm">{t.texto}</p>
             </>
           ) : (
@@ -401,7 +402,7 @@ function Quiz({ t, a }: { t: Tip; a: Autor }) {
     toast(completo && ev ? <>{certo ? 'Acertou!' : 'Valeu por tentar!'} <b>+{ev.xp} XP</b></> : certo ? 'Acertou!' : 'Valeu por tentar!')
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [respondido])
-  const quizDe = a.ids.length > 1 ? 'Quiz do Roger e da Ana' : `Quiz ${a.da}`
+  const quizDe = `Quiz ${a.da}`
   const certo = respondido && t.quizResposta === q.correta
   return (
     <section className="c-card" aria-label={`${quizDe}, uma pergunta${completo ? `, vale ${XP.quiz} XP` : ''}`} style={{ gap: 12 }}>
@@ -492,7 +493,7 @@ function DesafioFechado({ grupoId }: { grupoId: string }) {
   const prox = alb.proxima
   const ms_ = S.missoes(db)
   const premioXP = ds.challenge.premio.xp
-  const diasAria = ds.dias.map((d) => `${d.dia === hoje ? 'hoje' : DIAS_LONGOS[diaSemana(d.dia)].toLowerCase()} ${d.emGrupo ? 'em grupo' : 'sozinho'}`).join(', ')
+  const diasAria = ds.dias.map((d) => `${d.dia === hoje ? 'hoje' : DIAS_LONGOS[diaSemana(d.dia)].toLowerCase()} ${d.emGrupo ? 'em grupo' : gEu(db, 'sozinho', 'sozinha')}`).join(', ')
   return (
     <section className="c-card hi" aria-label={`Desafio do grupo concluído: ${ds.meta} de ${ds.meta} treinos na semana${completo ? `, mais ${premioXP} XP pra cada um` : ''}`} style={{ gap: 12 }}>
       <div className="c-row" style={{ gap: 12 }}>
@@ -532,7 +533,7 @@ function DesafioFechado({ grupoId }: { grupoId: string }) {
             {sozinho > 0 && (
               <span>
                 <i className="c-dot s" />
-                {sozinho} sozinho
+                {sozinho}{` ${gEu(db, 'sozinho', 'sozinha')}`}
               </span>
             )}
           </span>
@@ -690,15 +691,15 @@ function PrefsDicas() {
   const { db, update } = useDB()
   const toast = useToast()
   const p = db.settings.dicas
-  const roger = S.pessoa(db, 'roger')?.foto ?? '/fotos/av8.jpg'
-  const ana = S.pessoa(db, 'ana')?.foto ?? '/fotos/ana.jpg'
+  const roger = fotoNutri(db, 'roger')
+  const ana = fotoNutri(db, 'ana')
   const mudar = (fn: (x: DicasAjustes) => void) =>
     update((d) => {
       fn(d.settings.dicas)
     })
   const quem: { id: DicasAjustes['deQuem']; nome: string; fotos: string[] }[] = [
-    { id: 'roger', nome: 'Roger', fotos: [roger] },
-    { id: 'ana', nome: 'Ana', fotos: [ana] },
+    { id: 'roger', nome: nutri(db, 'roger').nome, fotos: [roger] },
+    { id: 'ana', nome: nutri(db, 'ana').nome, fotos: [ana] },
     { id: 'os-dois', nome: 'Os dois', fotos: [roger, ana] },
   ]
   const quando: { id: DicasAjustes['quando']; nome: string }[] = [
@@ -849,6 +850,7 @@ function PrefsDicas() {
 }
 
 function NaoAchou() {
+  const { db } = useDB()
   return (
     <Screen nav={false} padTop={28}>
       <div className="c-row" style={{ gap: 8, minHeight: 44 }}>
@@ -859,7 +861,7 @@ function NaoAchou() {
         </Link>
       </div>
       <h1 className="c-d c-h1">Essa dica não tá aqui</h1>
-      <p className="c-mute">Pode ter saído da lista. As do Roger e da Ana estão todas em Dicas.</p>
+      <p className="c-mute">{`Pode ter saído da lista. As ${dosNutris(db)} estão todas em Dicas.`}</p>
       <Link className="c-btn" href={R.dicas}>
         Ver as dicas
       </Link>

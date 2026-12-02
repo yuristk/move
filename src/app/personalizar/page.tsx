@@ -14,6 +14,7 @@ import { DEFAULT_TELA_TREINO } from '@/data/catalogo'
 import type { DB, NavItem, Paleta, Settings, Tema } from '@/lib/types'
 import { emTreinos, nomeDaCapa, vitrinePersonalizada } from '@/app/perfil/_lib/perfil'
 import { Grudada } from '@/app/perfil/_components/Grudada'
+import { doNutri } from '@/lib/pessoa'
 
 const Chev = () => (
   <svg className="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
@@ -168,7 +169,7 @@ export default function Personalizar() {
   const esc = vis.length - mostra
   const tt = st.telaTreino
   const ttPers = JSON.stringify(tt) !== JSON.stringify(DEFAULT_TELA_TREINO)
-  const voz = tt.voz === 'nenhuma' ? 'sem voz' : `voz ${tt.voz === 'ana' ? 'da Ana' : 'do Roger'}`
+  const voz = tt.voz === 'nenhuma' ? 'sem voz' : `voz ${doNutri(db, tt.voz)}`
   const iconePers = st.icone !== 'petroleo'
   const vitPers = vitrinePersonalizada(db, me)
   const modelo = db.cardTemplates.find((c) => c.id === st.cartao.modelo)

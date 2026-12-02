@@ -11,7 +11,7 @@ import { settingsLeo, settingsYuri, viewerLeo, viewerYuri } from './viewer'
 import { passosDepois, passosDomingo } from './momentos'
 import { EXTRAS } from './extra'
 
-export const SEED_VERSION = '2'
+export const SEED_VERSION = '3'
 export const CLOCK_YURI = '2026-11-28T05:50:00-03:00'
 export const CLOCK_INICIANTE = '2026-11-30T07:30:00-03:00'
 
