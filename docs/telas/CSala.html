@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Sala com QR code</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 1772px; padding-top: 40px">
+
+  <!-- cabeçalho de tela interna: voltar, título e atalho pra entrar na sala de outra pessoa -->
+  <div class="c-hd" style="align-items: flex-end">
+    <a class="c-bk" href="CPainel.dc.html" aria-label="Voltar pro Início"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <div class="c-col c-f1" style="gap: 2px"><span class="c-lbl">Sala do Trio das 6h · você abriu</span><h1 class="c-d c-h1" style="font-size: calc(32px * var(--c-dz) * var(--c-fs))">Treinar junto</h1></div>
+    <a class="c-icobtn" href="CEntrar.dc.html" aria-label="Entrar na sala de outra pessoa: ler QR ou digitar o código">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M4 12h16"></path></svg>
+    </a>
+  </div>
+
+  <!-- modalidade (a última escolhida vem marcada) -->
+  <div class="c-col" style="gap: 8px">
+    <div class="c-g4" role="radiogroup" aria-label="Modalidade do treino">
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" style="padding: 10px 0; font-size: calc(12px * var(--c-fs))"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"></circle><path d="M12.5 8L11 14l-3 7M11 14l3 3 1 4M12.5 8L9 10.5 8 13M12.5 8l2.5 3 2.5.5"></path></svg>Caminhada</button>
+      <button type="button" class="c-opt col on" role="radio" aria-checked="true" style="padding: 10px 0; font-size: calc(12px * var(--c-fs)); position: relative; color: var(--c-text)"><span class="c-ck on" aria-hidden="true" style="position: absolute; top: -8px; right: -7px; box-shadow: 0 0 0 3px var(--c-bg)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--c-sel-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg>Corrida</button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" style="padding: 10px 0; font-size: calc(12px * var(--c-fs))"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"></path></svg>Academia</button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" style="padding: 10px 0; font-size: calc(12px * var(--c-fs))"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="6.5" r="2"></circle><path d="M5 13.5l4.5-4 3 2.5 3.5-2M2 18.5c1.7 0 1.7-1.2 3.3-1.2s1.7 1.2 3.4 1.2 1.6-1.2 3.3-1.2 1.7 1.2 3.3 1.2 1.7-1.2 3.4-1.2 1.6 1.2 3.3 1.2"></path></svg>Natação</button>
+    </div>
+    <p class="c-xs c-mute c-row" style="gap: 6px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5M12 7v5l3 2"></path></svg><span>Lembramos a última. Natação: metros, sem mapa.</span></p>
+  </div>
+
+  <!-- QR grande + código, como um ingresso -->
+  <section class="c-card" aria-label="QR code e código da sala" style="gap: 14px; overflow: hidden">
+    <div class="c-row c-sb c-wrap" style="row-gap: 8px">
+      <span class="c-live"><i></i>Sala aberta</span>
+      <span class="c-tag"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>6h15 · Praça do Pacificador</span>
+    </div>
+
+    <!-- o QR é sempre preto no branco, em qualquer tema: é o que a câmera lê -->
+    <div style="position: relative; align-self: center; width: 208px; height: 208px; margin-top: 2px; border-radius: 20px; box-shadow: var(--c-hard), 0 14px 34px rgba(0, 0, 0, .32)">
+      <svg role="img" aria-label="QR code da sala do Trio das 6h. Muda a cada 30 segundos" width="208" height="208" viewBox="-2 -2 33 33" shape-rendering="crispEdges" style="display: block">
+        <rect x="-2" y="-2" width="33" height="33" rx="2.9" fill="#FFFFFF" shape-rendering="geometricPrecision"></rect>
+        <path fill="#000000" d="M11 0h2v1h-2zM15 0h1v1h-1zM19 0h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM14 1h2v1h-2zM9 2h3v1h-3zM14 2h3v1h-3zM18 2h2v1h-2zM10 3h1v1h-1zM13 3h3v1h-3zM17 3h2v1h-2zM20 3h1v1h-1zM8 4h2v1h-2zM12 4h1v1h-1zM16 4h2v1h-2zM19 4h2v1h-2zM10 5h1v1h-1zM13 5h4v1h-4zM18 5h2v1h-2zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM8 7h3v1h-3zM13 7h1v1h-1zM16 7h5v1h-5zM2 8h2v1h-2zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h4v1h-4zM19 8h4v1h-4zM24 8h1v1h-1zM2 9h2v1h-2zM8 9h5v1h-5zM16 9h1v1h-1zM18 9h2v1h-2zM22 9h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM0 10h3v1h-3zM4 10h4v1h-4zM9 10h1v1h-1zM11 10h1v1h-1zM14 10h2v1h-2zM17 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h2v1h-2zM0 11h1v1h-1zM2 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM20 11h1v1h-1zM23 11h2v1h-2zM28 11h1v1h-1zM0 12h1v1h-1zM3 12h1v1h-1zM5 12h3v1h-3zM9 12h2v1h-2zM18 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM25 12h4v1h-4zM0 13h1v1h-1zM2 13h1v1h-1zM7 13h1v1h-1zM10 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM25 13h4v1h-4zM0 14h3v1h-3zM4 14h3v1h-3zM19 14h1v1h-1zM21 14h5v1h-5zM27 14h2v1h-2zM1 15h3v1h-3zM8 15h3v1h-3zM18 15h1v1h-1zM20 15h2v1h-2zM24 15h2v1h-2zM0 16h1v1h-1zM2 16h1v1h-1zM5 16h2v1h-2zM10 16h1v1h-1zM18 16h1v1h-1zM23 16h3v1h-3zM2 17h1v1h-1zM9 17h1v1h-1zM18 17h1v1h-1zM21 17h1v1h-1zM25 17h1v1h-1zM0 18h1v1h-1zM3 18h1v1h-1zM6 18h1v1h-1zM8 18h2v1h-2zM11 18h1v1h-1zM13 18h2v1h-2zM18 18h1v1h-1zM22 18h2v1h-2zM4 19h2v1h-2zM8 19h1v1h-1zM10 19h2v1h-2zM16 19h1v1h-1zM18 19h6v1h-6zM26 19h1v1h-1zM1 20h2v1h-2zM5 20h6v1h-6zM13 20h2v1h-2zM17 20h10v1h-10zM8 21h1v1h-1zM11 21h3v1h-3zM19 21h2v1h-2zM24 21h2v1h-2zM27 21h2v1h-2zM8 22h2v1h-2zM14 22h2v1h-2zM17 22h1v1h-1zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h1v1h-1zM26 22h2v1h-2zM9 23h2v1h-2zM12 23h2v1h-2zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM20 24h7v1h-7zM28 24h1v1h-1zM8 25h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM17 25h1v1h-1zM19 25h1v1h-1zM24 25h2v1h-2zM27 25h1v1h-1zM8 26h2v1h-2zM15 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM9 27h4v1h-4zM14 27h1v1h-1zM16 27h2v1h-2zM19 27h4v1h-4zM24 27h2v1h-2zM27 27h1v1h-1zM10 28h1v1h-1zM12 28h5v1h-5zM18 28h1v1h-1zM20 28h1v1h-1zM23 28h1v1h-1zM25 28h1v1h-1zM27 28h1v1h-1z"></path>
+        <g shape-rendering="geometricPrecision" fill="#000000">
+          <rect x="0.5" y="0.5" width="6" height="6" rx="1.6" fill="none" stroke="#000000" stroke-width="1"></rect>
+          <rect x="22.5" y="0.5" width="6" height="6" rx="1.6" fill="none" stroke="#000000" stroke-width="1"></rect>
+          <rect x="0.5" y="22.5" width="6" height="6" rx="1.6" fill="none" stroke="#000000" stroke-width="1"></rect>
+          <rect x="2" y="2" width="3" height="3" rx="0.8"></rect>
+          <rect x="24" y="2" width="3" height="3" rx="0.8"></rect>
+          <rect x="2" y="24" width="3" height="3" rx="0.8"></rect>
+        </g>
+      </svg>
+      <img class="c-av" src="/fotos/av4.jpg" alt="Yuri, quem abriu a sala" style="position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; border: 4px solid var(--c-on-photo); box-shadow: 0 0 0 2.5px var(--c-grp)">
+    </div>
+    <div class="c-col c-ctr" style="gap: 2px">
+      <p class="c-b c-lg">Mostra pra quem vai treinar com você</p>
+      <p class="c-xs c-mute">O QR muda a cada 30 s e vale pra quem tá até 100 m</p>
+    </div>
+
+    <!-- picote do ingresso -->
+    <div aria-hidden="true" style="position: relative; height: 0; margin: 2px calc(var(--c-pad) * -1) 0; border-top: 2px dashed var(--c-line2)">
+      <span style="position: absolute; left: -12px; top: -11px; width: 20px; height: 20px; border-radius: 50%; background: var(--c-bg); box-shadow: inset 0 0 0 var(--c-bw) var(--c-line)"></span>
+      <span style="position: absolute; right: -12px; top: -11px; width: 20px; height: 20px; border-radius: 50%; background: var(--c-bg); box-shadow: inset 0 0 0 var(--c-bw) var(--c-line)"></span>
+    </div>
+
+    <div class="c-row" style="gap: 10px; align-items: flex-end">
+      <div class="c-col c-f1" style="gap: 8px">
+        <span class="c-lbl">Ou digita o código</span>
+        <p class="c-row" role="img" aria-label="Código da sala: 482 615" style="gap: 5px">
+          <span aria-hidden="true" class="c-num" style="width: 34px; height: 46px; border-radius: calc(var(--c-r2) * .7); background: var(--c-card2); border: var(--c-bw) solid var(--c-line2); display: flex; align-items: center; justify-content: center; font-size: calc(28px * var(--c-dz) * var(--c-fs))">4</span>
+          <span aria-hidden="true" class="c-num" style="width: 34px; height: 46px; border-radius: calc(var(--c-r2) * .7); background: var(--c-card2); border: var(--c-bw) solid var(--c-line2); display: flex; align-items: center; justify-content: center; font-size: calc(28px * var(--c-dz) * var(--c-fs))">8</span>
+          <span aria-hidden="true" class="c-num" style="width: 34px; height: 46px; border-radius: calc(var(--c-r2) * .7); background: var(--c-card2); border: var(--c-bw) solid var(--c-line2); display: flex; align-items: center; justify-content: center; font-size: calc(28px * var(--c-dz) * var(--c-fs))">2</span>
+          <span aria-hidden="true" style="width: 8px; height: 3px; border-radius: 2px; background: var(--c-line2); margin: 0 2px"></span>
+          <span aria-hidden="true" class="c-num" style="width: 34px; height: 46px; border-radius: calc(var(--c-r2) * .7); background: var(--c-card2); border: var(--c-bw) solid var(--c-line2); display: flex; align-items: center; justify-content: center; font-size: calc(28px * var(--c-dz) * var(--c-fs))">6</span>
+          <span aria-hidden="true" class="c-num" style="width: 34px; height: 46px; border-radius: calc(var(--c-r2) * .7); background: var(--c-card2); border: var(--c-bw) solid var(--c-line2); display: flex; align-items: center; justify-content: center; font-size: calc(28px * var(--c-dz) * var(--c-fs))">1</span>
+          <span aria-hidden="true" class="c-num" style="width: 34px; height: 46px; border-radius: calc(var(--c-r2) * .7); background: var(--c-card2); border: var(--c-bw) solid var(--c-line2); display: flex; align-items: center; justify-content: center; font-size: calc(28px * var(--c-dz) * var(--c-fs))">5</span>
+        </p>
+      </div>
+      <button type="button" class="c-icobtn" aria-label="Copiar o código 482 615"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V6a2 2 0 0 1 2-2h9"></path></svg></button>
+    </div>
+  </section>
+
+  <!-- lobby: quem já entrou + bônus de treinar junto + convite -->
+  <section class="c-card" aria-label="Quem já entrou na sala" style="gap: 14px">
+    <div class="c-row c-sb">
+      <h2 class="c-d c-h3">Quem já entrou</h2>
+      <span class="c-row c-xs c-b c-tl" style="gap: 6px"><i class="c-dot live"></i>3 na sala · trio completo</span>
+    </div>
+    <div class="c-g4" style="gap: 4px; align-items: start">
+      <div class="c-col c-ctr" style="gap: 2px">
+        <span style="position: relative; display: flex; margin-bottom: 4px"><img class="c-av l me" src="/fotos/av4.jpg" alt="Yuri"><span style="position: absolute; right: -3px; bottom: -3px; width: 22px; height: 22px; border-radius: 50%; background: var(--c-live); border: 2px solid var(--c-card); color: var(--c-grp-ink); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span></span>
+        <span class="c-sm c-b">Você</span><span class="c-xs c-mute">abriu a sala</span>
+      </div>
+      <div class="c-col c-ctr" style="gap: 2px">
+        <span style="position: relative; display: flex; margin-bottom: 4px"><img class="c-av l g" src="/fotos/av8.jpg" alt="Roger"><span style="position: absolute; right: -3px; bottom: -3px; width: 22px; height: 22px; border-radius: 50%; background: var(--c-live); border: 2px solid var(--c-card); color: var(--c-grp-ink); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span></span>
+        <span class="c-sm c-b">Roger</span><span class="c-xs c-mute">pronto</span>
+      </div>
+      <div class="c-col c-ctr" style="gap: 2px">
+        <span style="position: relative; display: flex; margin-bottom: 4px"><img class="c-av l g" src="/fotos/ana.jpg" alt="Ana"><span style="position: absolute; right: -3px; bottom: -3px; width: 22px; height: 22px; border-radius: 50%; background: var(--c-live); border: 2px solid var(--c-card); color: var(--c-grp-ink); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span></span>
+        <span class="c-sm c-b">Ana</span><span class="c-xs c-b c-tl">entrou agora</span>
+      </div>
+      <button type="button" class="c-col c-ctr" aria-label="Chamar mais alguém pro treino pelo WhatsApp" style="gap: 2px; border: 0; padding: 0; background: none; cursor: pointer">
+        <span style="width: 58px; height: 58px; margin-bottom: 4px; border-radius: 50%; border: 2px dashed var(--c-line2); background: var(--c-sel-soft); color: var(--c-sel-t); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+        <span class="c-sm c-b c-mute">Convidar</span><span class="c-xs c-mute">mais alguém</span>
+      </button>
+    </div>
+
+    <!-- bônus de treinar junto: liga com 2 ou mais no mesmo lugar -->
+    <div class="c-row" style="gap: 12px; padding: 8px 12px; border-radius: var(--c-r2); background: var(--c-card2)">
+      <span class="c-lico g" style="width: 38px; height: 38px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M17 14.5c2.2.2 3.6 1.7 4 4.5"></path></svg></span>
+      <div class="c-col c-f1" style="gap: 2px">
+        <span class="c-b">Bônus junto ligado: <span class="c-ta">+50 XP</span> cada</span>
+        <span class="c-xs c-mute">Mesmo lugar, juntos em 70% do treino</span>
+      </div>
+    </div>
+
+    <div class="c-col" style="gap: 6px">
+      <button type="button" class="c-btn sec in" id="convite"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.8A8 8 0 1 1 8.2 19z"></path><path d="M9.2 8.8c.2 2.9 2.6 5.3 5.5 5.6l1.1-1.3-1.8-.9-.8.7a3.8 3.8 0 0 1-1.8-1.8l.7-.8-.9-1.8z"></path></svg>Convidar pelo WhatsApp</button>
+      <p class="c-xs c-mute" style="text-align: center">Amigo que estreia pelo seu convite: <b class="c-ta">+60 XP</b> pra você</p>
+    </div>
+  </section>
+
+  <!-- ajustes da sessão: valem pra sala toda. Os dados da SUA tela ficam em "Dados na tela" -->
+  <div class="c-sec"><h2 class="c-st">Ajustes da sessão</h2><a class="c-lk" href="CTelaTreino.dc.html">Dados na tela<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a></div>
+  <div class="c-col" style="gap: 8px">
+    <div class="c-list" role="group" aria-label="Ajustes da sessão: valem pra todo mundo da sala">
+      <button type="button" class="c-li"><span class="c-lico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span class="c-col c-f1" style="gap: 1px"><span class="c-b">Quem vê a sala</span><span class="c-xs c-mute">Só o Trio das 6h</span></span><svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+      <button type="button" class="c-li"><span style="position: relative; display: flex; flex: none"><img class="c-av" src="/fotos/ana.jpg" alt=""><span style="position: absolute; right: -4px; bottom: -3px; width: 20px; height: 20px; border-radius: 50%; background: var(--c-sel); color: var(--c-sel-ink); border: 2px solid var(--c-card); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H3v6h3l5 4z"></path><path d="M16 9a4 4 0 0 1 0 6"></path></svg></span></span><span class="c-col c-f1" style="gap: 1px"><span class="c-b">Aviso por voz: Ana</span><span class="c-xs c-mute">A cada 1 km, fala km juntos e tempo</span></span><svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+      <button type="button" class="c-li"><span class="c-lico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"></rect><path d="M3 10h18M9 10v10"></path></svg></span><span class="c-col c-f1" style="gap: 1px"><span class="c-b">Aparece pra todos</span><span class="c-xs c-mute">Km juntos, tempo, meta de 5 km e mapa</span></span><svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+    </div>
+    <p class="c-xs c-mute c-row" style="gap: 6px; align-items: flex-start; padding: 0 4px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span>Ritmo, cada um vê o seu. Localização ao vivo só pra quem tá na sala.</span></p>
+  </div>
+
+  <!-- camada de jogo (modo Completo): quanto essa corrida vale, com o bônus junto dentro da conta -->
+  <section class="c-card hi" aria-label="Quanto essa corrida vale" style="gap: 12px">
+    <div class="c-row c-sb" style="gap: 10px">
+      <div class="c-col" style="gap: 2px"><span class="c-lbl">Cada um ganha</span><span class="c-sm c-mute">Hoje fecha o desafio e a semana</span></div>
+      <span class="c-xptag">+270 XP</span>
+    </div>
+    <div class="c-g4" style="gap: 6px">
+      <div class="c-col c-ctr" style="gap: 4px; justify-content: flex-start; padding: 8px 2px 7px; border-radius: var(--c-r2); background: var(--c-card2)"><b class="c-num c-ta" style="font-size: calc(26px * var(--c-dz) * var(--c-fs))">+100</b><span class="c-xs c-mute" style="line-height: 1.2">treino feito</span></div>
+      <div class="c-col c-ctr" style="gap: 4px; justify-content: flex-start; padding: 8px 2px 7px; border-radius: var(--c-r2); background: var(--c-card2)"><b class="c-num c-ta" style="font-size: calc(26px * var(--c-dz) * var(--c-fs))">+50</b><span class="c-xs c-mute" style="line-height: 1.2">bônus junto</span></div>
+      <div class="c-col c-ctr" style="gap: 4px; justify-content: flex-start; padding: 8px 2px 7px; border-radius: var(--c-r2); background: var(--c-card2)"><b class="c-num c-ta" style="font-size: calc(26px * var(--c-dz) * var(--c-fs))">+80</b><span class="c-xs c-mute" style="line-height: 1.2">desafio 4/4</span></div>
+      <div class="c-col c-ctr" style="gap: 4px; justify-content: flex-start; padding: 8px 2px 7px; border-radius: var(--c-r2); background: var(--c-card2)"><b class="c-num c-ta" style="font-size: calc(26px * var(--c-dz) * var(--c-fs))">+40</b><span class="c-xs c-mute" style="line-height: 1.2">sequência</span></div>
+    </div>
+    <div class="c-row" style="gap: 12px">
+      <div class="c-lvl" role="img" aria-label="Passe da temporada: nível 39 de 50" style="--s: 58px"><small>Nível</small><b>39</b></div>
+      <div class="c-col c-f1" style="gap: 7px">
+        <div class="c-row c-sb" style="gap: 8px; align-items: baseline"><span class="c-d c-h3">Passe · Nível 39</span><span class="c-xs c-tn"><b>110</b><span class="c-mute"> / 190 XP</span></span></div>
+        <div class="c-row" style="gap: 6px">
+          <div class="c-xp c-f1" role="img" aria-label="Passe: 110 de 190 XP no nível 39, faltam 80 pro 40. A corrida de hoje soma 270 e passa pro nível 40"><i style="width: 58%"></i><u></u></div>
+          <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--c-acc-t)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+          <div class="c-lvl sm" aria-hidden="true" style="--s: 30px; opacity: .55"><b>40</b></div>
+        </div>
+      </div>
+    </div>
+    <p class="c-sm c-mute" style="margin-top: -4px">Essa corrida te leva pro <b class="c-ta" style="white-space: nowrap">nível 40 · Reta Final</b></p>
+    <a class="c-row" href="CPasse.dc.html" aria-label="Prêmio grátis do nível 40, Reta Final: Turbo 24 h e medalha Reta Final. Ver o passe da temporada" style="gap: 12px; min-height: 56px; margin: -2px calc(var(--c-pad) * -1) calc(var(--c-pad) * -1); padding: 6px var(--c-pad); border-top: var(--c-bw) solid var(--c-div)">
+      <span class="c-lico a" style="width: 36px; height: 36px"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"></path><path d="M14 7v2M14 12v1M14 16v1"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 1px"><span class="c-sm c-b">No 40: Turbo 24 h + medalha</span><span class="c-xs c-mute">Prêmio grátis do passe · Ver o passe</span></span>
+      <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+    </a>
+  </section>
+
+  <!-- ação: começa a sessão no celular de todo mundo -->
+  <div class="c-col c-mta" style="gap: 8px">
+    <a class="c-btn xl" href="CAoVivo.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.8l-12-7.5A1 1 0 0 0 7 4.5z"></path></svg>Começar pra todos</a>
+    <div class="c-row c-ctr c-wrap" style="gap: 0 6px; margin-top: -4px">
+      <span class="c-sm c-mute">Prefere ir só?</span>
+      <a class="c-lk" href="CAoVivo.dc.html">Treinar sozinho</a>
+      <span class="c-sm c-mute">· +100 e conta pro desafio</span>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1772}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

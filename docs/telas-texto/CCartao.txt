@@ -1,0 +1,63 @@
+[nota: cabeçalho: voltar pro resumo, título e fechar (vai pro Início)]
+ {aria-label: Voltar pro resumo do treino} {href: CResumoTreino.dc.html} 
+ Treino concluído! 
+ Corrida do Trio das 6h · sáb, 28 nov 
+ {aria-label: Fechar e voltar pro Início} {href: CPainel.dc.html} 
+[nota: prévia 9:16: é exatamente o que sai no story (segue o seu tema e o seu modelo)]
+ {aria-label: Prévia do cartão} 
+[nota: os outros modelos ficam atrás, em leque: Mapa da rota e Números grandes]
+ {aria-label: Cartão no modelo Foto do grupo: selfie do Trio das 6h na chegada, 5 semanas seguidas, 5,0 km juntos em 31:02, ritmo médio de 6:12 por km, Roger, Ana e Yuri, e a medalha Reta Final colada no canto da foto} 
+ {src: /fotos/selfie.jpg} 
+ Corrida 
+[nota: chama do grupo: 5 semanas seguidas]
+ 5 semanas 
+ Trio das 6h 
+ 5,0 
+ km juntos 
+[nota: medalha que a corrida liberou (passe, nível 40 grátis) colada no canto, longe dos rostos]
+ Reta Final 
+ 31:02 tempo 
+ 6:12 /km ritmo médio 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av4.jpg} 
+ Roger, Ana e Yuri sáb, 28 nov · 6h15 
+ TB3 MOVE JUNTO 
+ #MoveJunto 
+ Assim o grupo vê · formato stories 
+[nota: personalização desta tela: o modelo que o Yuri escolheu (fica salvo) e o editor completo]
+ Modelo do cartão 
+ O seu fica salvo pra próxima 
+ {href: CCartaoEditor.dc.html} Editar cartão 
+ {aria-label: Modelo do cartão} 
+ {aria-label: Foto do grupo, o seu modelo. Em uso} 
+ {src: /fotos/selfie.jpg} 
+ Foto do grupo
+ {aria-label: Mapa da rota} 
+ Mapa da rota
+ {aria-label: Números grandes} 
+ 5,0 
+ Números grandes
+ {aria-label: Neon} 
+ 5,0 
+ Neon
+[nota: postar: a única ação cheia]
+ Postar nos stories 
+ {href: CGrupo.dc.html} Mandar no Trio 
+ Salvar imagem 
+ Roger e Ana toparam aparecer na foto. A rota sai sem o início e o fim : ninguém vê de onde vocês saíram. 
+[nota: camada de jogo (modo Completo): o que entrou hoje. XP e nível não saem no cartão]
+ Ganhou hoje XP e nível ficam com você 
+ {aria-label: Ganhou hoje} 
+ {aria-label: Passe: subiu pro nível 40, Reta Final. Liberou o Turbo 24 horas, que fica guardado, e a medalha Reta Final, colada no cartão. Faltam 40 XP pro nível 41. Ver no Passe} {href: CPasse.dc.html} 
+ 40 
+ Passe · Nível 40 Reta Final 
+ Liberou o Turbo 24 h e a medalha 
+ {aria-label: Mais 270 XP nesta corrida: 100 do treino feito, 50 por treinar junto, 80 do desafio 4 de 4 e 40 da sequência. Ver a comemoração} {href: CConquista.dc.html} 
+ +270 XP nesta corrida 
+ +100 treino, +50 junto, +80 desafio 4/4 e +40 sequência 
+ {aria-label: Sequência do Trio das 6h: 5 semanas seguidas, era 4. Desafio da semana fechado, 4 de 4. Ver o grupo} {href: CGrupo.dc.html} 
+ Trio das 6h: 5 semanas seguidas 
+ Era 4 · desafio do Trio 4/4 
+[nota: dica da Ana depois da corrida]
+ {href: CDica.dc.html} 
+ {alt: Ana, nutricionista} {src: /fotos/ana.jpg} 
+ Dica da Ana · pós-corrida Bota proteína no prato Orientação geral, não substitui consulta.

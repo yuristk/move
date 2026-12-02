@@ -1,0 +1,85 @@
+[nota: cabeçalho: perfil, saudação, personalizar (paleta) e avisos]
+ {aria-label: Seu perfil} {href: CPerfil.dc.html} {alt: Foto do Yuri} {src: /fotos/av4.jpg} 
+ Sábado, 28 de novembro Fala, Yuri! 
+[nota: ajuste: a paleta leva ao CPersonalizar. O balão é de primeira vez (depois da atualização que trouxe os temas) e some ao fechar]
+ {aria-label: Personalizar o app: tema, cores e o que aparece no Início} {href: CPersonalizar.dc.html} 
+ Novo: deixa o app do seu jeito 
+ {aria-label: Fechar aviso} 
+ {aria-label: Avisos, 3 novos} {href: CNotificacoes.dc.html} 
+ 3 
+[nota: 1. Sequência (grande, cartão em destaque)]
+ {aria-label: Sequência do grupo} 
+ {alt: Três amigos correndo juntos ao amanhecer} {src: /fotos/hero.jpg} 
+ Sequência do grupo 
+ {aria-label: Ver o Trio das 6h: Yuri, Roger e Ana} {href: CGrupo.dc.html} {src: /fotos/av4.jpg} {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ 4 
+ semanas seguidas 
+ treinando juntos · 3 de 4 nesta semana 
+ S {aria-label: Segunda, 23: treino em grupo} T {aria-label: Terça, 24: sem treino} Q {aria-label: Quarta, 25: treino sozinho} Q {aria-label: Quinta, 26: treino em grupo} S {aria-label: Sexta, 27: sem treino} hoje {aria-label: Hoje, sábado 28: corrida às 6h15} D {aria-label: Domingo, 29: ainda não chegou} 
+ em grupo sozinho hoje 
+[nota: o que a corrida de hoje libera: a medalha Reta Final (nível 40 do passe, o próximo prêmio grátis) aparece meio transparente, com cadeado]
+ {aria-label: Medalha Reta Final, ainda não ganha: sai no nível 40 do passe, com a corrida de hoje} 
+ Fecha hoje e vira 5 semanas 
+ E a corrida libera a medalha Reta Final  no passe 
+[nota: 2. Treinar junto (grande): treino de agora + quem do trio já está de pé]
+ {aria-label: Treinar junto} 
+ Corrida das 6h15 em 25 min 
+ Praça do Pacificador · 5 km +50 XP junto 
+ {aria-label: Seu trio agora: Roger já chegou, Ana está saindo de casa} 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Seu trio agora 
+ Roger: “cheguei na praça” · Ana: “tô indo” 
+ {href: CSala.dc.html} Entrar na corrida 
+ {href: CEntrar.dc.html} Entrar com QR 
+ {href: CSala.dc.html} Treinar sozinho 
+[nota: 3. Passe da temporada (grande, modo Completo): "Passe · Nível 39", barra do nível com o tracejado do que hoje rende e, no rodapé, só o PRÓXIMO PRÊMIO GRÁTIS (nada de Premium no Início). A patente não aparece aqui: ela é só do Perfil]
+ {aria-label: Passe da temporada, nível 39} 
+ Passe da temporada {href: CMissoes.dc.html} Como ganhar 
+ {aria-label: Passe, nível 39 de 50} Nível 39 
+ Faltam 80 XP pro 40 Temporada 1 · Largada · até 27 dez 
+ {aria-label: 110 de 190 XP no nível 39 do passe. A corrida de hoje pode somar 270 e passar pro nível 40} 
+ {aria-label: Nível 40 do passe, marco Reta Final} 40 
+ 110 / 190 XP +270 hoje passa pro 40 
+ +100 treino · +50 junto · +80 desafio · +40 sequência 
+ {aria-label: Próximo prêmio grátis: nível 40, Reta Final, Turbo 24 h e medalha. Ver o passe} {href: CPasse.dc.html} 
+ Nível 40 ★ Reta Final Grátis: Turbo 24 h + medalha 
+[nota: 4 e 5. Desafio e Próximo treino (pequenos, lado a lado)]
+ {aria-label: Desafio do grupo: 3 de 4 treinos na semana, vale 80 XP. Ver desafios} {href: CDesafios.dc.html} 
+ Desafio +80 XP 
+ 3 /4 
+ treinos na semana 
+ até domingo 
+ {aria-label: Próximo treino} 
+ Próximo Academia 
+ Terça, 18h30 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} confirmaram 
+ Eu vou 
+ Não dá 
+[nota: 6. Dica do dia (grande): cartão invertido]
+ {aria-label: Dica do dia} 
+ {alt: Ana, nutricionista} {src: /fotos/ana.jpg} 
+ Dica do dia · Ana Antes de correr cedo 
+ Vai sair às 6h? Uma banana 30 min antes já ajuda a segurar o ritmo. 
+ Orientação geral, não substitui consulta. 
+ {href: CDicas.dc.html} Mais dicas 
+[nota: 7. Atividade do grupo (grande): no Completo vira o pódio de presença; as reações ficam no feed]
+ {aria-label: Quem mais apareceu em novembro} 
+ Quem mais apareceu · novembro {href: CFeed.dc.html} Atividades 
+ {alt: Ana} {src: /fotos/ana.jpg} 2º 
+ Ana 
+ 12 treinos 
+ {alt: Roger} {src: /fotos/av8.jpg} 1º 
+ Roger 
+ 13 treinos 
+ {alt: Você, Yuri} {src: /fotos/av4.jpg} 3º 
+ Você 
+ 11 treinos 
+ Mais 1 treino e você empata com a Ana. 
+ Depois vêm Jú 8 · Duda 7 · Marcos 5 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

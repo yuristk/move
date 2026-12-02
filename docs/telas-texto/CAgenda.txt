@@ -1,0 +1,94 @@
+[nota: cabeçalho de tela interna: volta pro grupo]
+ {aria-label: Voltar pro Trio das 6h} {href: CGrupo.dc.html} 
+ Trio das 6h Marcar treino 
+[nota: prévia do convite: é exatamente o que o grupo recebe (atualiza a cada escolha abaixo)]
+ {aria-label: Prévia do convite: academia na terça, 1º de dezembro, às 18h30, na Academia do bairro, toda terça} 
+ {alt: Homem e mulher virando pneu juntos na academia} {src: /fotos/academia.jpg} 
+ Prévia do convite 
+ {aria-label: Trio das 6h: Roger, Ana e Yuri} {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av4.jpg} 
+ Yuri chamou o Trio das 6h 
+ Terça, 18h30 
+ Academia 
+ 1º dez 
+ Academia do bairro 
+[nota: modalidade: as quatro do app, natação inclusa]
+ {aria-label: Modalidade} 
+ O que vai ser 
+ {aria-label: Modalidade do treino} 
+ Caminhada 
+ Corrida 
+ Academia 
+ {aria-label: Natação: só em piscina da lista TB3, com metros registrados e sem mapa} Natação 
+[nota: dia: os próximos 7; o pontinho mostra o que já tem (grupo ou sozinho)]
+ {aria-label: Dia} 
+ Que dia grupo sozinho 
+ {aria-label: Dia do treino} 
+ {aria-label: Hoje, sábado 28: já tem a corrida do Trio às 6h15} Hoje 28 
+ {aria-label: Domingo, 29: já tem o encontro TB3 às 7h, em Nova Iguaçu} Dom 29 
+ {aria-label: Segunda, 30} Seg 30 
+ {aria-label: Terça, 1º de dezembro} Ter 1 
+ {aria-label: Quarta, 2} Qua 2 
+ {aria-label: Quinta, 3: você tem caminhada sozinho} Qui 3 
+ {aria-label: Sexta, 4} Sex 4 
+ Hoje, corrida das 6h15 · dom, encontro TB3 às 7h · qui, você sozinho 
+[nota: horário]
+ {aria-label: Horário} 
+ Que horas Outro horário 
+ {aria-label: Horário do treino} 
+ 6h 
+ 12h 
+ 18h30 
+ 20h 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} Roger e Ana costumam treinar nesse horário 
+[nota: local]
+ {aria-label: Local} 
+ Onde 
+ Na lista TB3 
+ Na lista TB3, o treino conta. O endereço só o grupo vê. 
+[nota: repetir]
+ {aria-label: Repetir} 
+ Repetir toda terça 1º, 8 e 15 dez e segue 
+ {aria-label: Repetir toda terça} 
+[nota: lembrete: o ponto de personalização desta tela (quando e como)]
+ Lembrete Personalizado {aria-label: Voltar o lembrete ao padrão: 1 hora antes, com aviso} Padrão 
+ {aria-label: Lembrete} 
+ Me lembrar deste treino 
+ {aria-label: Me lembrar deste treino} 
+ Quando · dá pra marcar mais de um 
+ {aria-label: Quando lembrar} 
+ Véspera às 20h 
+ 2 horas antes 
+ 1 hora antes 
+ 30 min antes 
+ Como 
+ {aria-label: Como lembrar} 
+ Aviso 
+ Alarme 
+ Vibrar 
+[nota: prévia em tamanho real: como o lembrete chega na tela de bloqueio]
+ Assim chega, às 17h30 
+ {aria-label: Prévia do lembrete na tela de bloqueio: Academia em 1 hora, às 18h30. Roger e Ana confirmaram. Botões Tô indo e Não dá} 
+ {src: /fotos/noite.jpg} 
+ TB3 Move Junto 17h30 
+ Academia em 1 hora, às 18h30 Roger e Ana confirmaram. Bora, Yuri? 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ Tô indo Não dá 
+ Roger e Ana também recebem, do jeito de cada um. 
+[nota: quem vai: presença do trio + XP de confirmar (modo Completo)]
+ Quem vai 2 de 3 confirmaram 
+ {aria-label: Quem vai} 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger Confirmou 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Ana Confirmou 
+ {alt: Você, Yuri} {src: /fotos/av4.jpg} ? 
+ Você Falta responder 
+ {aria-label: 2 de 3 confirmados} 
+ Falta só você pra fechar o trio +10 XP 
+ Confirmar dá +10 XP . No dia: treino +100 e junto +50 . 
+ Eu vou 
+ Não dá 
+ Chamar mais alguém {src: /fotos/av6.jpg} {src: /fotos/av9.jpg} {src: /fotos/av10.jpg} Jú, Marcos e Lucas 
+[nota: ação principal]
+ {href: CGrupo.dc.html} Mandar convite 
+ Roger e Ana recebem na hora. Dá pra mudar depois.

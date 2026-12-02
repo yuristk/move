@@ -1,0 +1,43 @@
+[nota: foto do trio sangrando no topo e sumindo no fundo do tema (.c-hero); texto branco só onde a foto está escurecida]
+ {alt: Roger, Ana e Yuri correndo juntos ao amanhecer} {src: /fotos/hero.jpg} 
+ Treino concluído · sáb, 6h15 
+ {aria-label: Fechar e voltar pro Início} {href: CPainel.dc.html} 
+ Brabo demais, Yuri! Você ganhou 
+[nota: 1. o pico da tela: o XP que a corrida rendeu, com o detalhe e com quem]
+ {aria-label: XP ganho na corrida} 
+ +270 
+ XP 
+ +100 treino feito 
+ +50 junto 
+ +80 desafio 4/4 
+ +40 sequência 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} 
+ Com Roger e Ana · 5,0 km em 31:02 
+[nota: 2. o que mudou no passe: só o que a pessoa ganhou na trilha grátis]
+ {aria-label: Passe da temporada: subiu pro nível 40, Reta Final} 
+ 39 
+ {aria-label: Nível 40 do passe} Nível 40 
+ Subiu no passe 
+ Reta Final 
+ Marco do nível 40 de 50 
+ {aria-label: Prêmios liberados no nível 40} 
+ Medalha Reta Final 
+ Turbo 24 h fica guardado 
+ {aria-label: 190 de 230 XP no nível 40. As missões prontas somam 150 e passam pro nível 41} 
+ 41 
+ 190 / 230 XP · faltam 40 pro 41 {aria-label: Abrir os 2 prêmios do nível 40} {href: CPasseAbrir.dc.html} Abrir prêmios 
+[nota: 3. sequência que subiu e as missões prontas (a figurinha do 41)]
+ {aria-label: Sequência do Trio das 6h: 5 semanas seguidas, era 4. Ver o grupo} {href: CGrupo.dc.html} 
+ Sequência 
+ 5 
+ semanas seguidas 
+ Trio das 6h era 4 · subiu hoje 
+ {aria-label: Missões prontas: mais 150 XP pra resgatar. Resgatar leva ao nível 41 e à figurinha Sol de Dezembro, 13 de 16 no álbum. Ver missões} {href: CMissoes.dc.html} 
+ Missões prontas 
+ +150 leva ao 41 
+ Sol de Dezembro figurinha · álbum 13/16 
+[nota: 4. postar e mandar: o cartão do story não mostra XP nem nível]
+ {href: CCartao.dc.html} Postar nos stories 
+ {href: CGrupo.dc.html} Mandar no Trio 
+ Salvar cartão 
+ O cartão sai com a foto do Trio · XP e nível ficam só com você

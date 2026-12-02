@@ -1,0 +1,120 @@
+[nota: cabeçalho: tela interna do Início (volta pro Início)]
+ {aria-label: Voltar pro Início} {href: CPainel.dc.html} 
+ Temporada 1 · Largada Passe da temporada 
+ Semana 8 de 12 · termina em 27 dez · faltam 29 dias 
+[nota: 1. o pico da tela: seu nível no passe, a barra e o caminho de hoje até o 40]
+ {aria-label: Seu nível no passe} 
+ {aria-label: Nível 39 de 50 no passe} Nível 39 
+ Reta Final a 80 XP 
+ No seu ritmo, você fecha a trilha por volta de 21 dez 
+ {aria-label: 110 de 190 XP no nível 39. A corrida de hoje pode somar 270 e passar pro nível 40} 
+ {aria-label: Nível 40, marco Reta Final} 40 
+ 110 / 190 XP · nível 39 de 50 +270 hoje passa pro 40 
+ {aria-label: Corrida das 6h15 com Roger e Ana, em 25 minutos. Roger já chegou na praça e a Ana está indo. Vale 270 XP: 100 do treino, 50 por treinar junto, 80 do desafio do Trio e 40 da sequência} {href: CSala.dc.html} 
+ {src: /fotos/av8.jpg} 
+ {src: /fotos/ana.jpg} 
+ Corrida das 6h15 +270 XP 
+ Em 25 min · +100 treino, +50 junto, +80 desafio, +40 sequência 
+[nota: 2. esperando por você: prêmios grátis prontos pra retirar ou ativar (levam ao CResgate)]
+ Esperando por você 3 prêmios grátis 
+ {aria-label: Pulseira TB3 preta, do nível 15. Pronta pra retirar no encontro de domingo, 7h, ou num ponto parceiro} {href: CResgate.dc.html} 
+ {src: /fotos/movimento.jpg} Nível 15 
+ Pulseira preta 
+ Retirar 
+ {aria-label: Aula aberta em grupo com professor parceiro, do nível 25. Falta escolher a turma: natação, corrida ou funcional} {href: CResgate.dc.html} 
+ {src: /fotos/rua.jpg} Nível 25 
+ Aula aberta 
+ Ver turmas 
+ {aria-label: 1 semana grátis na academia parceira, do nível 35. Falta ativar} {href: CResgate.dc.html} 
+ {src: /fotos/academia.jpg} Nível 35 
+ Academia 
+ Ativar 7 dias 
+[nota: 3. a trilha: faixa horizontal que rola de verdade (grátis em cima, régua no meio, Premium embaixo), nível atual no centro]
+ Trilha 
+ {href: CPasseLista.dc.html} Ver em lista 
+ {aria-label: Níveis anteriores} 
+ {aria-label: Próximos níveis} 
+ Grátis 
+ Premium 
+ {aria-label: Trilha da Temporada 1, níveis 1 a 50 e trilha extra. Você está no nível 39} 
+ {aria-label: Nível 1. Grátis: Figurinha “Fundador T1” (Álbum da Temporada 1/16), ganho. Premium: Moldura de avatar dourada “Largada”, alcançado, disponível no Premium.} 1 Fundador Ganho 1 Alcançado {src: /fotos/av4.jpg} Moldura disponível no Premium 
+ {aria-label: Nível 2. Grátis: Moldura de avatar “Largada”, ganho. Sem prêmio Premium neste nível.} {src: /fotos/av4.jpg} Moldura Ganho 2 
+ {aria-label: Nível 3. Grátis: Adesivos TB3 para WhatsApp (pacote 1), ganho. Premium: Figurinha Ouro “Nova Iguaçu” (Álbum Ouro 1/10), alcançado, disponível no Premium.} Adesivos Ganho 3 Alcançado 1 Ouro disponível no Premium 
+ {aria-label: Nível 4. Grátis: Figurinha “Bora Junto” (2/16), ganho. Sem prêmio Premium neste nível.} 2 Figurinha Ganho 4 
+ {aria-label: Nível 5, marco Turbo. Grátis: Turbo 24 h, ganho e já usado. Premium: Moldura animada “Chama Dourada” (aparece na lista do grupo e no QR da sessão), alcançado, disponível no Premium.} Turbo 24 h Turbo 24 h Usado 5 Alcançado {src: /fotos/av4.jpg} Chama Dourada disponível no Premium 
+ {aria-label: Nível 6. Grátis: Cartão de story “Largada”, ganho. Sem prêmio Premium neste nível.} {src: /fotos/hero.jpg} Cartão Ganho 6 
+ {aria-label: Nível 7. Grátis: Figurinha “Pé na Praça” (3/16), ganho. Premium: Figurinha Ouro “Duque de Caxias” (2/10), alcançado, disponível no Premium.} 3 Figurinha Ganho 7 Alcançado 2 Ouro disponível no Premium 
+ {aria-label: Nível 8. Grátis: Título “Bonde da Largada”, ganho. Premium: Título “Largada de Ouro”, alcançado, disponível no Premium.} Título Ganho 8 Alcançado Título disponível no Premium 
+ {aria-label: Nível 9. Grátis: Paleta “Sol das 6h”, ganho. Sem prêmio Premium neste nível.} Paleta Ganho 9 
+ {aria-label: Nível 10, marco Sóbrio. Grátis: Tema especial Sóbrio, ganho. Premium: Ícone do app “Dourado” + paleta “Ouro Velho”, alcançado, disponível no Premium.} Sóbrio Aa Tema Sóbrio Ganho 10 Alcançado Ícone Dourado disponível no Premium 
+ {aria-label: Nível 11. Grátis: Figurinha “Sol na Nuca” (4/16), ganho. Sem prêmio Premium neste nível.} 4 Figurinha Ganho 11 
+ {aria-label: Nível 12. Grátis: Escudo da sequência, ganho e guardado. Sem prêmio Premium neste nível.} Escudo Guardado 12 
+ {aria-label: Nível 13. Grátis: Adesivos TB3 para WhatsApp (pacote 2), ganho. Premium: Figurinha Ouro “São João de Meriti” (3/10), alcançado, disponível no Premium.} Adesivos Ganho 13 Alcançado 3 Ouro disponível no Premium 
+ {aria-label: Nível 14. Grátis: Figurinha “Água Gelada” (5/16), ganho. Sem prêmio Premium neste nível.} 5 Figurinha Ganho 14 
+ {aria-label: Nível 15, marco Pulseira. Grátis: Pulseira TB3 preta de silicone, ganha, pronta pra retirar. Premium: Pulseira dourada: a pulseira do nível 15 vem dourada em vez de preta, alcançado, disponível no Premium.} Pulseira Pulseira preta Retirar 15 Alcançado Pulseira dourada disponível no Premium 
+ {aria-label: Nível 16. Grátis: Cartão de story “Pôr do Sol na Baixada”, ganho. Sem prêmio Premium neste nível.} {src: /fotos/amigos.jpg} Cartão Ganho 16 
+ {aria-label: Nível 17. Grátis: Título “Constante”, ganho. Premium: Adesivos animados TB3 para WhatsApp, alcançado, disponível no Premium.} Título Ganho 17 Alcançado Adesivos disponível no Premium 
+ {aria-label: Nível 18. Grátis: Figurinha “Tênis Gasto” (6/16), ganho. Premium: Figurinha Ouro “Belford Roxo” (4/10), alcançado, disponível no Premium.} 6 Figurinha Ganho 18 Alcançado 4 Ouro disponível no Premium 
+ {aria-label: Nível 19. Grátis: Moldura de avatar “Chama”, ganho. Sem prêmio Premium neste nível.} {src: /fotos/av4.jpg} Moldura Ganho 19 
+ {aria-label: Nível 20, marco Turbo. Grátis: Turbo 24 h, ganho e já usado. Premium: Tema exclusivo Brasa, alcançado, disponível no Premium.} Turbo 24 h Turbo 24 h Usado 20 Alcançado Aa Tema Brasa disponível no Premium 
+ {aria-label: Nível 21. Grátis: Figurinha “Café Depois” (7/16), ganho. Sem prêmio Premium neste nível.} 7 Figurinha Ganho 21 
+ {aria-label: Nível 22. Grátis: Paleta “Maré”, ganho. Sem prêmio Premium neste nível.} Paleta Ganho 22 
+ {aria-label: Nível 23. Grátis: Figurinha “Chuva Não Para” (8/16), ganho. Premium: Figurinha Ouro “Nilópolis” (5/10), alcançado, disponível no Premium.} 8 Figurinha Ganho 23 Alcançado 5 Ouro disponível no Premium 
+ {aria-label: Nível 24. Grátis: Adesivos TB3 para WhatsApp (pacote 3), ganho. Sem prêmio Premium neste nível.} Adesivos Ganho 24 
+ {aria-label: Nível 25, marco Aula aberta. Grátis: Aula aberta em grupo com professor parceiro (natação, corrida ou funcional), ganha, falta escolher a turma. Premium: Boné TB3 (item físico da T1), alcançado, disponível no Premium.} Aula aberta {src: /fotos/rua.jpg} Aula aberta Escolher 25 Alcançado Boné TB3 disponível no Premium 
+ {aria-label: Nível 26. Grátis: Figurinha “Fôlego Novo” (9/16), ganho. Sem prêmio Premium neste nível.} 9 Figurinha Ganho 26 
+ {aria-label: Nível 27. Grátis: Título “Chama Firme”, ganho. Sem prêmio Premium neste nível.} Título Ganho 27 
+ {aria-label: Nível 28. Grátis: Escudo da sequência, ganho e guardado. Premium: Figurinha Ouro “Mesquita” (6/10), alcançado, disponível no Premium.} Escudo Guardado 28 Alcançado 6 Ouro disponível no Premium 
+ {aria-label: Nível 29. Grátis: Cartão de story “Temporada”, ganho. Sem prêmio Premium neste nível.} {src: /fotos/grupo.jpg} Cartão Ganho 29 
+ {aria-label: Nível 30, marco Neon. Grátis: Tema especial Neon, ganho. Premium: Cartão do treino dourado: o story do grupo sai com moldura dourada quando você está na sessão, alcançado, disponível no Premium.} Neon Aa Tema Neon Ganho 30 Alcançado {src: /fotos/hero.jpg} Cartão dourado disponível no Premium 
+ {aria-label: Nível 31. Grátis: Figurinha “Ladeira Vencida” (10/16), ganho. Sem prêmio Premium neste nível.} 10 Figurinha Ganho 31 
+ {aria-label: Nível 32. Grátis: Moldura de avatar “Onda”, ganho. Sem prêmio Premium neste nível.} {src: /fotos/av4.jpg} Moldura Ganho 32 
+ {aria-label: Nível 33. Grátis: Figurinha “Praça Cheia” (11/16), ganho. Premium: Figurinha Ouro “Queimados” (7/10), alcançado, disponível no Premium.} 11 Figurinha Ganho 33 Alcançado 7 Ouro disponível no Premium 
+ {aria-label: Nível 34. Grátis: Ícone do app “Chama”, ganho. Sem prêmio Premium neste nível.} Ícone Ganho 34 
+ {aria-label: Nível 35, marco Academia. Grátis: 1 semana grátis na academia parceira, ganha, falta ativar. Premium: 1 mês grátis na academia parceira (a semana da faixa grátis vira 1 mês), alcançado, disponível no Premium.} Academia {src: /fotos/academia.jpg} 7 dias Academia Ativar 35 Alcançado {src: /fotos/academia.jpg} 1 mês Academia disponível no Premium 
+ {aria-label: Nível 36. Grátis: Paleta “Noite na Praça”, ganho. Sem prêmio Premium neste nível.} Paleta Ganho 36 
+ {aria-label: Nível 37. Grátis: Título “Motor da Largada”, ganho. Sem prêmio Premium neste nível.} Título Ganho 37 
+ {aria-label: Nível 38. Grátis: Figurinha “Ninguém Fica pra Trás” (12/16), ganho. Premium: Figurinha Ouro “Japeri” (8/10), alcançado, disponível no Premium.} 12 Figurinha Ganho 38 Alcançado 8 Ouro disponível no Premium 
+ {aria-label: Nível 39, você está aqui. Grátis: Adesivos TB3 para WhatsApp (pacote 4), ganho. Sem prêmio Premium neste nível.} Você está aqui Adesivos Ganho {src: /fotos/av4.jpg} 39 
+ {aria-label: Nível 40, marco Reta Final. Grátis: Kit Reta Final: Turbo 24 h + medalha “Reta Final”, faltam 80 XP. Premium: Tema exclusivo Noite Dourada.} {href: CPasseNivel.dc.html} Reta Final Turbo + medalha faltam 80 XP 40 {src: /fotos/noite.jpg} Aa Noite Dourada Premium 
+ {aria-label: Nível 41. Grátis: Figurinha “Sol de Dezembro” (13/16), faltam 310 XP. Sem prêmio Premium neste nível.} 13 Figurinha faltam 310 XP 41 
+ {aria-label: Nível 42. Grátis: Moldura de avatar “Medalha”, faltam 540 XP. Sem prêmio Premium neste nível.} {src: /fotos/av4.jpg} Moldura faltam 540 XP 42 
+ {aria-label: Nível 43. Grátis: Cartão de story “Reta Final”, faltam 770 XP. Premium: Figurinha Ouro “Magé” (9/10).} {src: /fotos/movimento.jpg} Cartão faltam 770 XP 43 9 Ouro Premium 
+ {aria-label: Nível 44. Grátis: Paleta “Fim de Ano”, faltam 1.000 XP. Sem prêmio Premium neste nível.} Paleta faltam 1.000 XP 44 
+ {aria-label: Nível 45, marco Rara. Grátis: Figurinha rara “Largada Inteira”, com brilho (14/16), faltam 1.230 XP. Premium: Fundador TB3 dourado: título e moldura animada em ouro (a figurinha Fundador do nível 1 é de todo mundo da T1).} Rara 14 Figurinha rara faltam 1.230 XP 45 {src: /fotos/av4.jpg} Fundador ouro Premium 
+ {aria-label: Nível 46. Grátis: Figurinha “Quase Lá” (15/16), faltam 1.460 XP. Sem prêmio Premium neste nível.} 15 Figurinha faltam 1.460 XP 46 
+ {aria-label: Nível 47. Grátis: Título “Inabalável”, faltam 1.690 XP. Sem prêmio Premium neste nível.} Título faltam 1.690 XP 47 
+ {aria-label: Nível 48. Grátis: Ícone do app “Largada”, faltam 1.920 XP. Premium: Figurinha Ouro “Baixada Inteira” (10/10, fecha o Álbum Ouro).} Ícone faltam 1.920 XP 48 10 Ouro Premium 
+ {aria-label: Nível 49. Grátis: Cartão de story “Fechando a T1”, faltam 2.150 XP. Sem prêmio Premium neste nível.} {src: /fotos/selfie.jpg} Cartão faltam 2.150 XP 49 
+ {aria-label: Nível 50, marco Fechei a T1. Grátis: Fechei a T1: figurinha “Fechei a T1” (16/16, fecha o álbum e libera a moldura “Álbum completo”), título “Fechou a T1”, nome no Mural da Temporada (se quiser), Passe da T2 por R$ 39,90 e direito de comprar a camisa Fecha-Trilha, faltam 2.380 XP. Premium: Cartão dourado “Fechei a T1” + 1 de 3 trilhas Premium rumo à camisa Fecha-Trilha (no Anual, a camisa sai já).} Fechei a T1 {src: /fotos/grupo.jpg} 16/16 Fechei a T1 faltam 2.380 XP 50 {src: /fotos/grupo.jpg} Cartão dourado Premium 
+ {aria-label: Trilha extra, estrela 1, com 9.600 XP na temporada. 1 Turbo de presente pra dar a alguém do grupo. Igual pra grátis e Premium.} Extra Estrela 1 +600 XP Turbo de presente Igual pra todos 
+ {aria-label: Trilha extra, estrela 2, com 10.200 XP na temporada. 1 Turbo de presente pra dar a alguém do grupo. Igual pra grátis e Premium.} Estrela 2 +600 XP Turbo de presente Igual pra todos 
+ {aria-label: Trilha extra, estrela 3, com 10.800 XP na temporada. 1 Turbo de presente pra dar a alguém do grupo. Igual pra grátis e Premium.} Estrela 3 +600 XP Turbo de presente Igual pra todos 
+ {aria-label: Trilha extra, estrela 4, com 11.400 XP na temporada. 1 Turbo de presente pra dar a alguém do grupo. Igual pra grátis e Premium.} Estrela 4 +600 XP Turbo de presente Igual pra todos 
+ {aria-label: Trilha extra, estrela 5, com 12.000 XP na temporada. Título Estrela do Bonde e 1 Turbo de presente pra dar a alguém do grupo. Igual pra grátis e Premium.} Estrela do Bonde +600 XP Título e Turbo Igual pra todos 
+[nota: miniatura da temporada inteira (50 níveis + extra): toque pula a faixa pro trecho]
+ {aria-label: A temporada inteira: pular pra um trecho da trilha} {aria-label: Ir pros níveis 1 a 10. 10 de 10 alcançados. Marcos: 5, Turbo; 10, Sóbrio} 1–10 {aria-label: Ir pros níveis 11 a 20. 10 de 10 alcançados. Marcos: 15, Pulseira; 20, Turbo} 11–20 {aria-label: Ir pros níveis 21 a 30. 10 de 10 alcançados. Marcos: 25, Aula aberta; 30, Neon} 21–30 {aria-label: Ir pros níveis 31 a 40. Você está no 39. 9 de 10 alcançados. Marcos: 35, Academia; 40, Reta Final} 31–40 {aria-label: Ir pros níveis 41 a 50. Ainda não alcançados. Marcos: 45, Rara; 50, Fechei a T1} 41–50 {aria-label: Ir pra trilha extra, depois do nível 50: 1 estrela a cada 600 XP, e cada uma vira 1 Turbo de presente pra alguém do grupo. Igual pra todos} Extra 
+ Depois do 50: 1 estrela a cada 600 XP, igual pra todos 
+ Aa Aa 
+ 39 prêmios grátis ganhos Com os temas Sóbrio e Neon 
+ {aria-label: Usar os temas Sóbrio e Neon no app} {href: CPersonalizar.dc.html} Usar no app 
+[nota: contador do Premium (só aqui no Passe): começa pelo que tem valor, é condicional e não cobra]
+ No Premium você já teria 18 prêmios Pulseira dourada, boné, 1 mês na academia e mais 15 
+ {aria-label: Missões: 5 prontas, 140 XP pra resgatar} {href: CMissoes.dc.html} Missões +140 
+ {aria-label: Ver o Premium e quais são os 18 prêmios} {href: CPremium.dc.html} Ver o Premium 
+[nota: 6. marcos físicos e de serviço: as duas faixas lado a lado, a trava de treinos e onde retirar]
+ Prêmios de verdade físicos e serviços 
+ {aria-label: Marcos com prêmio físico ou serviço} 
+ Grátis Premium 
+ {aria-label: Nível 15. Grátis: pulseira TB3 preta, ganha, 6 de 6 treinos fora de casa. Premium: a pulseira vem dourada no lugar da preta} 15 Pulseira preta Pulseira dourada 
+ {aria-label: Nível 25. Grátis: aula aberta em grupo com professor parceiro, ganha. Premium: boné TB3, com 10 treinos fora de casa} 25 Aula aberta Boné TB3 
+ {aria-label: Nível 35. Grátis: 1 semana na academia parceira, ganha. Premium: a semana vira 1 mês} 35 Academia 7 dias Academia 1 mês 
+ {aria-label: Nível 50, faltam 2.380 XP. Grátis: direito de comprar a camisa Fecha-Trilha, com 24 treinos fora de casa. Premium: 1 de 3 trilhas rumo à camisa grátis; no plano Anual, ela sai já} 50 Comprar a camisa Camisa no Anual 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ Retira com documento com foto no encontro do Roger e da Ana ou num parceiro. Sem correio. 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

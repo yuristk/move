@@ -1,0 +1,117 @@
+[nota: cabeçalho: volta pras Dicas]
+ {aria-label: Voltar pras Dicas} {href: CDicas.dc.html} 
+ Rotinas de treino 
+[nota: 1. rotina atual: foto, responsável com registro verificado (CONFEF) e a trilha de fases]
+ {alt: Três pessoas correndo ao amanhecer, em silhueta} {src: /fotos/hero.jpg} 
+ Sua rotina 
+ Corrida · 8 sem · 3x 
+ Da caminhada aos 5 km 
+ Responsável: Thiago Moura , CREF1 034567-G 
+ Registro verificado 
+ Semana 3 de 8 
+ Fase 2 de 4 Correr e andar 
+[nota: trilha: 8 semanas em 4 fases; você (foto) na semana 3; bandeira dos 5 km na 8. Feito = neutro (grupo e sozinho ficam só nos treinos)]
+ {aria-label: Trilha da rotina em 4 fases. Fase 1, andar firme, semanas 1 e 2: feitas. Fase 2, correr e andar, semanas 3 a 5: você está na semana 3. Fase 3, correr mais, semanas 6 e 7. Fase 4, os 5 km, semana 8} 
+ {src: /fotos/av4.jpg} 
+ 4 
+ 5 
+ 6 
+ 7 
+ Andar firme 
+ Correr e andar 
+ Correr mais 
+ 5 km 
+[nota: treinos desta semana: grupo e sozinho com cor e com texto]
+ Treinos desta semana 2 de 3 feitos 
+ {aria-label: Treino 1 feito na quarta, sozinho. Treino 2 feito na quinta, com Roger e Ana. Treino 3 é hoje} 
+ Qua sozinho 
+ Qui {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} junto 
+ Hoje treino 3 
+[nota: 2. treino de hoje (o cartão em destaque da tela): intervalos, quem vai, a etiqueta de XP e o CTA]
+ Treino 3 hoje 
+ 5 vezes: corre 3, anda 2 · aquece 3 
+ 28 min 
+ {aria-label: Aquece 3 minutos, depois 5 vezes: corre 3 minutos e anda 2 minutos} 
+ corre 3 min 
+ anda 2 min 
+ aquece 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} 
+ Roger e Ana vão às 6h15 Praça do Pacificador 
+ +270 XP 
+[nota: como funciona: uma sessão, duas rotinas (cada um ouve a sua no fone)]
+ Uma sessão, duas rotinas. No seu fone: “agora corre, 3 min!”. O Roger segue nos 5 km dele, e o treino conta pra todo mundo. 
+ {href: CSala.dc.html} Fazer com o grupo 
+ {href: CSala.dc.html} Sozinho com áudio guiado 
+[nota: 3. seu plano: o ponto de personalização da tela (dias da semana e horário do lembrete), com prévia e voltar ao sugerido]
+ Seu plano 
+ Personalizado 
+ Dias de treino 3 por semana 
+ {aria-label: Dias da rotina} 
+ {aria-label: Segunda} Seg 
+ {aria-label: Terça, no plano} Ter 
+ {aria-label: Quarta} Qua 
+ {aria-label: Quinta, no plano} Qui 
+ {aria-label: Sexta} Sex 
+ {aria-label: Sábado, no plano. Dia da corrida do Trio} Sáb 
+ {aria-label: Domingo} Dom 
+ Sáb tem corrida do Trio. Outro dia também conta. 
+ Lembrete nos dias do plano 
+ {aria-label: Horário do lembrete: 5h30} 
+ {aria-label: Lembrar 15 minutos mais cedo} 
+ 5h30 
+ {aria-label: Lembrar 15 minutos mais tarde} 
+ {aria-label: Lembrete ligado} 
+[nota: prévia ao vivo: é assim que o lembrete chega]
+ {aria-label: Prévia do lembrete: TB3 Move Junto, terça, quinta e sábado às 5h30. Treino 3 hoje: corre 3, anda 2. Roger e Ana vão às 6h15 na Praça do Pacificador} 
+ TB3 Move Junto · 5h30 
+ Treino 3 hoje: corre 3, anda 2 
+ Roger e Ana vão às 6h15 na Praça. 
+ Sugerido: seg, qua e sex, 7h 
+ Voltar ao sugerido 
+[nota: 4. outras rotinas: filtro e cartões que rolam de lado (natação pra iniciante entre elas)]
+ Outras rotinas responsável com registro verificado 
+ {aria-label: Filtrar rotinas} 
+ Todas 
+ Do zero 
+ Corrida 
+ Natação 
+ Academia 
+ Em casa 
+ {aria-label: Dos 5 aos 10 km: corrida, 10 semanas, 3 vezes por semana. Seu próximo passo. A Duda fez essa} {href: CRotinas.dc.html} 
+ {src: /fotos/grupo.jpg} 
+ 10 sem · 3x 
+ Dos 5 aos 10 km 
+ Seu próximo passo 
+ {src: /fotos/av5.jpg} Duda fez essa 
+ {aria-label: Novo: Natação do zero, 6 semanas, 2 vezes por semana na piscina, com a professora Carla Duarte, registro verificado. Aula só em piscina com guarda-vidas. Avise a professora se você não sabe nadar. A primeira aula vale a mega missão Experimente uma modalidade nova, mais 150 XP} {href: CRotinas.dc.html} 
+ Novo 
+ Natação do zero 
+ 6 sem · 2x na piscina 
+ {src: /fotos/av3.jpg} com a prof. Carla 
+ Missão +150 XP 
+ {aria-label: Caminhada do zero: 8 semanas, de 15 a 40 minutos. Pra quem tá parado. A Jú tá na semana 3} {href: CRotinas.dc.html} 
+ {src: /fotos/caminhada.jpg} 
+ 8 sem · 15 a 40 min 
+ Caminhada do zero 
+ Pra quem tá parado 
+ {src: /fotos/av6.jpg} Jú tá na semana 3 
+ {aria-label: Academia, primeiro mês: treino de corpo inteiro, 3 vezes por semana. A Bia tá fazendo essa} {href: CRotinas.dc.html} 
+ {src: /fotos/academia.jpg} 
+ 1º mês · 3x 
+ Academia: primeiro mês 
+ Corpo inteiro 
+ {src: /fotos/av2.jpg} Bia tá fazendo 
+ {aria-label: Em casa, sem equipamento: 20 minutos, só o peso do corpo. Vale 1 por semana, fora da meta. Marcos e Lucas fazem} {href: CRotinas.dc.html} 
+ {src: /fotos/rua.jpg} 
+ 20 min · 1x na semana 
+ Em casa, sem equipamento 
+ Só o peso do corpo · fora da meta 
+ {src: /fotos/av9.jpg} {src: /fotos/av10.jpg} Marcos e Lucas 
+[nota: aviso de segurança e de quem responde pelas rotinas (CONFEF e aviso de risco da natação)]
+ Natação: aula só em piscina com guarda-vidas. Avise o professor se você não sabe nadar. Sentiu dor ou mal-estar, pare e procure um profissional. 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

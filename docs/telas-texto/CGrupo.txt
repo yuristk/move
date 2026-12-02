@@ -1,0 +1,87 @@
+[nota: capa do grupo: foto, emblema e cor que o grupo escolheu (o grupo todo vê igual)]
+ {alt: Capa do Trio das 6h: três amigos correndo juntos ao amanhecer} {src: /fotos/hero.jpg} 
+ {aria-label: Voltar pra Meus grupos} {href: CGrupos.dc.html} 
+ {aria-label: Mais opções do grupo: personalizar, avisos, sair do grupo} 
+ {aria-label: Emblema do Trio das 6h: sol nascendo, azul} 
+ Trio das 6h Corrida e academia 
+ {aria-label: Sequência do Trio: 4 semanas seguidas, o recorde do grupo} 
+ 4 
+ semanas 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av4.jpg} 
+ Roger, Ana e você · desde 5 out 
+ recorde 4 
+[nota: hoje: o treino do grupo, o que ele vale e o gancho da sequência (o único cartão em destaque)]
+ Corrida das 6h15 em 25 min 
+ Praça do Pacificador · 5 km +270 XP 
+ {href: CSala.dc.html} Abrir sessão do trio 
+ Hoje a chama vira 5 e bate o recorde do trio . 
+[nota: desafio da semana com o prêmio do modo Completo (+80 XP pra cada um)]
+ Desafio da semana {href: CDesafios.dc.html} Ver desafios 
+ 4 treinos na semana cada um, até domingo · vale sozinho 
+ 3 /4 
+ {aria-label: Seus 3 de 4: segunda com a Ana, quarta sozinho, quinta com Roger e Ana. Falta o de hoje} 
+ seg {src: /fotos/ana.jpg} 
+ qua sozinho 
+ qui {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ hoje 
+[nota: o prêmio do modo Completo: +80 XP pra cada um (já conta nos +270 da corrida)]
+ {aria-label: Prêmio de 80 XP pra cada um} +80 XP 
+ Prêmio pra cada um 
+ Já conta nos +270 de hoje 
+ Roger, Ana e você estão em 3. Fecha quando os três chegarem a 4. 
+[nota: quem faz parte = pódio de presença do mês (modo Completo). Dentro de cada degrau, as 4 semanas de novembro]
+ Quem faz parte · novembro juntos, 36 treinos 
+ {alt: Ana} {src: /fotos/ana.jpg} 2º 
+ Ana 
+ {aria-label: Ana: 12 treinos em novembro. Por semana: 3, 3, 3 e 3 nesta} 
+ 12 treinos 
+ 3 3 3 3 
+ {alt: Roger} {src: /fotos/av8.jpg} 1º 
+ Roger 
+ {aria-label: Roger: 13 treinos em novembro. Por semana: 4, 3, 3 e 3 nesta} 
+ 13 treinos 
+ 4 3 3 3 
+ {alt: Você, Yuri} {src: /fotos/av4.jpg} 3º 
+ Você 
+ {aria-label: Você: 11 treinos em novembro. Por semana: 3, 3, 2 e 3 nesta} 
+ 11 treinos 
+ 3 3 2 3 
+[nota: chamar cada um, alinhado com a coluna da pessoa; na sua coluna, convidar mais gente]
+ {aria-label: Chamar Ana pro treino} Chamar 
+ {aria-label: Chamar Roger pro treino} Chamar 
+ {aria-label: Chamar mais alguém pro grupo: convite pelo WhatsApp ou QR code} Convidar 
+ Mais 1 treino e você empata com a Ana. 
+ semana com 3 ou mais menos de 3 
+[nota: próximos treinos marcados: o confirmado com check + Mudar; o resto com Eu vou / Não dá neutros (nada pré-marcado)]
+ Próximos treinos {href: CAgenda.dc.html} Marcar treino 
+ TER 1 
+ Academia · 18h30 Roger e Ana vão 
+ {aria-label: Você confirmou a academia de terça, 1 dez, 18h30} Confirmado 
+ {aria-label: Mudar presença na academia de terça, 18h30} {href: CAgenda.dc.html} Mudar 
+ SÁB 5 
+ Corrida semanal · 6h15 Roger vai 
+ {aria-label: Eu vou na corrida de sábado, 5 dez, 6h15} Eu vou 
+ {aria-label: Não dá pra ir na corrida de sábado, 5 dez, 6h15} Não dá 
+[nota: mural: recados que só o grupo vê]
+ Mural só o grupo vê 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger · ontem, 21h Ana e você 
+ Terça é dia de perna. Quem vem? 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Ana · ontem, 21h40 
+ Levo água de coco pra geral. 
+ Recado para o grupo 
+ {aria-label: Enviar recado} 
+[nota: personalizar: a cara do grupo é do criador; os avisos são seus]
+ {aria-label: Personalizar grupo: capa, cor, emblema, nome e regras do desafio. Só o Roger, que criou o grupo, muda. Toque pra ver e sugerir} 
+ {src: /fotos/hero.jpg} 
+ Personalizar grupo Capa, cor, emblema, nome e regras do desafio 
+ Só o Roger 
+ Avisos deste grupo Treino, recado e quem chegou 
+ {aria-label: Avisos deste grupo ligados} 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

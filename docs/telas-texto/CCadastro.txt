@@ -1,0 +1,88 @@
+[nota: cabeçalho do fluxo: voltar, passo e progresso]
+ {aria-label: Voltar} {href: CBoas.dc.html} 
+ Passo 2 de 3 
+ {aria-label: Passo 2 de 3} 
+ Monta teu perfil 
+ Pro grupo te achar e o app pegar teu ritmo. 
+[nota: perfil: foto, nome, data de nascimento (app 18+) e quem já está te esperando]
+ {aria-label: Seu perfil} 
+ {aria-label: Adicionar foto de perfil} 
+ Foto 
+ Como te chamam 
+ É assim que o grupo te vê. 
+ Data de nascimento 
+ App só pra maiores de 18. O grupo não vê. 
+ {src: /fotos/av8.jpg} 
+ {src: /fotos/ana.jpg} 
+ Y 
+ Roger e Ana já tão no Trio das 6h . Com foto, eles te acham rapidinho. 
+[nota: modalidades: pode marcar várias]
+ O que você faz ou quer fazer Marca quantos quiser 
+ {src: /fotos/caminhada.jpg} 
+ Caminhada 
+ {src: /fotos/casal.jpg} 
+ Corrida 
+ {src: /fotos/academia.jpg} 
+ Academia 
+ Natação 
+ Bike 
+ Em casa 
+[nota: meta de dias]
+ Quantos dias por semana quer se mexer 
+ {aria-label: Dias por semana} 
+ 2 dias 
+ 3 dias 
+ 4 dias 
+ 5+ dias 
+ Dá pra ajustar quando quiser. Começar leve ajuda a manter. 
+[nota: momento de hoje]
+ Seu momento hoje 
+ {aria-label: Seu momento hoje} 
+ Tô começando do zero Começa pela caminhada, sem pressa 
+ Treino, mas paro Falta companhia pra ter constância 
+ {src: /fotos/av9.jpg} {src: /fotos/av6.jpg} {src: /fotos/av10.jpg} 
+ O grupo te chama no dia combinado. Sem cobrança, com companhia. 
+ Já treino firme Quero puxar meu grupo junto 
+[nota: escolha seu visual: tema, cor de destaque e modo de jogo, com prévia ao vivo]
+ Escolha seu visual Opcional {aria-label: Pular e ficar com o visual padrão} {href: CPermissoes.dc.html} Pular 
+ Muda na hora, dá pra trocar depois e o grupo vê igual. 
+ {aria-label: Escolha seu visual} 
+ Prévia 
+[nota: a prévia herda o tema e a cor escolhidos: muda junto com o app]
+ {aria-label: Prévia do seu Início com o tema Petróleo, a cor Clássico e o modo Completo} 
+ {src: /fotos/hero.jpg} 
+ Aa 
+ Tema +2 no passe 
+ {aria-label: Tema} 
+ {aria-label: Petróleo, grátis, o padrão. Escolhido} 
+ Aa 
+ Petróleo · padrão 
+ {aria-label: Simply, claro e minimalista, grátis} 
+ Aa 
+ Simply 
+ {aria-label: Preto e branco, grátis} 
+ Aa 
+ Preto e branco 
+ Cor de destaque Clássico: laranja e ciano 
+ {aria-label: Cor de destaque} 
+ {aria-label: Clássico: laranja pra agir, ciano pra escolher} 
+ {aria-label: Ciano} 
+ {aria-label: Rosa} 
+ {aria-label: Limão} 
+ {aria-label: Violeta} 
+ {aria-label: Escolher outra cor} 
+ Sua cor: a gente ajusta o tom pra ficar legível. 
+ Modo de jogo Trocar não apaga nada 
+ {aria-label: Modo de jogo} 
+ Zen 
+ Só treino e grupo 
+ Leve 
+ Sequência e figurinhas 
+ Completo 
+ XP, passe e pódio 
+[nota: camada de jogo do Completo: onde você começa no passe (passe.json: níveis 1 e 2 com 0 XP, o presente de toda temporada). Patente fica só no Perfil]
+ 2 
+ Já começa no nível 2 do passe 
+ Os níveis 1 e 2 vêm de presente 
+ {href: CPermissoes.dc.html} Continuar 
+ Nome, foto, treinos e meta dá pra mudar depois no teu Perfil.

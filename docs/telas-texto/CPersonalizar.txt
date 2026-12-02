@@ -1,0 +1,90 @@
+{aria-label: Voltar pro Início} {href: CPainel.dc.html} 
+ Personalizar Do seu jeito, Yuri 
+ Muda na hora, dá pra desfazer e o grupo vê tudo igual. 
+[nota: prévia ao vivo (no app ela gruda no topo enquanto você rola)]
+ {aria-label: Prévia ao vivo} 
+ {aria-label: Prévia do seu Início no tema Petróleo, paleta Clássico} 
+ {src: /fotos/hero.jpg} 
+ Aa 
+ Prévia ao vivo 
+ Petróleo 
+ Clássico · modo Completo 
+ {href: CTemas.dc.html} Ver em tela cheia 
+ Claro de dia {aria-label: Claro de dia: usar o Simply até as 18h} 
+ Simply até as 18h 
+ {href: CTemaCores.dc.html} Texto e densidade 
+[nota: tema: de onde vem cada um (T1 "Largada"): 3 grátis; Sóbrio (nível 10) e Neon (nível 30) ganhos na faixa grátis do passe; Brasa (20) e Noite Dourada (40) da faixa Premium, juntos numa amostra só que abre a galeria de temas]
+ Tema {href: CPasse.dc.html} Como ganhar temas 
+ {aria-label: Tema} 
+ {aria-label: Petróleo, grátis, o padrão. Em uso} 
+ Aa 
+ Petróleo 
+ Grátis 
+ {aria-label: Simply, claro, grátis. Paletas Grafite e Energia} 
+ Aa 
+ Simply 
+ Grátis 
+ {aria-label: Preto e branco, grátis} 
+ Aa 
+ Preto e branco 
+ Grátis 
+ {aria-label: Sóbrio, ganho no nível 10 do passe} 
+ Aa 
+ Sóbrio 
+ Ganho 
+ {aria-label: Neon, ganho no nível 30 do passe} 
+ Aa 
+ Neon 
+ Ganho 
+ {aria-label: Brasa e Noite Dourada, temas exclusivos da faixa Premium do passe. Brasa no nível 20: alcançado, disponível no Premium. Noite Dourada no nível 40. Toque pra ver como ficam} {href: CTemas.dc.html} 
+ Aa Aa 
+ Brasa e Noite Dourada 
+ Premium 
+[nota: paleta do tema escolhido + a cor livre]
+ Paleta do Petróleo Clássico 
+ {aria-label: Paleta} 
+ {aria-label: Paleta} 
+ {aria-label: Clássico: laranja pra agir, ciano pra escolher} 
+ {aria-label: Ciano} 
+ {aria-label: Rosa} 
+ {aria-label: Limão} 
+ {aria-label: Violeta} 
+ {aria-label: Escolher outra cor} 
+ Clássico: laranja pra agir, ciano pra escolher. 
+ Sua cor: a gente ajusta o tom pra ficar legível. 
+ {aria-label: Azul-escuro escolhido; no Petróleo fica mais claro pra dar leitura} 
+ Bora 
+ Azul-escuro clareia 
+ {aria-label: Amarelo-claro escolhido; no Simply fica mais escuro pra dar leitura} 
+ Bora 
+ Amarelo-claro escurece 
+[nota: cada parte do app]
+ Cada parte do app 2 personalizadas 
+ {aria-label: Partes que você pode personalizar} 
+ {href: CEditarPainel.dc.html} 
+ Início Personalizado 7 à mostra, 1 escondido 
+ {href: CTelaTreino.dc.html} 
+ Tela do treino Personalizado 4 dados, mapa e voz da Ana 
+ {href: CJogo.dc.html} 
+ 39 
+ Modo de jogo Completo: XP, passe e pódio 
+ {href: CPasse.dc.html} 
+ Passe da temporada Nível 39 · faltam 80 pro 40 
+ {href: CWidgets.dc.html} 
+ Na tela do celular Novo Widgets, tela de bloqueio e ícone 
+ {href: CVitrine.dc.html} 
+ {src: /fotos/grupo.jpg} {src: /fotos/av4.jpg} 
+ Vitrine do perfil Capa da praia e 3 figurinhas 
+ {href: CCartaoEditor.dc.html} 
+ {src: /fotos/selfie.jpg} 
+ Cartão de postar Modelo Foto do grupo 
+[nota: barra de baixo: Início e Treinar fixos]
+ {aria-label: Barra de baixo} 
+ Barra de baixo Início e Treinar são fixos 
+ {aria-label: Sua barra hoje} 
+ Início Grupos Treinar Agenda Perfil 
+ Posição 4 · trocar a Agenda por: 
+ {aria-label: O que fica na posição 4} Agenda Dicas Evolução Desafios Atividades {aria-label: Grupos, já está na barra: troca de lugar} Grupos ⇄ {aria-label: Perfil, já está na barra: troca de lugar} Perfil ⇄ 
+[nota: voltar tudo ao padrão]
+ Voltar tudo ao padrão 
+ Treinos, grupos, figurinhas e temas ganhos não mudam.

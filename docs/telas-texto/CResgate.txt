@@ -1,0 +1,67 @@
+[nota: cabeçalho: voltar pro passe, título e fechar (vai pro Início)]
+ {aria-label: Voltar pro passe da temporada} {href: CPasse.dc.html} 
+ Resgatar prêmio 
+ Passe da temporada · você tá no nível 39 
+ {aria-label: Fechar e voltar pro Início} {href: CPainel.dc.html} 
+[nota: o vale da pulseira: é o que você mostra na retirada. Atrás, em leque, os outros 2 prêmios que esperam por você]
+ {aria-label: Seu vale de retirada da pulseira TB3 preta} 
+ {src: /fotos/rua.jpg} 
+ {src: /fotos/academia.jpg} 
+ {src: /fotos/movimento.jpg} 
+ Nível 15 
+ Trilha grátis 
+[nota: ilustração da pulseira: silicone preto com TB3 MOVE JUNTO em baixo-relevo]
+ Pulseira TB3 
+ Pronta 
+ Preta, de silicone · pronta desde 14 out 
+ {aria-label: 6 de 6 treinos fora de casa: 4 em grupo e 2 sozinho} 
+ 6/6 treinos fora de casa 
+ {aria-label: QR de retirada da pulseira} 
+ Código 
+ TB3-4HXN 
+ Vale até 14 out 2027 
+ Ampliar QR 
+[nota: onde retirar: o ajuste da tela (fica lembrado pros próximos prêmios)]
+ Onde retirar Nada vai pelo correio 
+ {aria-label: Onde retirar a pulseira} 
+ {aria-label: Encontro TB3, domingo, 29 de novembro, 7h, numa praça em Nova Iguaçu. Roger e Ana recebem a turma e o treino é conduzido por professor com CREF. Retirada na tenda TB3 das 6h30 às 9h30. O check-in e a missão do encontro valem 250 XP} 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ Encontro TB3 · dom, 29 nov 
+ 7h · praça em Nova Iguaçu 
+ Treino com professor CREF 
+ Tenda: 6h30 às 9h30 +250 XP 
+ {aria-label: Ponto parceiro na Baixada: Arena Esportes, Centro de Nova Iguaçu. Terça das 17h às 20h e sábado das 9h às 12h} 
+ Ponto parceiro na Baixada 
+ Arena Esportes · Centro de Nova Iguaçu 
+ Ter, 17h às 20h · sáb, 9h às 12h 
+ Vou retirar no domingo 
+ {href: CGrupo.dc.html} Avisar o Trio 
+ Salvar QR 
+ Na retirada e na aula aparecem só seu nome e o código . O QR salvo abre sem internet. 
+[nota: antes de ir: documento, pessoa autorizada e lembrete]
+ Antes de ir 
+ Leva documento com foto RG ou CNH · retirada só pra maiores de 18 
+ Autorizar outra pessoa Ela leva o documento dela e o seu QR 
+ Me lembrar hoje, 20h Pra separar o documento 
+ {aria-label: Me lembrar hoje às 20h} 
+ {href: CDica.dc.html} 
+ {alt: Ana, nutricionista} {src: /fotos/ana.jpg} 
+ Ana: come algo leve antes das 7h Orientação geral, não substitui consulta. 
+[nota: os outros 2 prêmios (as cartas do leque). Aula aberta: a turma escolhida (a mesma do CProfissional) e o cupom com QR; professor com registro verificado]
+ Cupom da aula aberta {href: CProfissionais.dc.html} Trocar turma 
+ {aria-label: Cupom da aula aberta, prêmio do nível 25 da trilha grátis} 
+ {aria-label: QR do cupom da aula aberta} 
+ Nível 25 · trilha grátis 
+ TB3-7K2Q 
+ Uso único · vale até 28 nov 2027 
+ Natação · sáb, 5 dez, 8h 
+ Aula só em piscina com guarda-vidas. Avise o professor se você não sabe nadar. 
+ {aria-label: Sua turma: Carla Duarte, professora de natação, registro verificado CREF1 012345-G. Aula aberta sábado, 5 de dezembro, às 8h, no Clube 25 de Agosto. Conta como treino, mais 100 XP} {href: CProfissional.dc.html} 
+ {src: /fotos/av3.jpg} 
+ Carla Duarte · natação +100 XP 
+ Registro verificado 
+ CREF1 012345-G · Clube 25 de Agosto 
+[nota: o terceiro prêmio que espera por você: a semana na academia parceira (nível 35), que só começa a contar quando ativa]
+ {src: /fotos/academia.jpg} 
+ 1 semana na academia Nível 35 · os 7 dias começam quando você ativar 
+ {aria-label: Ativar 1 semana na academia parceira} Ativar

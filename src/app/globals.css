@@ -1,0 +1,113 @@
+/* TB3 Move Junto · casca do app (o visual das telas é o src/styles/c.css, o motor de temas).
+   Aqui: reset mínimo, fundo da página, quadro de celular no computador, <Screen>, folha de baixo,
+   avisos e esqueleto. Cores sempre por var(--c-...) dentro do app. */
+
+/* ---------- reset mínimo ---------- */
+/* só nos elementos: os ::before/::after do c.css foram desenhados em content-box (ex.: .c-theme.on::before) */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--tb3-page-bg,#06121A);color-scheme:dark}
+body{min-height:100dvh;background:var(--tb3-page-bg,#06121A);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  -webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased;overscroll-behavior-y:none}
+/* controles herdam só a família e o tamanho, como nos desenhos (c.css :where(.c) button): peso e altura de
+   linha ficam os do navegador (400 e normal), e não o 1.38 da raiz. Quem precisa de outro usa a classe (.c-btn, .c-in...) */
+button,input,select,textarea{font-family:inherit;font-size:inherit}
+input,textarea{-webkit-user-select:text;user-select:text}
+:where(a){color:inherit}
+.tb3-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- raiz do app (ThemeRoot): o único .c; aqui ela vira só a caixa de tudo ---------- */
+.tb3-phone{--app-h:100dvh;position:relative}
+.c.app-root{width:100%;min-height:var(--app-h,100dvh);padding:0;gap:0;display:block;overflow:visible;overflow-x:clip}
+
+/* ---------- <Screen>: faz o papel da raiz .c dos desenhos ---------- */
+.c-screen{position:relative;width:100%;min-height:var(--app-h,100dvh);display:flex;flex-direction:column;gap:var(--c-gap);
+  padding:calc(var(--pt,52px) + env(safe-area-inset-top,0px)) 18px 0;
+  color:var(--c-text);background:var(--c-bg-img),var(--c-bg);overflow-x:clip}
+.c-screen>*{flex-shrink:0}
+.c-screen.c-pb{padding-bottom:calc(26px + env(safe-area-inset-bottom,0px))}
+/* barra inferior presa embaixo enquanto rola (no fim do conteúdo ela volta pro lugar do desenho) */
+.c-screen>.c-nav{position:sticky;bottom:0;z-index:30;height:calc(76px + env(safe-area-inset-bottom,0px));padding-bottom:calc(4px + env(safe-area-inset-bottom,0px));
+  /* o mesmo tom do desenho (barra sobre o fundo), mas opaco: o conteúdo que rola por trás não aparece */
+  background:linear-gradient(var(--c-nav-bg),var(--c-nav-bg)),var(--c-nav-solid)}
+
+/* .c-li do c.css tem cursor de toque (feito pra <a>/<button>); linha de lista que não é controle fica com o cursor normal */
+.c :is(div,li,span,p,section,article,figure).c-li:not([role=button],[role=link],[role=option],[role=tab],[tabindex]){cursor:auto}
+
+/* ---------- folha de baixo (<Sheet>) ---------- */
+.tb3-sheet-wrap{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;justify-content:flex-end}
+.tb3-sheet-bg{position:absolute;inset:0;background:color-mix(in srgb,var(--c-frame) 66%,transparent);animation:tb3-fade .2s ease-out both}
+.tb3-sheet{position:relative;z-index:1;display:flex;flex-direction:column;max-height:calc(100% - 64px);
+  padding:0 18px calc(16px + env(safe-area-inset-bottom,0px));border-radius:28px 28px 0 0;
+  background:var(--c-bg-img),var(--c-bg);color:var(--c-text);border:var(--c-bw) solid var(--c-line2);border-bottom:0;box-shadow:var(--c-lift-sh);
+  outline:none;animation:tb3-up .24s cubic-bezier(.2,.8,.2,1) both;transition:transform .2s ease-out}
+/* espaçamento da folha do desenho CPasseNivel: alça a 8 do topo, 8 até o rótulo, 10 até o corpo; rodapé sem linha */
+.tb3-sheet-grab{flex:none;display:flex;flex-direction:column;gap:6px;padding:8px 0;touch-action:none;cursor:grab}
+.tb3-sheet-handle{width:40px;height:5px;flex:none;border-radius:3px;background:var(--c-line2);align-self:center;margin-bottom:2px}
+.tb3-sheet:has(.tb3-sheet-x.is-on) .tb3-sheet-grab>.c-col{padding-right:48px}
+.tb3-sheet-body{flex:0 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;display:flex;flex-direction:column;gap:10px;
+  margin:0 -18px;padding:2px 18px 12px;
+  /* o fim do corpo esmaece (como no desenho): mostra que rola, já que o rodapé não tem linha */
+  -webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 14px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 14px),transparent)}
+.tb3-sheet-body::-webkit-scrollbar{display:none}
+.tb3-sheet-body>*{flex-shrink:0}
+.tb3-sheet-foot{flex:none;display:flex;flex-direction:column;gap:8px;padding:6px 18px 0;margin:0 -18px}
+.tb3-sheet-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:var(--c-bw) solid var(--c-line2);background:var(--c-ctl);color:var(--c-text);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none}
+.tb3-sheet-x.is-on,.tb3-sheet-x:focus-visible{opacity:1;pointer-events:auto}
+/* o painel recebe o foco ao abrir (leitor de tela e Tab preso dentro): o anel do .c :focus-visible fica só nos controles */
+.c .tb3-sheet:focus-visible{outline:0}
+.tb3-sheet-wrap.is-closing .tb3-sheet{animation:tb3-down .2s ease-in both}
+.tb3-sheet-wrap.is-closing .tb3-sheet-bg{animation:tb3-fade .2s ease-in reverse both}
+
+/* ---------- avisos (<Toast> / useToast) ---------- */
+/* acima das folhas (60): um Desfazer chamado de dentro de uma folha aberta tem de aparecer e responder ao toque */
+.tb3-toast-host{position:fixed;left:18px;right:18px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:70;display:flex;flex-direction:column;pointer-events:none}
+.tb3-toast-host>*{pointer-events:auto}
+.app-root:has(.c-screen>.c-nav) .tb3-toast-host{bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+/* <Screen toastAcima={88}>: telas sem barra com botões presos embaixo (Pausar, Encerrar) — o aviso sobe acima deles.
+   O Toast também sobe sozinho quando cobriria um botão preso (fixo, grudado ou numa tela que não rola). */
+.tb3-toast-host[data-acima]{bottom:calc(var(--tb3-toast-acima,88px) + env(safe-area-inset-bottom,0px))}
+.tb3-toast-in{animation:tb3-up .22s cubic-bezier(.2,.8,.2,1) both}
+
+/* ---------- ao vivo e esqueleto (só opacidade; nada de sombra animada) ---------- */
+.tb3-pulse{animation:tb3-pulse 1.6s ease-in-out infinite}
+.tb3-sk{display:block;flex:none;background:color-mix(in srgb,var(--c-text) 10%,transparent);animation:tb3-pulse 1.4s ease-in-out infinite}
+
+@keyframes tb3-fade{from{opacity:0}to{opacity:1}}
+@keyframes tb3-up{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@keyframes tb3-down{from{transform:none;opacity:1}to{transform:translateY(40px);opacity:0}}
+@keyframes tb3-pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){
+  .tb3-pulse,.tb3-sk,.tb3-sheet,.tb3-sheet-bg,.tb3-toast-in{animation:none!important}
+  .tb3-sheet{transition:none}
+}
+
+/* ---------- lateral do computador (fica escondida no celular) ---------- */
+.tb3-side{display:none}
+
+/* ---------- computador: quadro de celular de 390x844 centralizado ---------- */
+@media (min-width:601px){
+  html,body{background:#E6E8EB;color-scheme:light}
+  body{background:radial-gradient(1200px 700px at 30% 20%,#F4F5F7 0%,#E6E8EB 55%,#DADDE1 100%) fixed}
+  .tb3-shell{min-height:100dvh;display:flex;align-items:center;justify-content:center;gap:64px;padding:28px 24px}
+  .tb3-phone{--app-h:min(844px,calc(100dvh - 56px));width:390px;height:min(844px,calc(100dvh - 56px));flex:none;border-radius:46px;overflow:hidden;
+    transform:translateZ(0);background:#000;
+    box-shadow:0 0 0 10px #0C0E11,0 0 0 11px #2B3036,0 40px 90px rgba(10,14,20,.32),0 12px 30px rgba(10,14,20,.18)}
+  .tb3-phone>.c.app-root{height:100%;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+  .tb3-phone>.c.app-root::-webkit-scrollbar{display:none}
+  .tb3-side{display:flex;flex-direction:column;align-items:flex-start;gap:12px;width:290px;flex:none;color:#14181C;font-family:Inter,system-ui,sans-serif}
+  .tb3-side-sub{margin:2px 0 6px;font-size:15px;line-height:1.45;color:#3B434B}
+  .tb3-side-qr{padding:14px;border-radius:24px;background:#FFFFFF;box-shadow:0 1px 2px rgba(20,24,28,.06),0 12px 30px rgba(20,24,28,.1)}
+  .tb3-side-h{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:30px;line-height:1;margin-top:6px}
+  .tb3-side-p{margin:0;font-size:14px;line-height:1.45;color:#3B434B}
+  .tb3-side-url{font:600 13px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:#5A636C;word-break:break-all}
+  .tb3-side-btn{margin-top:6px;min-height:46px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;background:#14181C;color:#FFFFFF;
+    font:600 14px/1 Inter,system-ui,sans-serif;text-decoration:none}
+  .tb3-side-btn:hover{background:#2A3138}
+  .tb3-side-btn:focus-visible{outline:3px solid #22D8CB;outline-offset:2px}
+  .tb3-side-fine{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:#5A636C}
+}
+@media (min-width:601px) and (max-width:860px){
+  .tb3-side{display:none}
+}

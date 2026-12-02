@@ -1,0 +1,59 @@
+[nota: topo: a piscina vista de cima (sem mapa, sem GPS). A água é tingida com a cor do grupo do tema; raia 3 = Yuri, raia 4 = Jú]
+ {aria-label: Tempo de treino na piscina} 
+[nota: as raias: cordas, a faixa do fundo com o T na ponta e a parede da virada; somem atrás do cronômetro]
+ {aria-label: Minimizar, o treino continua rodando} {href: CPainel.dc.html} 
+ Natação ao vivo 
+ {aria-label: Trava de água: com a mão molhada, só o mais 1 volta responde} 
+ {aria-label: Editar os dados que aparecem na tela do treino} {href: CTelaTreino.dc.html} 
+[nota: número das raias e quem está em cada uma (o grupo se vê; nada de posição na água)]
+ 3 
+ 4 
+ {aria-label: Você na raia 3 e a Jú na raia 4} 
+ Você {src: /fotos/av4.jpg} 
+ Jú {src: /fotos/av6.jpg} 
+ {aria-label: Tempo de treino: 16 minutos e 36 segundos. Sessão do grupo Caminhada com a Jú, começou às 19h04} 
+ Tempo de treino 
+ 16 : 36 
+ Começou às 19h04 
+ {aria-label: Check-in por QR feito às 19h02 no Clube Raia Mansa, piscina da lista TB3} Check-in · Clube Raia Mansa 
+ {aria-label: Piscina de 25 metros, com guarda-vidas de plantão} 25 m · guarda-vidas 
+[nota: os dados que o Yuri escolheu pra natação: metros, voltas e ritmo por 100 m]
+ {aria-label: Seus números na piscina} 
+ 275 m Metros 
+ 11 de 16 Voltas 
+ 3:20 /100 m Ritmo médio 
+[nota: meio: rola sozinho se o texto estiver grande; Pausar e Encerrar ficam sempre à vista]
+[nota: séries do dia + contador de voltas (o botão cheio da tela: na borda, com a mão molhada)]
+ {aria-label: Séries de hoje} 
+ Série 3 de 4 · crawl 
+ Volta 4 de 6 
+ descanso 30 s 
+[nota: 16 voltas de 25 m: cada traço é uma volta, agrupadas por série]
+ {aria-label: Séries: aquecimento 4 voltas feitas, pernada 4 voltas feitas, crawl 3 de 6 feitas, solto 2 voltas a fazer} 
+ Aquecer 
+ Pernada 
+ Crawl · agora 
+ Solto 
+ {aria-label: Tirar uma volta, se contou a mais} 
+ {aria-label: Mais 1 volta, 25 metros} 1 volta 25 m 
+[nota: nadando junto + XP rolando (modo Completo): +100 treino e +50 junto quando passar dos 20 min]
+ {aria-label: Nadando junto: você e a Jú, do grupo Caminhada com a Jú, 650 metros somados. XP deste treino} 
+ {alt: Você, Yuri} {src: /fotos/av4.jpg} 
+ {alt: Jú} {src: /fotos/av6.jpg} 
+[nota: a reação que a Jú mandou agora: a ponta do balão fica em cima da Jú]
+ {aria-label: A Jú mandou Boa! pra você agora} Boa, Yuri! 
+ Você e a Jú 
+ nadando junto · 650 m 
+ {aria-label: Mandar Boa! pra Jú} Boa! 
+[nota: XP rolando: garantido quando o treino passar dos 20 min com os metros registrados]
+ {aria-label: 150 XP rolando: 100 do treino e 50 por nadar junto} 
+ +150 XP 
+ rolando 
+ Valida aos 20 min faltam 3:24 
+ {aria-label: 16 min 36 s de 20 min: faltam 3 min 24 s pra validar o treino} 
+ +100 treino · +50 junto 
+ Fecha a mega Experimente uma modalidade nova 
+ +150 
+[nota: com a mão molhada: encerrar pede um toque longo, pra não fechar o treino sem querer]
+ {aria-label: Pausar o treino} 
+ {aria-label: Encerrar treino: segure por 2 segundos} {href: CResumoTreino.dc.html} Encerrar treino segure 2 s

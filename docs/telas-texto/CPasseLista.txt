@@ -1,0 +1,32 @@
+[nota: cabeçalho: tela interna do Passe ("Ver em lista"); volta pro Passe]
+ {aria-label: Voltar pro Passe} {href: CPasse.dc.html} 
+ Temporada 1 · Largada Passe em lista 
+ Nível 39 de 50 · 39 prêmios grátis ganhos 
+ {href: CPasse.dc.html} Ver na trilha 
+[nota: blocos de 10 níveis (controle segmentado): o mesmo desenho do mapa da temporada do CPasse]
+ {aria-label: Blocos de 10 níveis da trilha} {aria-label: Níveis 1 a 10. 10 de 10 alcançados. Marcos: 5, Turbo; 10, tema Sóbrio} 1–10 {aria-label: Níveis 11 a 20. 10 de 10 alcançados. Esperando por você: pulseira preta do nível 15, pronta pra retirar. Marcos: 15, Pulseira; 20, Turbo} 11–20 {aria-label: Níveis 21 a 30. 10 de 10 alcançados. Esperando por você: aula aberta do nível 25, escolher a turma. Marcos: 25, Aula aberta; 30, tema Neon} 21–30 {aria-label: Níveis 31 a 40, aberto. Você está no 39. 9 de 10 alcançados. Esperando por você: academia do nível 35, ativar. Marcos: 35, Academia; 40, Reta Final} 31–40 {aria-label: Níveis 41 a 50. Ainda não alcançados. Marcos: 45, Rara; 50, Fechei a T1} 41–50 {aria-label: Trilha extra, depois do nível 50: 1 estrela a cada 600 XP, igual pra todos} Extra 
+ Tem prêmio esperando por você (retirar ou ativar) 
+[nota: o bloco aberto: 31 a 40. Grátis em cima, Premium embaixo; o trilho à esquerda é a régua em pé]
+ Níveis 31 a 40 9 de 10 alcançados 
+ Grátis em cima; Premium embaixo, quando tem. O XP é o total da temporada pra chegar no nível. 
+ {aria-label: Níveis 31 a 40. Você está no 39} 
+ 31 {aria-label: Nível 31, com 4.990 XP na temporada. Grátis: Figurinha “Ladeira Vencida”, 10 de 16 do Álbum da Temporada, ganho. Sem prêmio Premium neste nível.} {href: CPasseNivel.dc.html} 10 Figurinha “Ladeira Vencida” 4.990 XP · álbum 10/16 Ganho 
+ 32 {aria-label: Nível 32, com 5.180 XP na temporada. Grátis: Moldura de avatar “Onda”, ganho. Sem prêmio Premium neste nível.} {href: CPasseNivel.dc.html} {src: /fotos/av4.jpg} Moldura de avatar “Onda” 5.180 XP Ganho 
+ 33 {aria-label: Nível 33, com 5.370 XP na temporada. Grátis: Figurinha “Praça Cheia”, 11 de 16 do Álbum da Temporada, ganho. Premium: Figurinha Ouro “Queimados”, 7 de 10 do Álbum Ouro, alcançado, disponível no Premium.} {href: CPasseNivel.dc.html} 11 Figurinha “Praça Cheia” 5.370 XP · álbum 11/16 Ganho 7 Figurinha Ouro “Queimados” 7/10 Alcançado disponível no Premium 
+ 34 {aria-label: Nível 34, com 5.560 XP na temporada. Grátis: Ícone do app “Chama”, ganho. Sem prêmio Premium neste nível.} {href: CPasseNivel.dc.html} Ícone do app “Chama” 5.560 XP Ganho 
+ 35 {aria-label: Nível 35, marco Academia, com 5.750 XP na temporada. Grátis: 1 semana grátis na academia parceira, ganha, esperando por você: falta ativar. Abre o resgate. Premium: 1 mês grátis na academia parceira, a semana vira 1 mês, alcançado, disponível no Premium.} {href: CResgate.dc.html} Marco · Academia {src: /fotos/academia.jpg} 7 dias 1 semana grátis na academia parceira 5.750 XP · falta ativar Ativar {src: /fotos/academia.jpg} 1 mês 1 mês na academia parceira Alcançado disponível no Premium 
+ 36 {aria-label: Nível 36, com 5.940 XP na temporada. Grátis: Paleta “Noite na Praça”, ganho. Sem prêmio Premium neste nível.} {href: CPasseNivel.dc.html} Paleta “Noite na Praça” 5.940 XP Ganho 
+ 37 {aria-label: Nível 37, com 6.130 XP na temporada. Grátis: Título “Motor da Largada”, ganho. Sem prêmio Premium neste nível.} {href: CPasseNivel.dc.html} Título “Motor da Largada” 6.130 XP Ganho 
+ 38 {aria-label: Nível 38, com 6.320 XP na temporada. Grátis: Figurinha “Ninguém Fica pra Trás”, 12 de 16 do Álbum da Temporada, ganho. Premium: Figurinha Ouro “Japeri”, 8 de 10 do Álbum Ouro, alcançado, disponível no Premium.} {href: CPasseNivel.dc.html} 12 Figurinha “Ninguém Fica pra Trás” 6.320 XP · álbum 12/16 Ganho 8 Figurinha Ouro “Japeri” 8/10 Alcançado disponível no Premium 
+ {src: /fotos/av4.jpg} 39 {aria-label: Nível 39, você está aqui, com 6.510 XP na temporada. Grátis: Adesivos TB3 para WhatsApp, pacote 4, ganho. Sem prêmio Premium neste nível.} Você está aqui você tem 6.620 XP {aria-label: Nível 39. Grátis: Adesivos TB3 para WhatsApp, pacote 4, ganho} {href: CPasseNivel.dc.html} Adesivos TB3 para WhatsApp 6.510 XP · pacote 4 Ganho {aria-label: 110 de 190 XP no nível 39. A corrida de hoje pode somar 270 e passar pro nível 40} {aria-label: Nível 40, marco Reta Final} 40 110 / 190 XP no nível 39 faltam 80 pro 40 {aria-label: Corrida das 6h15 com Roger e Ana, em 25 minutos. Roger já chegou na praça e a Ana está indo. Vale 270 XP: 100 do treino, 50 por treinar junto, 80 do desafio do Trio e 40 da sequência} {href: CSala.dc.html} {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} Corrida das 6h15 +270 XP Em 25 min · com Roger e Ana 
+ 40 {aria-label: Nível 40, marco Reta Final, com 6.700 XP na temporada. Próximo prêmio grátis. Grátis: Kit Reta Final, Turbo 24 horas e medalha “Reta Final”, faltam 80 XP. Premium: Tema exclusivo Noite Dourada.} {href: CPasseNivel.dc.html} Marco · Reta Final Turbo 24 h + medalha “Reta Final” 6.700 XP faltam 80 XP {src: /fotos/noite.jpg} Aa Tema exclusivo Noite Dourada Premium 
+[nota: navegar entre blocos (anterior / próximo), 44px ou mais]
+ {aria-label: Bloco anterior: níveis 21 a 30, todos ganhos. Tem a aula aberta esperando por você} Níveis 21–30 10 de 10 ganhos 
+ {aria-label: Próximo bloco: níveis 41 a 50. O 41 abre com 6.930 XP, faltam 310} Níveis 41–50 faltam 310 pro 41 
+ Depois do 50: 1 estrela a cada 600 XP, igual pra todos. Sem sorte: todo prêmio está na lista desde o 1º dia. 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

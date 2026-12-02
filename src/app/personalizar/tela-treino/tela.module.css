@@ -1,0 +1,26 @@
+/* Tela do treino: a barra de edição gruda no topo; a prévia ao vivo gruda logo abaixo quando a tela é alta. */
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 21;
+}
+.previa {
+  z-index: 20;
+}
+@media (min-height: 760px) {
+  .previa {
+    position: sticky;
+    top: var(--tt-topo, 118px);
+  }
+}
+.linha {
+  touch-action: pan-y;
+}
+.arrastando {
+  background: var(--c-sel-soft);
+  border-radius: 12px;
+}
+/* A miniatura usa o mesmo tamanho de número do desenho em todos os temas. */
+.mini {
+  --tt-k: 1;
+}

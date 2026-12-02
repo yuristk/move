@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Dicas</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja" style="height: 1800px; padding-top: 34px">
+
+  <!-- cabeçalho: quem manda as dicas, quantas novas hoje e a busca -->
+  <div class="c-row" style="gap: 12px">
+    <span class="c-stk" style="flex: none"><img class="c-av m" src="/fotos/av8.jpg" alt="Roger, nutricionista"><img class="c-av m" src="/fotos/ana.jpg" alt="Ana, nutricionista"></span>
+    <div class="c-col c-f1"><span class="c-xs"><b class="c-tsel">2 novas</b> <span class="c-mute">do Roger e da Ana hoje</span></span><h1 class="c-d c-h1">Dicas</h1></div>
+    <button type="button" class="c-icobtn" aria-label="Buscar dicas: café da manhã, sono, pré-treino"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+  </div>
+
+  <!-- filtros: "Pra você" usa os seus temas e o formato que você prefere (ajuste mais abaixo) -->
+  <div class="c-row" role="group" aria-label="Filtrar dicas" data-bleed="" style="gap: 8px; margin-right: -18px; padding-right: 18px; overflow-x: auto; scrollbar-width: none">
+    <button type="button" class="c-chip on" aria-pressed="true" style="padding: 0 16px 0 14px; gap: 6px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.1 6.4 6.4 2.1-6.4 2.1L12 19.5l-2.1-6.4L3.5 11l6.4-2.1z"></path></svg>Pra você</button>
+    <button type="button" class="c-chip" aria-pressed="false">Alimentação</button>
+    <button type="button" class="c-chip" aria-pressed="false">Treino</button>
+    <button type="button" class="c-chip" aria-pressed="false">Sono</button>
+    <button type="button" class="c-chip" aria-pressed="false">Receitas</button>
+  </div>
+
+  <!-- vídeo em destaque da Ana (vem do "Pra você": tema Treino cedo + formato vídeo) -->
+  <a class="c-photo" href="CDica.dc.html" aria-label="Assistir: o que comer antes de correr às 6h sem pesar o estômago. Vídeo da Ana, 1 minuto e 20. Jú e Marcos já viram" style="min-height: 198px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding: 12px 14px 14px 16px; color: #FFFFFF; --c-photo-ov: linear-gradient(180deg, rgba(5,13,18,.55) 0%, rgba(5,13,18,.32) 24%, color-mix(in srgb, var(--c-photo-end) 74%, transparent) 52%, var(--c-photo-end) 100%)">
+    <img src="/fotos/casal.jpg" alt="" style="object-position: 50% 18%">
+    <div class="c-row" style="gap: 6px; margin-left: -4px">
+      <span class="c-tag ov" style="gap: 6px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M3 19h18M7 15.5a5 5 0 0 1 10 0M12 3v7M9 6l3-3 3 3"></path></svg>Porque você corre cedo</span>
+      <span class="c-tag ov c-tn" style="margin-left: auto">1:20</span>
+    </div>
+    <div class="c-col" style="gap: 10px">
+      <span class="c-d" style="font-size: calc(28px * var(--c-dz) * var(--c-fs)); line-height: 1.02">O que comer antes de correr às 6h sem pesar o estômago</span>
+      <span class="c-row" style="gap: 10px">
+        <img class="c-av s" src="/fotos/ana.jpg" alt="" style="border-color: #FFFFFF">
+        <span class="c-col c-f1" style="gap: 2px">
+          <span class="c-sm"><b>Ana</b> · nutricionista</span>
+          <span class="c-row c-xs" style="gap: 6px"><span class="c-stk"><img class="c-av xs" src="/fotos/av6.jpg" alt=""><img class="c-av xs" src="/fotos/av9.jpg" alt=""></span>Jú e Marcos viram</span>
+        </span>
+        <span style="width: 54px; height: 54px; flex: none; border-radius: 50%; background: linear-gradient(180deg, var(--c-acc2), var(--c-acc3)); color: var(--c-acc-ink); border: 3px solid #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,.4)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="margin-left: 3px"><path d="M7 4.5v15l12.5-7.5z"></path></svg></span>
+      </span>
+    </div>
+  </a>
+
+  <!-- refeições rápidas -->
+  <div class="c-sec">
+    <h2 class="c-st">Refeições rápidas</h2>
+    <button type="button" class="c-lk" aria-label="Ver todas as receitas">Ver todas</button>
+  </div>
+  <div class="c-row" data-bleed="" style="gap: 10px; margin-right: -18px; padding-right: 18px; overflow-x: auto; scrollbar-width: none; align-items: stretch">
+    <a class="c-photo" href="CReceita.dc.html" style="width: 148px; height: 132px; display: block; color: #FFFFFF">
+      <img src="/fotos/acai.jpg" alt="Duas tigelas de açaí com banana e frutas vermelhas" style="object-position: 50% 40%">
+      <span class="c-tag ov c-tn" style="position: absolute; top: 8px; left: 8px; gap: 5px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>5 min</span>
+      <span class="c-col" style="position: absolute; left: 12px; right: 10px; bottom: 10px; gap: 3px"><span class="c-d" style="font-size: calc(21px * var(--c-dz) * var(--c-fs)); line-height: 1">Açaí caseiro com banana</span><span class="c-xs">pós-treino</span></span>
+    </a>
+    <a class="c-photo" href="CReceita.dc.html" style="width: 148px; height: 132px; display: block; color: #FFFFFF">
+      <img src="/fotos/prato4.jpg" alt="Bowl com ovos cozidos, folhas e legumes" style="object-position: 45% 40%">
+      <span class="c-tag ov c-tn" style="position: absolute; top: 8px; left: 8px; gap: 5px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>5 min</span>
+      <span class="c-col" style="position: absolute; left: 12px; right: 10px; bottom: 10px; gap: 3px"><span class="c-d" style="font-size: calc(21px * var(--c-dz) * var(--c-fs)); line-height: 1">Bowl de ovos e vegetais</span><span class="c-xs">pré-treino</span></span>
+    </a>
+    <a class="c-photo" href="CReceita.dc.html" style="width: 148px; height: 132px; display: block; color: #FFFFFF">
+      <img src="/fotos/omelete.jpg" alt="Omelete de forno com legumes na frigideira" style="object-position: 55% 45%">
+      <span class="c-tag ov c-tn" style="position: absolute; top: 8px; left: 8px; gap: 5px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>15 min</span>
+      <span class="c-col" style="position: absolute; left: 12px; right: 10px; bottom: 10px; gap: 3px"><span class="c-d" style="font-size: calc(21px * var(--c-dz) * var(--c-fs)); line-height: 1">Omelete de forno com legumes</span><span class="c-xs">pós-treino</span></span>
+    </a>
+    <a class="c-photo" href="CReceita.dc.html" style="width: 148px; height: 132px; display: block; color: #FFFFFF">
+      <img src="/fotos/prato1.jpg" alt="Crepioca recheada com folhas verdes" style="object-position: 50% 45%">
+      <span class="c-tag ov c-tn" style="position: absolute; top: 8px; left: 8px; gap: 5px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>10 min</span>
+      <span class="c-col" style="position: absolute; left: 12px; right: 10px; bottom: 10px; gap: 3px"><span class="c-d" style="font-size: calc(21px * var(--c-dz) * var(--c-fs)); line-height: 1">Crepioca com folhas</span><span class="c-xs">no café</span></span>
+    </a>
+  </div>
+
+  <!-- Ele disse, ela disse: cartão invertido (dica de nutricionista) -->
+  <article class="c-card inv" aria-labelledby="debate-t" style="gap: 8px">
+    <span class="c-lbl c-row" style="gap: 7px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h11v8H8l-4 3z"></path><path d="M15 9h5v8l-3-2h-6v-2"></path></svg>Ele disse, ela disse · toda sexta</span>
+    <h2 class="c-d c-h2" id="debate-t" style="margin: 0 0 2px">Treinar em jejum: vale a pena?</h2>
+    <div class="c-row" style="align-items: flex-end; gap: 8px; padding-right: 16px">
+      <img class="c-av s" src="/fotos/av8.jpg" alt="Roger" style="border-color: var(--c-inv-line)">
+      <p class="c-f1" style="padding: 8px 12px 9px; border-radius: 16px 16px 16px 5px; background: color-mix(in srgb, var(--c-inv-text) 7%, transparent); line-height: 1.38"><b>Roger:</b> treino leve, muita gente vai bem. Puxado, eu comeria antes.</p>
+    </div>
+    <div class="c-row" style="align-items: flex-end; gap: 8px; padding-left: 16px">
+      <p class="c-f1" style="padding: 8px 12px 9px; border-radius: 16px 16px 5px 16px; background: color-mix(in srgb, var(--c-inv-text) 11%, transparent); line-height: 1.38"><b>Ana:</b> deu tontura ou fraqueza? Não insiste: come e treina melhor.</p>
+      <img class="c-av s" src="/fotos/ana.jpg" alt="Ana" style="border-color: var(--c-inv-line)">
+    </div>
+    <div class="c-row c-sb" style="gap: 8px; margin-bottom: -12px">
+      <span class="c-mute c-xs">Orientação geral, não substitui consulta.</span>
+      <button type="button" class="c-lk">Ler tudo</button>
+    </div>
+  </article>
+
+  <!-- rotinas pra começar -->
+  <section class="c-list" aria-labelledby="rot-t">
+    <div class="c-row c-sb" style="min-height: 44px; margin: 0 0 -8px"><h2 class="c-lbl" id="rot-t">Rotinas pra começar</h2><a class="c-lk" href="CRotinas.dc.html">Ver todas</a></div>
+    <a class="c-li" href="CRotinas.dc.html">
+      <img src="/fotos/caminhada.jpg" alt="" style="width: 48px; height: 48px; flex: none; border-radius: var(--c-r2); object-fit: cover">
+      <span class="c-col c-f1" style="gap: 2px">
+        <span class="c-b">Caminhada do zero</span>
+        <span class="c-row" style="gap: 6px"><img class="c-av xs g" src="/fotos/av6.jpg" alt=""><span class="c-xs c-mute">3x por semana · <b class="c-tg">Jú tá na 3ª de 8</b></span></span>
+      </span>
+      <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+    </a>
+    <a class="c-li" href="CRotinas.dc.html">
+      <img src="/fotos/movimento.jpg" alt="" style="width: 48px; height: 48px; flex: none; border-radius: var(--c-r2); object-fit: cover; object-position: 50% 60%">
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Da caminhada aos 5 km</span><span class="c-xs c-mute">8 semanas · 3x por semana</span></span>
+      <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+    </a>
+    <a class="c-li" href="CRotinas.dc.html">
+      <span class="c-lico" style="width: 48px; height: 48px; border-radius: var(--c-r2)"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a6.5 6.5 0 0 0 9.5 9.5z"></path><path d="M17.5 3v3M16 4.5h3"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Sono: dormir melhor</span><span class="c-xs c-mute">Em dia de treino · leitura de 2 min</span></span>
+      <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+    </a>
+  </section>
+
+  <!-- ajuste desta tela: o que entra no "Pra você" (temas e formato). Muda na hora, só você vê, com volta ao padrão -->
+  <section class="c-card" aria-labelledby="pv-t" style="gap: 10px">
+    <div class="c-row c-sb" style="gap: 8px; margin: -8px 0 -6px">
+      <h2 class="c-d c-h3" id="pv-t">Monta o seu Pra você</h2>
+      <button type="button" class="c-lk" style="gap: 6px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg>Voltar ao padrão</button>
+    </div>
+
+    <div class="c-col" style="gap: 7px">
+      <div class="c-row c-sb"><span class="c-lbl" id="pv-temas">Seus temas</span><span class="c-xs c-mute">muda na hora · só você vê</span></div>
+      <div class="c-row c-wrap" role="group" aria-labelledby="pv-temas" style="gap: 6px">
+        <button type="button" class="c-chip on" aria-label="Tirar Pós-treino" style="padding: 0 8px 0 12px; gap: 4px">Pós-treino<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+        <button type="button" class="c-chip on" aria-label="Tirar Água" style="padding: 0 8px 0 12px; gap: 4px">Água<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+        <button type="button" class="c-chip on" aria-label="Tirar Treino cedo" style="padding: 0 8px 0 12px; gap: 4px">Treino cedo<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+      </div>
+      <div data-bleed="" style="margin: 0 -16px; padding: 0 16px; overflow-x: auto; scrollbar-width: none">
+        <div class="c-row" role="group" aria-label="Temas pra pôr" style="gap: 8px; width: max-content">
+          <button type="button" class="c-chip" aria-label="Pôr Sono" style="padding: 0 14px 0 11px; gap: 6px; border-style: dashed"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" style="color: var(--c-sel-t)" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>Sono</button>
+          <button type="button" class="c-chip" aria-label="Pôr Marmita" style="padding: 0 14px 0 11px; gap: 6px; border-style: dashed"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" style="color: var(--c-sel-t)" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>Marmita</button>
+          <button type="button" class="c-chip" aria-label="Pôr Lanche da rua" style="padding: 0 14px 0 11px; gap: 6px; border-style: dashed"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" style="color: var(--c-sel-t)" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>Lanche da rua</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="c-row" style="gap: 10px">
+      <span class="c-lbl" id="pv-formato" style="width: calc(76px * var(--c-fs)); flex: none; line-height: 1.35">Formato preferido</span>
+      <div class="c-g3 c-f1" role="radiogroup" aria-labelledby="pv-formato" style="gap: 6px">
+        <button type="button" class="c-opt sm on" role="radio" aria-checked="true" style="padding: 0 4px">Vídeo</button>
+        <button type="button" class="c-opt sm" role="radio" aria-checked="false" style="padding: 0 4px">Texto</button>
+        <button type="button" class="c-opt sm" role="radio" aria-checked="false" style="padding: 0 4px">Receita</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- camada de jogo (modo Completo): sequência de leitura (0 XP) e o que vale XP nas dicas, pelas regras da T1: quiz da dica +10 (até 3 por semana) e receita feita com foto do prato +15 (até 2 por semana). Ler e aplicar dica não valem XP. As dicas não dão figurinha: o álbum da T1 (12/16) é só o do passe. Nesta semana o Yuri ainda não fez quiz nem receita (XP da semana +420, só de treino) -->
+  <section class="c-card" aria-labelledby="hab-t" style="gap: 10px">
+    <div class="c-row c-sb" style="min-height: 44px; margin: calc(var(--c-pad) * -.75) 0 calc(var(--c-pad) * -.6)"><h2 class="c-lbl" id="hab-t">Seu hábito nas dicas</h2><span class="c-xs c-mute">ler não vale XP</span></div>
+    <div class="c-row" style="gap: 10px">
+      <div class="c-col c-f1" style="gap: 2px">
+        <span class="c-b"><span class="c-tf">5 dias</span> seguidos lendo</span>
+        <span class="c-xs c-mute">Lê uma hoje e vira 6</span>
+      </div>
+      <div class="c-row" role="img" aria-label="Leu de segunda a sexta. Hoje, sábado, ainda não. Domingo ainda não chegou" style="gap: 5px">
+        <span class="c-col c-ctr" style="gap: 4px; width: 15px"><span class="c-lbl">S</span><i style="width: 14px; height: 14px; border-radius: 50%; background: var(--c-fire)"></i></span>
+        <span class="c-col c-ctr" style="gap: 4px; width: 15px"><span class="c-lbl">T</span><i style="width: 14px; height: 14px; border-radius: 50%; background: var(--c-fire)"></i></span>
+        <span class="c-col c-ctr" style="gap: 4px; width: 15px"><span class="c-lbl">Q</span><i style="width: 14px; height: 14px; border-radius: 50%; background: var(--c-fire)"></i></span>
+        <span class="c-col c-ctr" style="gap: 4px; width: 15px"><span class="c-lbl">Q</span><i style="width: 14px; height: 14px; border-radius: 50%; background: var(--c-fire)"></i></span>
+        <span class="c-col c-ctr" style="gap: 4px; width: 15px"><span class="c-lbl">S</span><i style="width: 14px; height: 14px; border-radius: 50%; background: var(--c-fire)"></i></span>
+        <span class="c-col c-ctr" style="gap: 4px; width: 15px"><span class="c-lbl" style="color: var(--c-text)">S</span><i style="width: 14px; height: 14px; border-radius: 50%; border: 2px dashed var(--c-text)"></i></span>
+        <span class="c-col c-ctr" style="gap: 4px; width: 15px"><span class="c-lbl">D</span><i style="width: 14px; height: 14px; border-radius: 50%; border: 1.5px dotted var(--c-line2)"></i></span>
+      </div>
+    </div>
+    <div class="c-col" style="gap: 0; margin: 0 0 -8px; border-top: var(--c-bw) solid var(--c-div)">
+      <a class="c-li" href="CDica.dc.html" style="min-height: 52px">
+        <span class="c-lico a"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.6a2.6 2.6 0 0 1 5 .9c0 1.7-2.5 2.1-2.5 3.6"></path><path d="M12 17.2v.1"></path></svg></span>
+        <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Quiz da dica</span><span class="c-xs c-mute c-tn">Vale errar · 0 de 3 na semana</span></span>
+        <span class="c-xptag">+10 XP</span>
+      </a>
+      <a class="c-li" href="CReceita.dc.html" style="min-height: 52px">
+        <span class="c-lico a"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h3l2-3h6l2 3h3V19H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg></span>
+        <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Fez uma receita?</span><span class="c-xs c-mute c-tn">Foto do prato · 0 de 2 na semana</span></span>
+        <span class="c-xptag">+15 XP</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- atalho: profissionais com registro verificado (CREF, CRN, CREFITO). Roger e Ana não aparecem pra contratar -->
+  <a class="c-card" href="CProfissionais.dc.html" style="flex-direction: row; align-items: center; gap: 12px; padding-top: 12px; padding-bottom: 12px">
+    <span class="c-lico" style="width: 44px; height: 44px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
+    <span class="c-col c-f1" style="gap: 3px">
+      <span class="c-b">Profissionais</span>
+      <span class="c-xs c-mute">Registro verificado no conselho</span>
+    </span>
+    <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+  </a>
+
+  <!-- aviso de revisão (como no B) -->
+  <p class="c-xs c-mute" style="padding: 0 4px; line-height: 1.45">Tudo de alimentação aqui é revisado por nutricionista antes de entrar. Orientação geral, não substitui consulta.</p>
+
+  <nav class="c-nav" aria-label="Navegação principal">
+    <a href="CPainel.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path></svg>Início</a>
+    <a href="CGrupos.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle></svg>Grupos</a>
+    <a class="go" href="CSala.dc.html" aria-label="Treinar"><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg></span>Treinar</a>
+    <a class="on" href="CDicas.dc.html" aria-current="page"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 3H9c0-1 0-2-1-3z"></path></svg>Dicas</a>
+    <a href="CPerfil.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg>Perfil</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

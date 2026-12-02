@@ -1,0 +1,56 @@
+[nota: mapa ao vivo: só quem está na sessão vê. Todas as cores vêm do tema (ruas = texto misturado no fundo)]
+[nota: você, com o halo do grupo]
+[nota: foto que o Roger tirou no km 1 (vai pro cartão do treino)]
+ {aria-label: Ver a foto que o Roger tirou no km 1} 
+ {alt: Foto do km 1: silhuetas correndo ao amanhecer} {src: /fotos/hero.jpg} 
+ km 1 
+[nota: Ana e Roger na rota (anel do grupo)]
+ {alt: Ana no mapa, pertinho de você} {src: /fotos/ana.jpg} 
+ {alt: Roger no mapa, esperando vocês} {src: /fotos/av8.jpg} 
+ {alt: Você no mapa} {src: /fotos/av4.jpg} 
+ Você 
+[nota: recado que a Ana mandou agora]
+ Ana · agora 
+ Bora, Yuri! Tô logo ali. 
+ Chegada a 1,8 km 
+ {aria-label: Centralizar o mapa em você} 
+[nota: topo: minimizar (a corrida continua), ao vivo e privacidade]
+ {aria-label: Minimizar, a corrida continua rodando} {href: CPainel.dc.html} 
+ Ao vivo · 3 juntos 
+ Só o grupo vê 
+[nota: os dados que o Yuri escolheu (CTelaTreino): distância, tempo, ritmo agora e quem tá com você]
+ {aria-label: Seus dados na tela} 
+ Corrida · Trio das 6h · saiu 6h15 
+ {href: CTelaTreino.dc.html} Editar campos 
+ 3,2 km Distância 
+ 19:44 Tempo 
+ 6:10 /km Ritmo agora 
+[nota: meta da sessão (aparece pra todos)]
+ Meta do treino: 5 km juntos faltam 1,8 km 
+ {aria-label: 3,2 de 5 km feitos juntos} 
+[nota: quem tá com você: perto, sem ranking e sem "na frente/atrás"]
+ {aria-label: Quem tá com você} 
+ Quem tá com você Trio das 6h · 3 de 3 
+ {alt: Você} {src: /fotos/av4.jpg} 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Você 
+ Ana pertinho · 25 m 
+ Roger 90 m · te esperando 
+[nota: XP rolando (modo Completo): treino +100 e junto +50 já garantidos; desafio 4/4 (+80) e semana fechada (+40) chegam ao finalizar.
+ Passe: nível 39, 110 de 190 XP (58%). O tracejado é o que a corrida de hoje rende e passa do fim: no fim vira nível 40, marco Reta Final (trilha grátis)]
+ {aria-label: XP desta corrida e passe da temporada} 
+ {aria-label: Nível 39 do passe} Nível 39 
+ XP rolando 
+ {aria-label: 150 XP já garantidos nesta corrida: 100 do treino e 50 por treinar junto} +150 XP 
+ {aria-label: Passe: 110 de 190 XP no nível 39. Com os 150 desta corrida e os 120 do fim, passa pro nível 40} 
+ {aria-label: Nível 40, marco Reta Final} 40 
+ No fim: +120 e o nível 40 , Reta Final 
+[nota: mandar pro trio]
+ {aria-label: Mandar pro trio} 
+ {aria-label: Mandar Boa! pro trio} Boa! 
+ {aria-label: Me espera: pedir pro trio te esperar} Me espera 
+ {aria-label: Gravar áudio pro trio} Áudio 
+ {aria-label: Tirar foto pro cartão do treino} Foto 
+ Pausar 
+ {href: CResumoTreino.dc.html} Finalizar

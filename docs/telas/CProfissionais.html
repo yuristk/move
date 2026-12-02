@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Profissionais</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja" style="height: 1700px; padding-top: 34px">
+
+  <!-- cabeçalho: tela interna da aba Dicas -->
+  <div class="c-hd" style="align-items: flex-end">
+    <a class="c-bk" href="CDicas.dc.html" aria-label="Voltar pras Dicas"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <div class="c-col c-f1" style="gap: 2px"><span class="c-lbl">Com registro verificado</span><h1 class="c-d c-h1">Profissionais</h1></div>
+  </div>
+
+  <!-- aviso fixo (sempre aqui, não fecha) -->
+  <aside class="c-row" role="note" aria-label="Quem ganha com esta lista" style="gap: 12px; align-items: flex-start; margin-top: -4px">
+    <span class="c-stk" style="padding-top: 2px"><img class="c-av s" src="/fotos/av8.jpg" alt="Roger"><img class="c-av s" src="/fotos/ana.jpg" alt="Ana"></span>
+    <p class="c-xs c-mute c-f1" style="line-height: 1.42">Roger e Ana são sócios da TB3. A TB3 cobra uma taxa fixa mensal dos profissionais listados e não cobra por indicação.</p>
+  </aside>
+
+  <!-- camada de jogo: o prêmio do passe que se usa aqui (aula aberta com professor parceiro) -->
+  <section class="c-card hi ph" aria-labelledby="aula-t">
+    <div class="c-photo" data-bleed="" style="height: 112px; border: 0; border-radius: 0">
+      <img src="/fotos/grupo.jpg" alt="Turma de seis pessoas correndo juntas na areia da praia" style="inset: auto; left: -46px; top: -61px; width: 460px; height: auto; max-width: none">
+      <span class="c-tag ov" style="position: absolute; top: 10px; left: 12px; gap: 6px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"></path><path d="M14 7v2M14 12v1M14 16v1"></path></svg>Prêmio do passe · nível 25</span>
+      <div class="c-cap" style="position: absolute; padding: 12px 16px">
+        <h2 class="c-d c-h2" id="aula-t">Sua aula aberta tá guardada</h2>
+      </div>
+    </div>
+    <div class="c-col" style="gap: 12px; padding: 12px 16px 16px">
+      <div class="c-row" style="gap: 10px">
+        <span class="c-col c-f1" style="gap: 2px"><span class="c-sm c-b">Natação, corrida ou funcional</span><span class="c-xs c-mute">Grátis, em grupo · conta como treino</span></span>
+        <span class="c-xptag">+100 XP</span>
+      </div>
+      <a class="c-btn" href="CResgate.dc.html">Escolher turma</a>
+    </div>
+  </section>
+
+  <!-- busca -->
+  <div style="position: relative">
+    <label for="busca-prof" style="position: absolute; width: 1px; height: 1px; clip-path: inset(50%); white-space: nowrap">Buscar profissional</label>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="position: absolute; left: 16px; top: 16px; color: var(--c-mute)"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+    <input class="c-in" id="busca-prof" type="search" placeholder="Nome, especialidade ou bairro" style="padding-left: 46px">
+  </div>
+
+  <!-- filtro por tipo -->
+  <div class="c-row" role="radiogroup" aria-label="Tipo de profissional" data-bleed="" style="gap: 8px; margin-right: -18px; padding-right: 18px; overflow-x: auto; scrollbar-width: none">
+    <button type="button" class="c-chip on" role="radio" aria-checked="true">Todos</button>
+    <button type="button" class="c-chip" role="radio" aria-checked="false">Natação</button>
+    <button type="button" class="c-chip" role="radio" aria-checked="false">Corrida</button>
+    <button type="button" class="c-chip" role="radio" aria-checked="false">Personal</button>
+    <button type="button" class="c-chip" role="radio" aria-checked="false">Nutrição</button>
+    <button type="button" class="c-chip" role="radio" aria-checked="false">Fisioterapia</button>
+  </div>
+
+  <!-- onde, Vale TB3 e salvar este filtro (o ponto de personalização da tela: vira um atalho nos filtros) -->
+  <div class="c-row c-wrap" style="gap: 6px">
+    <button type="button" class="c-chip on" aria-haspopup="listbox" aria-label="Baixada, todas as cidades. Trocar cidade ou bairro" style="padding: 0 10px; gap: 5px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Baixada<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button>
+    <button type="button" class="c-chip" aria-pressed="false" style="padding: 0 12px; gap: 6px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2.5"></rect><path d="M3 10h18"></path></svg>Aceita Vale TB3</button>
+    <button type="button" class="c-icobtn sm" aria-label="Salvar este filtro: Todos, Baixada" style="margin-left: auto"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"></path><path d="M12 7.5v6M9 10.5h6" stroke-linecap="round"></path></svg></button>
+  </div>
+
+  <!-- 1. personal e corrida (Educação Física: Vale TB3 e aula aberta) -->
+  <a class="c-card" href="CProfissional.dc.html" style="gap: 10px; padding: 14px">
+    <span class="c-row" style="gap: 12px; align-items: flex-start">
+      <span data-bleed="" style="width: 80px; height: 80px; flex: none; position: relative; overflow: hidden; border-radius: var(--c-r2); background: var(--c-card2)"><img src="/fotos/amigos.jpg" alt="Thiago Moura" style="position: absolute; max-width: none; width: 400px; height: auto; left: -26px; top: -52px"></span>
+      <span class="c-col c-f1" style="gap: 2px">
+        <span class="c-row" style="gap: 6px"><span class="c-lg c-b c-f1">Thiago Moura</span><svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+        <span class="c-xs c-mute">Personal e treinador de corrida</span>
+        <span class="c-row" style="gap: 8px; margin-top: 4px; padding: 5px 11px 5px 8px; align-self: flex-start; border-radius: 12px; background: color-mix(in srgb, var(--c-text) 7%, transparent); box-shadow: inset 0 0 0 var(--c-bw) var(--c-line2)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path d="M12 2.5l8 3v6.2c0 4.8-3.4 8.6-8 9.8-4.6-1.2-8-5-8-9.8V5.5z" fill="currentColor"></path><path d="M8.6 12.2l2.4 2.4 4.5-5" fill="none" style="stroke: var(--c-card)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="c-col" style="gap: 1px"><b class="c-xs" style="line-height: 1.15">Registro verificado</b><span class="c-xs c-mute c-tn" style="line-height: 1.15">CREF1 034567-G</span></span></span>
+      </span>
+    </span>
+    <span class="c-sm">Do zero aos 5 km, musculação e treino em dupla</span>
+    <span class="c-col c-xs c-mute" style="gap: 3px">
+      <span class="c-row" style="gap: 6px; align-items: flex-start"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span>Nova Iguaçu, Centro · praça e academia</span></span>
+      <span class="c-row" style="gap: 6px; align-items: flex-start"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span>Seg, qua e sex, 6h e 19h</span></span>
+    </span>
+    <span class="c-row c-wrap" style="gap: 6px">
+      <span class="c-tag a"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"></path></svg>Aula aberta · ter, 19h</span>
+      <span class="c-tag">Aceita Vale TB3</span>
+    </span>
+  </a>
+
+  <!-- 2. natação (Educação Física, com o aviso de risco da piscina) -->
+  <a class="c-card" href="CProfissional.dc.html" style="gap: 10px; padding: 14px">
+    <span class="c-row" style="gap: 12px; align-items: flex-start">
+      <img src="/fotos/av3.jpg" alt="Carla Duarte" style="width: 80px; height: 80px; flex: none; border-radius: var(--c-r2); object-fit: cover; object-position: 50% 30%; background: var(--c-card2)">
+      <span class="c-col c-f1" style="gap: 2px">
+        <span class="c-row" style="gap: 6px"><span class="c-lg c-b c-f1">Carla Duarte</span><svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+        <span class="c-xs c-mute">Professora de natação</span>
+        <span class="c-row" style="gap: 8px; margin-top: 4px; padding: 5px 11px 5px 8px; align-self: flex-start; border-radius: 12px; background: color-mix(in srgb, var(--c-text) 7%, transparent); box-shadow: inset 0 0 0 var(--c-bw) var(--c-line2)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path d="M12 2.5l8 3v6.2c0 4.8-3.4 8.6-8 9.8-4.6-1.2-8-5-8-9.8V5.5z" fill="currentColor"></path><path d="M8.6 12.2l2.4 2.4 4.5-5" fill="none" style="stroke: var(--c-card)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="c-col" style="gap: 1px"><b class="c-xs" style="line-height: 1.15">Registro verificado</b><span class="c-xs c-mute c-tn" style="line-height: 1.15">CREF1 012345-G</span></span></span>
+      </span>
+    </span>
+    <span class="c-sm">Adulto iniciante e quem tem medo de água</span>
+    <span class="c-col c-xs c-mute" style="gap: 3px">
+      <span class="c-row" style="gap: 6px; align-items: flex-start"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span>Duque de Caxias, 25 de Agosto</span></span>
+      <span class="c-row" style="gap: 6px; align-items: flex-start"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span>Ter e qui, 7h e 19h · sáb, 8h</span></span>
+    </span>
+    <span class="c-row c-wrap" style="gap: 6px">
+      <span class="c-tag a"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"></path></svg>Aula aberta · sáb, 8h</span>
+      <span class="c-tag">Aceita Vale TB3</span>
+    </span>
+    <span class="c-row c-xs" style="gap: 8px; align-items: flex-start; padding: 8px 10px; border-radius: 12px; background: color-mix(in srgb, var(--c-text) 7%, transparent)"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.1"></path></svg><span>Aula só em piscina com guarda-vidas. Avise o professor se você não sabe nadar.</span></span>
+  </a>
+
+  <!-- 3. nutricionista: no diretório, sem preço, desconto ou cupom -->
+  <a class="c-card" href="CProfissional.dc.html" style="gap: 10px; padding: 14px">
+    <span class="c-row" style="gap: 12px; align-items: flex-start">
+      <span data-bleed="" style="width: 80px; height: 80px; flex: none; position: relative; overflow: hidden; border-radius: var(--c-r2); background: var(--c-card2)"><img src="/fotos/amigas.jpg" alt="Patrícia Rocha" style="position: absolute; max-width: none; width: 373px; height: auto; left: -285px; top: -56px"></span>
+      <span class="c-col c-f1" style="gap: 2px">
+        <span class="c-row" style="gap: 6px"><span class="c-lg c-b c-f1">Patrícia Rocha</span><svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+        <span class="c-xs c-mute">Nutricionista</span>
+        <span class="c-row" style="gap: 8px; margin-top: 4px; padding: 5px 11px 5px 8px; align-self: flex-start; border-radius: 12px; background: color-mix(in srgb, var(--c-text) 7%, transparent); box-shadow: inset 0 0 0 var(--c-bw) var(--c-line2)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path d="M12 2.5l8 3v6.2c0 4.8-3.4 8.6-8 9.8-4.6-1.2-8-5-8-9.8V5.5z" fill="currentColor"></path><path d="M8.6 12.2l2.4 2.4 4.5-5" fill="none" style="stroke: var(--c-card)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="c-col" style="gap: 1px"><b class="c-xs" style="line-height: 1.15">Registro verificado</b><span class="c-xs c-mute c-tn" style="line-height: 1.15">CRN-4 21100417</span></span></span>
+      </span>
+    </span>
+    <span class="c-sm">Comportamento alimentar e marmita da semana</span>
+    <span class="c-col c-xs c-mute" style="gap: 3px">
+      <span class="c-row" style="gap: 6px; align-items: flex-start"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span>Nilópolis, Centro · e online</span></span>
+      <span class="c-row" style="gap: 6px; align-items: flex-start"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span>Seg a qui, 9h às 18h</span></span>
+    </span>
+    <span class="c-xs c-mute" style="line-height: 1.42; padding-top: 10px; border-top: var(--c-bw) solid var(--c-div)">Nutricionista aparece aqui sem preço, desconto ou cupom. Entra por critério público, sem Roger e sem Ana.</span>
+  </a>
+
+  <!-- como a gente confere -->
+  <section class="c-card" aria-labelledby="ver-t" style="gap: 10px">
+    <h2 class="c-d c-h3" id="ver-t">Como a gente confere</h2>
+    <ul class="c-col" style="gap: 2px; list-style: none; margin: 0; padding: 0">
+      <li class="c-row c-sm" style="gap: 10px"><span class="c-lico" style="width: 28px; height: 28px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span><span class="c-f1"><b>Registro</b> no conselho, a cada 12 meses</span></li>
+      <li class="c-row c-sm" style="gap: 10px"><span class="c-lico" style="width: 28px; height: 28px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path></svg></span><span class="c-f1"><b>Entrevista</b> pra quem é de Educação Física</span></li>
+      <li class="c-row c-sm" style="gap: 10px"><span class="c-lico" style="width: 28px; height: 28px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"></path><path d="M10 12h6M10 16h4"></path></svg></span><span class="c-f1"><b>Termo de conduta</b> assinado</span></li>
+      <li class="c-row c-sm" style="gap: 10px"><span class="c-lico" style="width: 28px; height: 28px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 18 0z"></path><path d="M12 12v6a2 2 0 0 0 4 0"></path></svg></span><span class="c-f1"><b>Seguro</b> de responsabilidade civil</span></li>
+    </ul>
+    <p class="c-xs c-mute">Venceu o registro, sai da lista na hora.</p>
+  </section>
+
+  <nav class="c-nav" aria-label="Navegação principal">
+    <a href="CPainel.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path></svg>Início</a>
+    <a href="CGrupos.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle></svg>Grupos</a>
+    <a class="go" href="CSala.dc.html" aria-label="Treinar"><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg></span>Treinar</a>
+    <a class="on" href="CDicas.dc.html" aria-current="page"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 3H9c0-1 0-2-1-3z"></path></svg>Dicas</a>
+    <a href="CPerfil.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg>Perfil</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1700}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

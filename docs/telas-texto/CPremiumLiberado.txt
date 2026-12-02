@@ -1,0 +1,45 @@
+[nota: topo: a compra deu certo (sem barra inferior: é tela de fluxo). O X fecha e vai pro Passe]
+ Compra confirmada · R$ 49,90 
+ {aria-label: Fechar e ir pro Passe da temporada} {href: CPasse.dc.html} 
+[nota: 1. o que você comprou: o ingresso dourado da T1, o título e a validade (data como informação, sem contagem regressiva)]
+ {src: /fotos/hero.jpg} 
+ T1 
+ Largada 
+ Passe Premium T1 · Largada 
+ Premium liberado 
+ Vale até dom, 27 dez · faltam 29 dias 
+[nota: 2. o pico: a faixa Premium do 1 ao 39 dobrada em 3 linhas, com a régua embaixo de cada prêmio.
+ É a cascata parada no fim: 17 cadeados já abertos, em sequência, e o do 38 abrindo]
+ Liberou 18 prêmios 
+ Do 1 ao 39, abertos em sequência. O último tá abrindo. 
+ {aria-label: Faixa Premium, níveis 1 a 39: 18 prêmios, todos liberados} 
+ {aria-label: Nível 1. Premium: Moldura de avatar dourada “Largada”. Digital, liberado, pronto pra abrir.} {src: /fotos/av4.jpg} 1 {aria-label: Nível 3. Premium: Figurinha Ouro “Nova Iguaçu”, Álbum Ouro 1 de 10. Digital, liberado, pronto pra abrir.} 1 3 {aria-label: Nível 5, marco. Premium: Moldura animada “Chama Dourada”, aparece na lista do grupo e no QR da sessão. Digital, liberado, pronto pra abrir.} {src: /fotos/av4.jpg} 5 {aria-label: Nível 7. Premium: Figurinha Ouro “Duque de Caxias”, 2 de 10. Digital, liberado, pronto pra abrir.} 2 7 {aria-label: Nível 8. Premium: Título “Largada de Ouro”. Digital, liberado, pronto pra abrir.} 8 {aria-label: Nível 10, marco. Premium: Ícone do app “Dourado” e paleta “Ouro Velho”. Digital, liberado, pronto pra abrir.} 10 
+ {aria-label: Nível 13. Premium: Figurinha Ouro “São João de Meriti”, 3 de 10. Digital, liberado, pronto pra abrir.} 3 13 {aria-label: Nível 15, marco. Premium: Pulseira dourada, no lugar da preta. Físico, liberado, retira a partir de domingo, 6 de dezembro.} 15 {aria-label: Nível 17. Premium: Adesivos animados TB3 para WhatsApp. Digital, liberado, pronto pra abrir.} 17 {aria-label: Nível 18. Premium: Figurinha Ouro “Belford Roxo”, 4 de 10. Digital, liberado, pronto pra abrir.} 4 18 {aria-label: Nível 20, marco. Premium: Tema exclusivo Brasa. Digital, liberado, pronto pra abrir.} Aa 20 {aria-label: Nível 23. Premium: Figurinha Ouro “Nilópolis”, 5 de 10. Digital, liberado, pronto pra abrir.} 5 23 
+ {aria-label: Nível 25, marco. Premium: Boné TB3, o item físico da T1. Físico, liberado, retira a partir de domingo, 6 de dezembro.} 25 {aria-label: Nível 28. Premium: Figurinha Ouro “Mesquita”, 6 de 10. Digital, liberado, pronto pra abrir.} 6 28 {aria-label: Nível 30, marco. Premium: Cartão do treino dourado: o story do grupo sai com moldura dourada quando você está na sessão. Digital, liberado, pronto pra abrir.} {src: /fotos/hero.jpg} 30 {aria-label: Nível 33. Premium: Figurinha Ouro “Queimados”, 7 de 10. Digital, liberado, pronto pra abrir.} 7 33 {aria-label: Nível 35, marco. Premium: 1 mês grátis na academia parceira, a semana grátis vira 1 mês. Serviço, liberado, cupom pronto.} {src: /fotos/academia.jpg} 35 {aria-label: Nível 38. Premium: Figurinha Ouro “Japeri”, 8 de 10. Digital, o último cadeado, abrindo agora.} 8 38 
+[nota: a régua continua: você no 39, a barra do nível e o próximo marco (o XP não mudou)]
+ {alt: Você, Yuri} {src: /fotos/av4.jpg} 39 
+ {aria-label: Nível 39: 110 de 190 XP, faltam 80 pro 40. A corrida das 6h15 pode somar 270 e passar pro 40} 
+ 40 
+ 110 / 190 XP · faltam 80 pro 40 ★ Reta Final 
+ No 40 sai também o tema Noite Dourada . 
+[nota: 3. a frase honesta e a ação: abrir os 15 digitais um por um (a cada 250 ms, com vibração leve) ou deixar pra depois no Passe]
+ Seu XP e seu nível não mudam: o Premium só acrescenta prêmios. 
+ {aria-label: Resgatar tudo: abre os 15 prêmios digitais, um por um} Resgatar tudo (15) 
+ {aria-label: Depois: os prêmios ficam prontos pra abrir no Passe} {href: CPasse.dc.html} Depois 
+[nota: 4. o que chega e quando: digitais na hora; físicos a partir do 8º dia (depois dos 7 de arrependimento pela loja); serviço com cupom na hora]
+ {aria-label: O que chega e quando} 
+ Digitais, na hora 
+ 15 prontos pra abrir 
+ Tema Brasa, 8 figurinhas Ouro, molduras Largada dourada e Chama Dourada, título, ícone e paleta dourados, adesivos animados e cartão do treino dourado. No grupo não aparece selo de Premium. 
+ Físicos, a partir de dom, 6 dez 
+ Pulseira dourada no lugar da preta 6/6 treinos 
+ Boné TB3 o item físico da T1 10/10 treinos 
+ {aria-label: Onde retirar: com documento com foto, no encontro TB3 de domingo, com Roger e Ana, ou num ponto parceiro. Antes vêm os 7 dias pra desistir pela loja} {href: CResgate.dc.html} {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} Retira com documento com foto num encontro TB3, com Roger e Ana , ou num parceiro. Antes, 7 dias pra desistir. 
+ {src: /fotos/academia.jpg} 1 mês 
+ 1 mês na academia parceira A semana grátis vira 1 mês · cupom na hora 
+ {aria-label: Ativar o mês grátis na academia parceira} {href: CResgate.dc.html} Ativar 
+[nota: 5. o Vale Profissional da 1ª compra: a TB3 paga R$ 30 da 1ª aula, o professor recebe o valor cheio]
+ R$ 30 
+ Vale Profissional Já é seu, da 1ª compra 
+ A TB3 paga R$ 30 da sua 1ª aula com professor parceiro de natação, corrida ou personal, com registro verificado. QR e código TB3-7K2Q , de uso único, até 28 nov 2027. 
+ {href: CProfissionais.dc.html} Ver professores

@@ -1,0 +1,99 @@
+[nota: cabeçalho: voltar pro grupo, título e atalho pro criador (aberto lá embaixo)]
+ {aria-label: Voltar pro grupo} {href: CGrupo.dc.html} 
+ Desafios 
+ {aria-label: Criar desafio} {href: #criar} 
+[nota: filtro: ativos / concluídos]
+ {aria-label: Filtrar desafios} 
+ {aria-label: Ativos: 2} Ativos 2 
+ {aria-label: Concluídos: 5} Concluídos 5 
+[nota: 1. desafio da semana (o destaque da tela)]
+ {aria-label: Desafio da semana do Trio das 6h} 
+ {alt: Três amigos correndo juntos ao amanhecer} {src: /fotos/hero.jpg} 
+ Desafio da semana 
+ Até domingo 
+ 4 treinos na semana 
+ Trio das 6h · cada um faz 4 · vale sozinho 
+[nota: seu progresso: número e os dias (grupo x sozinho com ícone, não só cor)]
+ 3 /4 
+ seus treinos 
+ {aria-label: Segunda: academia em grupo} seg 
+ {aria-label: Quarta: corrida sozinho} qua 
+ {aria-label: Quinta: corrida em grupo} qui 
+ {aria-label: Hoje, sábado: falta o 4º} 4º hoje 
+[nota: a missão: prêmio pra cada um (XP do desafio da semana; já conta nos +270 da corrida)]
+ {aria-label: Prêmio de 80 XP} +80 XP 
+ Prêmio pra cada um 
+ Já conta nos +270 da corrida 
+ Meta do app: mediana do Trio + 1 
+ Os três estão em 3 de 4. Fechou, a sequência vira 5 semanas , recorde do Trio. 
+[nota: o treino que fecha: presença já confirmada + entrar]
+ Corrida das 6h15 em 25 min 
+ +270 XP 
+ Confirmado 
+ {aria-label: Mudar presença na corrida das 6h15} {href: CAgenda.dc.html} Mudar 
+ {href: CSala.dc.html} Entrar 
+[nota: 2. km somados no mês (Trio)]
+ {aria-label: Desafio de quilômetros somados do Trio das 6h} 
+ Criado pelo Trio · novembro 
+ 120 km somando o grupo 
+ 112 / 120 km 
+ {aria-label: 93% da meta} 
+ 93% 
+[nota: a parte de cada um (todos na cor do grupo: é um total só)]
+ {aria-label: Contribuição: Roger 48 km, Ana 22,2 km, você 41,8 km. Faltam 8 km} 
+ {src: /fotos/av8.jpg} Roger 48 km 13 treinos 
+ {src: /fotos/ana.jpg} Ana 22,2 km 12 treinos 
+ {src: /fotos/av4.jpg} Você 41,8 km 11 treinos 
+ {aria-label: Selo 120 km do mural do Trio, ainda não ganho} 
+ Prêmio pro grupo 
+ Selo “120 km” no mural do Trio 
+ Faltam 8 km · até segunda, 30 nov 
+[nota: 3. criador aberto: os parâmetros que o grupo escolhe]
+ Criar um desafio pro seu grupo 
+ {aria-label: Novo desafio} 
+ Tipo 
+ {aria-label: Tipo de desafio} 
+ Treinos na semana 
+ Minutos somados 
+ Km somados 
+ Dias sem faltar 
+ Vale caminhada, corrida, academia e natação. 
+ Meta soma dos 4 · vale sozinho 
+ {aria-label: Diminuir a meta em 30 minutos} 
+ 600 min 
+ {aria-label: Aumentar a meta em 30 minutos} 
+ Duração 30 nov a 13 dez 
+ {aria-label: Duração} 
+ 7 dias 
+ 14 dias 
+ 30 dias 
+ Quem Trio + Jú 
+ {alt: Você, que cria, sempre participa} {src: /fotos/av4.jpg} 
+ {aria-label: Roger participa. Toque pra tirar} {src: /fotos/av8.jpg} 
+ {aria-label: Ana participa. Toque pra tirar} {src: /fotos/ana.jpg} 
+ {aria-label: Jú participa, convidada da Caminhada. Toque pra tirar} {src: /fotos/av6.jpg} 
+ {aria-label: Chamar mais gente} 
+[nota: prêmio: o grupo escolhe a arte do selo do mural; XP de desafio é só o da semana, com meta do app]
+ Prêmio pro grupo Selo no mural 
+ {aria-label: Arte do selo do mural} 
+ {aria-label: Selo Relógio, escolhido} 
+ {aria-label: Selo Chama} 
+ {aria-label: Selo Tênis na rua} 
+ {aria-label: Selo Troféu} 
+ Sem XP: o +80 é só do desafio da semana. 
+ Criar e chamar o grupo 
+ Roger, Ana e Jú recebem o convite no grupo. 
+[nota: 4. último concluído, com o que cada um ganhou]
+ Último concluído {href: #aba-concluidos} Ver os 5 
+ {aria-label: Último desafio concluído: desafio da semana do Trio das 6h, de 26 de outubro a 1 de novembro, 4 treinos cada um. Roger, Ana e você ganharam 80 XP cada} 
+ 4/4 
+ Trio das 6h · 26 out a 1 nov 
+ 4 treinos cada um 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av4.jpg} os três ganharam 
+ +80 XP 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

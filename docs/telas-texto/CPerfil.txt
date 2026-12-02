@@ -1,0 +1,106 @@
+[nota: capa escolhida na Vitrine (praia). No topo: personalizar o app, compartilhar e ajustes]
+ {alt: Capa escolhida pelo Yuri: a galera correndo na areia da praia} {src: /fotos/grupo.jpg} 
+ {aria-label: Personalizar o app: tema, cores e o que aparece no Início} {href: CPersonalizar.dc.html} 
+ {aria-label: Compartilhar perfil} {href: CCartao.dc.html} 
+ {aria-label: Privacidade e ajustes} {href: CConfig.dc.html} 
+[nota: a vitrine (o que o grupo vê): foto com a moldura Chama, sequência, 3 figurinhas em destaque, nome, título, bio e 3 números]
+ {alt: Foto do Yuri com a moldura Chama} {src: /fotos/av4.jpg} 
+ {aria-label: Sequência do Trio das 6h: 4 semanas} 4 semanas 
+ {aria-label: 3 figurinhas em destaque do Álbum da Temporada: Fundador, Praça Cheia e Café Depois} 
+ #01 
+ Fundador 
+ #11 
+ Praça Cheia 
+ #07 
+ Café Depois 
+ Yuri 
+ {aria-label: Título: Bonde da Largada, ganho no passe} Bonde da Largada 
+ Treinava e parava. Agora tem grupo. 
+ Duque de Caxias, RJ · no app desde 5 de outubro 
+ {aria-label: Seus grupos} 
+ {href: CGrupo.dc.html} {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} Trio das 6h 
+ {href: CGrupos.dc.html} {src: /fotos/av6.jpg} Caminhada com a Jú 
+[nota: os 3 números da vitrine: presença, nunca velocidade]
+ 26 treinos 
+ 18 em grupo 
+ 8 sozinho 
+ {aria-label: Desde 5 de outubro: 18 treinos em grupo e 8 sozinho} 
+ 69% com a galera 
+[nota: ponto de personalização desta tela: a vitrine é o que o grupo vê]
+ Personalizado 
+ Assim o grupo vê 
+ {aria-label: Editar vitrine: capa, moldura, título, figurinhas e números que o grupo vê} {href: CVitrine.dc.html} Editar vitrine 
+[nota: cartão de jogador (o único em destaque): patente da vida + nível da temporada, com os marcos em estrela]
+ {aria-label: Cartão de jogador: patente Cria da Praça, Temporada 1 nível 39} 
+ Sua patente · nunca zera 
+ Cria da Praça 
+ A próxima é Brilho do Calçadão 
+[nota: temporada: o nível do passe e as estrelas (os 10 marcos: 5, 10 ... 50)]
+ {aria-label: Nível 39 do passe} Nível 39 
+ Temporada 1 · Largada até 27 dez 
+ {aria-label: Estrelas da temporada: 7 de 10, ganhas nos níveis 5, 10, 15, 20, 25, 30 e 35. A 8ª é no nível 40, Reta Final} 
+ 7 de 10 estrelas · a 8ª é no 40, Reta Final 
+ {aria-label: 110 de 190 XP no nível 39. A corrida de hoje pode somar 270 e passar pro nível 40} 
+ {aria-label: Nível 40, Reta Final} 40 
+ 110 / 190 XP · faltam 80 +270 hoje passa pro 40 
+[nota: rodapé: o passe (ganhos e o que está esperando). Premium só aparece dentro do Passe]
+ {href: CPasse.dc.html} 
+ Passe · 39 prêmios ganhos 3 esperando você · pulseira pronta 
+[nota: sua semana: meta pessoal x desafio do Trio (o calendário mora no Início)]
+ {aria-label: Sua semana: meta pessoal e desafio do Trio} 
+ Semana · 23 a 29 nov {aria-label: Mudar sua meta da semana} {href: CConfig.dc.html} Mudar meta 
+ Sua meta 
+ 3 /3 
+ Meta batida 
+ Desafio do Trio 
+ 3 /4 +80 XP 
+ Fecha hoje, 6h15 
+ {aria-label: Seus treinos da semana: segunda em grupo, quarta sozinho, quinta em grupo; falta o de hoje} 
+ Seg 
+ Qua 
+ Qui 
+ Hoje, 6h15 
+ 7 de 8 semanas com a meta batida 
+ {aria-label: Semanas da temporada: meta batida em 7 de 8, só a 7ª ficou de fora} 
+[nota: álbum da temporada: 16 figurinhas da trilha grátis (fecha no 50)]
+ Álbum da temporada Ver as 16 
+ 12 /16 
+ {aria-label: 12 de 16 figurinhas da temporada} 
+ Fecha no 50: moldura Álbum completo 
+ {aria-label: Figurinha 12, Ninguém Fica pra Trás, ganha} 12 
+ Ninguém Fica pra Trás 
+ ganhou no 38 
+ {aria-label: Figurinha 13, Sol de Dezembro, ainda não ganha: sai no nível 41} 
+ Sol de Dezembro 
+ sai no 41 
+ {aria-label: Figurinha 14, Largada Inteira, rara, sai no nível 45} 
+ Largada Inteira 
+ rara · sai no 45 
+ Faltam 4: saem nos níveis 41, 45, 46 e 50 do passe 
+[nota: últimos treinos (até antes da corrida de hoje)]
+ Últimos treinos {href: CFeed.dc.html} Histórico 
+ {aria-label: Últimos treinos} 
+ {href: CResumoTreino.dc.html} 
+ Corrida · 4,0 km {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} Qui, 26 · com Roger e Ana 
+ 26:48 +150 XP 
+ {href: CResumoTreino.dc.html} 
+ Corrida · 3,4 km Qua, 25 · sozinho 
+ 22:10 +100 XP 
+[nota: atalhos: evolução, salvos, chamar amigo e temas]
+ {aria-label: Atalhos} 
+ {href: CEvolucao.dc.html} 
+ Sua evolução 
+ {aria-label: Dicas e receitas salvas: 7} {href: CDicas.dc.html} 
+ 7 
+ Dicas salvas 
+ {aria-label: Chamar amigo pro grupo: vale 60 XP quando ele fizer o 1º treino} {href: CGrupo.dc.html} 
+ Chamar amigo +60 
+ {aria-label: Temas: 5 liberados} {href: CTemas.dc.html} 
+ Aa 
+ Temas 5 liberados 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

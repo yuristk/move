@@ -1,0 +1,79 @@
+[nota: barra de edição: Cancelar · título · Salvar (o único botão cheio da dobra)]
+ {href: CPainel.dc.html} Cancelar 
+ Editar Início 
+ {href: CPainel.dc.html} Salvar 
+ {aria-label: Modo da tela} 
+ Editar 
+ Ver como fica 
+[nota: um caminho só pra desfazer: o contador. Sem aviso flutuante no modo edição]
+ {aria-label: Desfazer a última mudança. 2 mudanças até agora} Desfazer 2 
+ Voltar ao padrão 
+ {aria-label: Marca de mudança} Segure a alça e arraste. O olho esconde sem apagar. A bolinha marca o que você mudou agora. 
+[nota: 1º Sequência · grande]
+ {aria-label: Sequência: 1º, grande, aparece no Início} 
+ {aria-label: Mover Sequência. Arraste ou use as setas} 
+ Sequência 1º · foto e os 7 dias 
+ {aria-label: Tamanho: Sequência} {aria-label: Pequeno, meia largura} {aria-label: Grande, largura toda} 
+ {aria-label: Sequência aparece no Início. Toque pra esconder} 
+ {src: /fotos/hero.jpg} 
+ 4 
+ semanas seguidas 3 de 4 nesta semana 
+[nota: 2º Treinar junto · grande]
+ {aria-label: Treinar junto: 2º, grande, aparece no Início} 
+ {aria-label: Mover Treinar junto. Arraste ou use as setas} 
+ Treinar junto 2º · treino e atalhos 
+ {aria-label: Tamanho: Treinar junto} {aria-label: Pequeno, meia largura} {aria-label: Grande, largura toda} 
+ {aria-label: Treinar junto aparece no Início. Toque pra esconder} 
+ Corrida das 6h15 em 25 min 
+ Entrar na corrida 
+ Entrar com QR Treinar sozinho 
+[nota: arrastando: a Dica do dia sobe pro 3º. O cartão sobe 12px e vai pra direita, o espaço de soltar aparece inteiro]
+ Solte aqui pra virar o 3º
+ {aria-label: Dica do dia: sendo arrastada para a 3ª posição} 
+ {aria-label: Soltando Dica do dia na 3ª posição} 
+ Dica do dia {aria-label: mudou agora} Era o 6º · subindo 
+ {aria-label: Tamanho: Dica do dia} {aria-label: Pequeno, meia largura} {aria-label: Grande, largura toda} 
+ {src: /fotos/ana.jpg} 
+ Antes de correr cedo Ana · orientação geral 
+[nota: 4º Passe da temporada · grande (era o 3º): "Passe · Nível 39", 110 de 190 XP, faltam 80 pro 40 e só o PRÓXIMO PRÊMIO GRÁTIS (nada de Premium no Início)]
+ {aria-label: Passe da temporada: 4º, grande, aparece no Início} 
+ {aria-label: Mover Passe da temporada. Arraste ou use as setas} 
+ Passe 4º · nível e prêmio 
+ {aria-label: Tamanho: Passe da temporada} {aria-label: Pequeno, meia largura} {aria-label: Grande, largura toda} 
+ {aria-label: Passe da temporada aparece no Início. Toque pra esconder} 
+ 39 Passe · Nível 39 Faltam 80 pro 40 110 / 190 XP 
+ Nível 40 ★ Reta Final Grátis: Turbo 24 h + medalha 
+[nota: 5º e 6º · pequenos lado a lado: a mesma barra, em duas linhas]
+ {aria-label: Desafio: 5º, pequeno, aparece no Início} 
+ {aria-label: Mover Desafio. Arraste ou use as setas} 
+ Desafio 5º · pequeno 
+ {aria-label: Tamanho: Desafio} {aria-label: Pequeno, meia largura} {aria-label: Grande, largura toda} 
+ {aria-label: Desafio aparece no Início. Toque pra esconder} 
+ 3 /4 treinos 
+ {aria-label: Próximo treino: 6º, pequeno, aparece no Início} 
+ {aria-label: Mover Próximo treino. Arraste ou use as setas} 
+ Próximo treino 6º · pequeno 
+ {aria-label: Tamanho: Próximo treino} {aria-label: Pequeno, meia largura} {aria-label: Grande, largura toda} 
+ {aria-label: Próximo treino aparece no Início. Toque pra esconder} 
+ Academia 
+ Terça, 18h30 
+[nota: escondidos: só a barra, olho riscado e onde o conteúdo continua]
+ {aria-label: Atividade do grupo: escondida agora} 
+ {aria-label: Mover Atividade do grupo. Arraste ou use as setas} 
+ Atividade do grupo {aria-label: mudou agora} Escondido · o pódio e o feed continuam em Grupos 
+ {aria-label: Atividade do grupo está escondida. Toque pra mostrar} 
+ {aria-label: Sua semana: escondida} 
+ {aria-label: Mover Sua semana. Arraste ou use as setas} 
+ Sua semana Escondido · seus números estão em Evolução 
+ {aria-label: Sua semana está escondida. Toque pra mostrar} 
+[nota: galeria de widgets (o Passe da temporada já está no Início, no 4º; aqui entram Água, Missões e Passos)]
+ Galeria de widgets 3 pra adicionar 
+ Água Copos que você marca, sem meta imposta 
+ {aria-label: Adicionar o widget Água} 
+ 5 prontas +140 
+ Missões As prontas e o Resgatar tudo 
+ {aria-label: Adicionar o widget Missões} 
+ Passos 
+ Precisa ligar a Saúde do celular. Só você vê. 
+ {href: CPermissoes.dc.html} Ligar a Saúde 
+ Os outros 8 já estão no seu Início, inclusive os 2 escondidos.

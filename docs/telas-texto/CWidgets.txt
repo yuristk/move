@@ -1,0 +1,66 @@
+{aria-label: Voltar pro Personalizar} {href: CPersonalizar.dc.html} 
+ Personalizar Na tela do celular 
+ Widgets, tela de bloqueio e ícone. Tudo segue o seu tema: Petróleo · Clássico . 
+[nota: widgets da tela inicial (iPhone e Android): prévia em tamanho real]
+[nota: background-color: var(--c-card) nos .c-os: nos temas de cartão chapado (Simply, Sóbrio, Preto e branco) o fundo em camadas do .c-os não vale e o widget ficava transparente sobre a foto]
+ Widgets 4 modelos 
+ {aria-label: Prévia da tela inicial com os widgets do TB3: sequência e próximo treino, passe, trio agora, saúde do dia e o ícone} 
+ {src: /fotos/noite.jpg} 
+ Trio das 6h 
+ 4 semanas 
+ Fecha hoje e vira 5 
+ Próximo 
+ Hoje, 6h15 
+ Corrida · Praça 
+ Entrar 
+ Passe 
+ Nível 39 
+ Faltam 80 pro 40 ★ Reta Final: Turbo 24 h + medalha 
+ Trio agora 
+ {src: /fotos/av8.jpg} Roger: cheguei 
+ {src: /fotos/ana.jpg} Ana: tô indo 
+ {src: /fotos/av4.jpg} Você: e aí? 
+ Saúde hoje 
+ 8 min se mexendo 
+ 940 passos 
+ 1 copo d’água 
+ Só você vê 
+ TB3 
+ Câmera 
+ Mapas 
+ Música 
+ Pra pôr: segure a tela inicial, toque em + e procure “TB3 Move Junto”. 
+[nota: tela de bloqueio durante o treino: Atividade ao Vivo + Ilha Dinâmica (iPhone) e notificação contínua (Android)]
+ Durante o treino tela de bloqueio 
+ {aria-label: Prévia da tela de bloqueio durante a corrida: ilha com 2,4 km, atividade ao vivo do iPhone e notificação contínua do Android} 
+ {src: /fotos/movimento.jpg} 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ 2,4 km 
+ iPhone 
+ Corrida das 6h15 ao vivo 
+ 2,4 km juntos 
+ 14:54 tempo 
+ 6:12 ritmo /km 
+ Roger e Ana com você · meta 5 km 
+ Android 
+ TB3 Move Junto · agora 
+ Correndo com Roger e Ana · 2,4 km 
+ 14:54 · ritmo 6:12/km 
+ Pausar Finalizar 
+ {aria-label: Privacidade na tela de bloqueio} 
+ Esconder nomes na tela de bloqueio {aria-label: Esconder nomes na tela de bloqueio} 
+ Aparecem só números e nomes do grupo. Mapa e localização, nunca. 
+[nota: ícone do app: dos temas, escuro e tingido do iOS, temático do Android]
+ Ícone do app {aria-label: Ver todos os ícones, inclusive os do passe} {href: CIcones.dc.html} Ver todos 
+ {aria-label: Ícone do app} 
+ {aria-label: Ícone Petróleo, segue o tema} Petróleo do tema 
+ {aria-label: Ícone escuro do iOS. Em uso} Escuro iOS 
+ {aria-label: Ícone tingido do iOS: um tom só, na cor que você usa no celular} Tingido iOS 
+ {aria-label: Ícone temático do Android: segue a cor do seu papel de parede} Temático Android 
+ {aria-label: Ícone Simply, grátis} Simply grátis 
+ {aria-label: Ícone Preto e branco, grátis} Preto e branco grátis 
+ {aria-label: Ícone Neon, ganho no nível 30 do passe} Neon ganho 
+ {aria-label: Ícone Brasa, do tema exclusivo da trilha Premium, nível 20} Brasa Premium 
+[nota: aviso do ajuste solto: some em 6 s]
+ Ícone Escuro aplicado 
+ Desfazer

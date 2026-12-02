@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Modo de jogo</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 1700px">
+
+  <!-- topo com foto: texto branco sobre a foto escurecida; a foto some no fundo do tema (vale pra todos os temas) -->
+  <div data-photo="" style="position: relative; flex: none; margin: -52px -18px -30px; padding: 22px 18px 38px; display: flex; flex-direction: column; gap: 2px">
+    <div aria-hidden="true" style="position: absolute; inset: 0; -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 calc(100% - 48px), rgba(0,0,0,0) 100%); mask-image: linear-gradient(180deg, #000 0%, #000 calc(100% - 48px), rgba(0,0,0,0) 100%)">
+      <img src="/fotos/selfie.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 24%">
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,.5) 50%, rgba(0,0,0,.66) 100%)"></div>
+    </div>
+    <div class="c-hd" style="position: relative">
+      <a class="c-bk" href="CPersonalizar.dc.html" aria-label="Voltar pro Personalizar" style="color: #FFFFFF"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <span class="c-lbl c-f1" style="color: #FFFFFF">Modo de jogo</span>
+      <img class="c-av m" src="/fotos/av4.jpg" alt="Foto do Yuri" style="border-color: #FFFFFF">
+    </div>
+    <div class="c-col" style="position: relative; gap: 6px; margin-top: 2px">
+      <h1 class="c-d c-h1" style="color: #FFFFFF">Quanto de jogo, Yuri?</h1>
+      <p class="c-sm" style="color: #FFFFFF; max-width: 320px">Você escolhe o que aparece. Vale na hora.</p>
+    </div>
+  </div>
+
+  <!-- os três modos: cada um com a prévia do Início (no tema que estiver em uso) e a lista do que aparece -->
+  <div class="c-col" role="radiogroup" aria-label="Modo de jogo" style="gap: 10px; position: relative">
+
+    <!-- Zen -->
+    <button type="button" class="c-opt" role="radio" aria-checked="false" aria-label="Zen: só treino e grupo" aria-describedby="m-zen" style="justify-content: flex-start; align-items: stretch; text-align: left; gap: 12px; padding: 8px 12px 8px 8px; border-radius: var(--c-r)">
+      <span class="c-mini sm" aria-hidden="true" style="display: block; width: 84px; padding: 4px; border-radius: 18px; box-shadow: 0 0 0 1px var(--c-line2)">
+        <span class="c-scope" style="height: 138px; border-radius: 14px; padding: 7px 5px 0; gap: 4px">
+          <span class="c-row" style="gap: 4px"><img src="/fotos/av4.jpg" alt="" style="width: 10px; height: 10px; border-radius: 50%; object-fit: cover; border: 1px solid var(--c-text)"><span class="c-col" style="gap: 2px; flex: 1"><i class="c-sk m" style="width: 50%; height: 2px"></i><i class="c-sk" style="width: 70%; height: 3px"></i></span></span>
+          <span class="c-sk card" style="gap: 4px; padding: 4px 5px 5px">
+            <i class="c-sk" style="width: 62%; height: 4px"></i>
+            <i class="c-sk m" style="width: 44%; height: 3px"></i>
+            <i class="c-sk btn" style="height: 10px"></i>
+          </span>
+          <span class="c-sk card" style="gap: 4px; padding: 4px 5px 5px">
+            <i class="c-sk m" style="width: 40%; height: 3px"></i>
+            <i class="c-sk" style="width: 58%; height: 4px"></i>
+            <span class="c-row" style="gap: 3px"><i class="c-sk" style="flex: 1; height: 6px; background: transparent; border: 1px solid var(--c-line2); border-radius: 4px"></i><i class="c-sk" style="flex: 1; height: 6px; background: transparent; border: 1px solid var(--c-line2); border-radius: 4px"></i></span>
+          </span>
+          <span class="c-sk card inv" style="flex-direction: row; align-items: center; gap: 4px; padding: 4px 5px"><img src="/fotos/ana.jpg" alt="" style="width: 10px; height: 10px; border-radius: 50%; object-fit: cover; flex: none"><span class="c-col" style="gap: 3px; flex: 1"><i class="c-sk" style="width: 80%; height: 3px; background: var(--c-inv-text)"></i><i class="c-sk" style="width: 55%; height: 3px; background: var(--c-inv-mute)"></i></span></span>
+          <span class="c-sk nav" style="margin: auto -5px 0; height: 16px; padding: 0 7px"><i class="on" style="width: 8px; height: 8px"></i><i style="width: 8px; height: 8px"></i><i class="go" style="width: 13px; height: 13px"></i><i style="width: 8px; height: 8px"></i><i style="width: 8px; height: 8px"></i></span>
+        </span>
+      </span>
+      <span class="c-col c-f1" style="gap: 8px; padding-top: 2px">
+        <span class="c-row" style="gap: 8px; align-items: flex-start">
+          <span class="c-col c-f1" style="gap: 1px">
+            <span class="c-row" style="gap: 6px; color: var(--c-text)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg><span class="c-d c-h3">Zen</span></span>
+            <span class="c-xs c-mute">Só treino e grupo</span>
+          </span>
+          <span class="c-ck" aria-hidden="true"></span>
+        </span>
+        <span class="c-col" id="m-zen" style="gap: 5px; color: var(--c-text); font-weight: 400">
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M5 12l5 5 9-10"></path></svg>Treinos, grupo, desafio e dicas</span>
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--c-mute)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M3 3l18 18M10.6 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.8 8.3 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg>XP conta por trás, sem aparecer</span>
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--c-mute)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5L12 7l2.5-2.5M9.5 19.5L12 17l2.5 2.5"></path></svg>Prazo dos prêmios físicos congelado</span>
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--c-mute)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"></path></svg>Prêmio guardado? Um aviso só</span>
+        </span>
+      </span>
+    </button>
+
+    <!-- Leve -->
+    <button type="button" class="c-opt" role="radio" aria-checked="false" aria-label="Leve: sequência e figurinhas" aria-describedby="m-leve" style="justify-content: flex-start; align-items: stretch; text-align: left; gap: 12px; padding: 8px 12px 8px 8px; border-radius: var(--c-r)">
+      <span class="c-mini sm" aria-hidden="true" style="display: block; width: 84px; padding: 4px; border-radius: 18px; box-shadow: 0 0 0 1px var(--c-line2)">
+        <span class="c-scope" style="height: 138px; border-radius: 14px; padding: 7px 5px 0; gap: 4px">
+          <span class="c-row" style="gap: 4px"><img src="/fotos/av4.jpg" alt="" style="width: 10px; height: 10px; border-radius: 50%; object-fit: cover; border: 1px solid var(--c-text)"><span class="c-col" style="gap: 2px; flex: 1"><i class="c-sk m" style="width: 50%; height: 2px"></i><i class="c-sk" style="width: 70%; height: 3px"></i></span></span>
+          <span class="c-sk card hi" style="padding: 0; overflow: hidden; gap: 0">
+            <span style="position: relative; display: block; height: 20px"><img src="/fotos/hero.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%"><i class="c-sk f" style="position: absolute; left: 5px; bottom: 3px; width: 6px; height: 11px; border-radius: 2px"></i><i class="c-sk" style="position: absolute; left: 14px; bottom: 5px; width: 28px; height: 4px; background: #FFFFFF"></i></span>
+            <span class="c-row" style="gap: 2px; padding: 3px 4px; justify-content: space-between"><i class="c-sk dot g" style="width: 6px; height: 6px"></i><i class="c-sk dot" style="width: 6px; height: 6px; background: var(--c-card2)"></i><i class="c-sk dot s" style="width: 6px; height: 6px"></i><i class="c-sk dot g" style="width: 6px; height: 6px"></i><i class="c-sk dot" style="width: 6px; height: 6px; background: var(--c-card2)"></i><i class="c-sk dot" style="width: 6px; height: 6px; background: transparent; border: 1px dashed var(--c-text)"></i><i class="c-sk dot" style="width: 6px; height: 6px; background: var(--c-card2)"></i></span>
+          </span>
+          <i class="c-sk btn" style="height: 10px"></i>
+          <span class="c-sk card" style="flex-direction: row; align-items: center; gap: 5px; padding: 3px 5px">
+            <span style="width: 13px; height: 13px; flex: none; border-radius: 4px; border: 1.5px dashed color-mix(in srgb, var(--c-text) 70%, transparent); background: color-mix(in srgb, var(--c-fire) 45%, transparent); transform: rotate(calc(-10deg * var(--c-tilt)))"></span>
+            <span class="c-col" style="gap: 3px; flex: 1"><i class="c-sk" style="width: 78%; height: 3px"></i><i class="c-sk m" style="width: 52%; height: 3px"></i></span>
+          </span>
+          <span class="c-sk card" style="flex-direction: row; align-items: center; gap: 5px; padding: 3px 5px">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 12v8h16v-8M3 8h18v4H3zM12 8v12M12 8c-1.5-3.5-6-4-6-1.2C6 8 9 8 12 8zM12 8c1.5-3.5 6-4 6-1.2C18 8 15 8 12 8z"></path></svg>
+            <span class="c-row" style="gap: 2px; flex: 1"><i class="c-sk g" style="flex: 1; height: 4px"></i><i class="c-sk g" style="flex: 1; height: 4px"></i><i class="c-sk m" style="flex: 1; height: 4px; opacity: .35"></i><i class="c-sk m" style="flex: 1; height: 4px; opacity: .35"></i></span>
+          </span>
+          <span class="c-sk nav" style="margin: auto -5px 0; height: 16px; padding: 0 7px"><i class="on" style="width: 8px; height: 8px"></i><i style="width: 8px; height: 8px"></i><i class="go" style="width: 13px; height: 13px"></i><i style="width: 8px; height: 8px"></i><i style="width: 8px; height: 8px"></i></span>
+        </span>
+      </span>
+      <span class="c-col c-f1" style="gap: 8px; padding-top: 2px">
+        <span class="c-row" style="gap: 8px; align-items: flex-start">
+          <span class="c-col c-f1" style="gap: 1px">
+            <span class="c-row" style="gap: 6px; color: var(--c-text)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg><span class="c-d c-h3">Leve</span></span>
+            <span class="c-xs c-mute">Sequência e figurinhas</span>
+          </span>
+          <span class="c-ck" aria-hidden="true"></span>
+        </span>
+        <span class="c-col" id="m-leve" style="gap: 5px; color: var(--c-text); font-weight: 400">
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M5 12l5 5 9-10"></path></svg>Sequência do grupo e figurinhas</span>
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M5 12l5 5 9-10"></path></svg>Do passe, só os prêmios de verdade</span>
+          <span class="c-xs" style="align-self: flex-start; margin-left: 21px; padding: 4px 9px; border-radius: 10px; background: var(--c-card2); line-height: 1.3; font-weight: 500"><span class="c-mute">Fala em treinos:</span> “faltam uns 3 treinos pra pulseira”</span>
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--c-mute)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M3 3l18 18M10.6 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.8 8.3 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg>Sem número de XP, nível ou pódio</span>
+        </span>
+      </span>
+    </button>
+
+    <!-- Completo (padrão, em uso) -->
+    <button type="button" class="c-opt on" role="radio" aria-checked="true" aria-label="Completo, o padrão: XP, passe e pódio de presença. Em uso" aria-describedby="m-completo" style="justify-content: flex-start; align-items: stretch; text-align: left; gap: 12px; padding: 8px 12px 8px 8px; border-radius: var(--c-r)">
+      <span class="c-mini sm" aria-hidden="true" style="display: block; width: 84px; padding: 4px; border-radius: 18px; box-shadow: 0 0 0 1px var(--c-line2)">
+        <span class="c-scope" style="height: 138px; border-radius: 14px; padding: 7px 5px 0; gap: 3px">
+          <span class="c-row" style="gap: 4px"><img src="/fotos/av4.jpg" alt="" style="width: 10px; height: 10px; border-radius: 50%; object-fit: cover; border: 1px solid var(--c-text)"><span class="c-col" style="gap: 2px; flex: 1"><i class="c-sk m" style="width: 50%; height: 2px"></i><i class="c-sk" style="width: 70%; height: 3px"></i></span></span>
+          <span class="c-sk card hi" style="padding: 0; overflow: hidden; gap: 0">
+            <span style="position: relative; display: block; height: 20px"><img src="/fotos/hero.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%"><i class="c-sk f" style="position: absolute; left: 5px; bottom: 3px; width: 6px; height: 11px; border-radius: 2px"></i><i class="c-sk" style="position: absolute; left: 14px; bottom: 5px; width: 28px; height: 4px; background: #FFFFFF"></i></span>
+            <span class="c-row" style="gap: 2px; padding: 3px 4px; justify-content: space-between"><i class="c-sk dot g" style="width: 6px; height: 6px"></i><i class="c-sk dot" style="width: 6px; height: 6px; background: var(--c-card2)"></i><i class="c-sk dot s" style="width: 6px; height: 6px"></i><i class="c-sk dot g" style="width: 6px; height: 6px"></i><i class="c-sk dot" style="width: 6px; height: 6px; background: var(--c-card2)"></i><i class="c-sk dot" style="width: 6px; height: 6px; background: transparent; border: 1px dashed var(--c-text)"></i><i class="c-sk dot" style="width: 6px; height: 6px; background: var(--c-card2)"></i></span>
+          </span>
+          <i class="c-sk btn" style="height: 10px"></i>
+          <span class="c-sk card" style="flex-direction: row; align-items: center; gap: 5px; padding: 2px 5px">
+            <span class="c-lvl" style="--s: 12px"></span>
+            <span class="c-col" style="gap: 3px; flex: 1"><i class="c-sk" style="width: 55%; height: 3px"></i><span class="c-xp" style="height: 5px; border-radius: 3px"><i style="width: 88%; min-width: 0; border-radius: 3px"></i></span></span>
+          </span>
+          <span class="c-sk card" style="flex-direction: row; align-items: flex-end; gap: 3px; padding: 3px 5px 0">
+            <span class="c-col c-ctr" style="gap: 2px; flex: 1"><img src="/fotos/ana.jpg" alt="" style="width: 9px; height: 9px; border-radius: 50%; object-fit: cover"><i style="display: block; width: 100%; height: 8px; border-radius: 3px 3px 0 0; background: var(--c-card2)"></i></span>
+            <span class="c-col c-ctr" style="gap: 2px; flex: 1"><img src="/fotos/av8.jpg" alt="" style="width: 9px; height: 9px; border-radius: 50%; object-fit: cover"><i style="display: block; width: 100%; height: 10px; border-radius: 3px 3px 0 0; background: var(--c-card2)"></i></span>
+            <span class="c-col c-ctr" style="gap: 2px; flex: 1"><img src="/fotos/av4.jpg" alt="" style="width: 9px; height: 9px; border-radius: 50%; object-fit: cover"><i style="display: block; width: 100%; height: 5px; border-radius: 3px 3px 0 0; background: var(--c-acc)"></i></span>
+          </span>
+          <span class="c-sk nav" style="margin: auto -5px 0; height: 16px; padding: 0 7px"><i class="on" style="width: 8px; height: 8px"></i><i style="width: 8px; height: 8px"></i><i class="go" style="width: 13px; height: 13px"></i><i style="width: 8px; height: 8px"></i><i style="width: 8px; height: 8px"></i></span>
+        </span>
+      </span>
+      <span class="c-col c-f1" style="gap: 8px; padding-top: 2px">
+        <span class="c-row" style="gap: 8px; align-items: flex-start">
+          <span class="c-col c-f1" style="gap: 1px">
+            <span class="c-row" style="gap: 6px; color: var(--c-text)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"></path><path d="M8.5 13.5L12 10l3.5 3.5"></path></svg><span class="c-d c-h3">Completo</span><span class="c-tag" style="height: 22px">Padrão</span></span>
+            <span class="c-xs" style="color: var(--c-text); font-weight: 600">Em uso</span>
+          </span>
+          <span class="c-ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>
+        </span>
+        <span class="c-col" id="m-completo" style="gap: 5px; color: var(--c-text); font-weight: 400">
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M5 12l5 5 9-10"></path></svg>XP e passe: nível 39 de 50</span>
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M5 12l5 5 9-10"></path></svg>Missões e a trilha inteira</span>
+          <span class="c-row c-xs" style="gap: 7px; align-items: flex-start; line-height: 1.3"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><path d="M5 12l5 5 9-10"></path></svg>Pódio de presença do mês</span>
+          <span class="c-row c-xs c-wrap" style="gap: 4px 8px; margin-top: 1px"><span>Corrida de hoje vale</span><span class="c-xptag">+270 XP</span></span>
+        </span>
+      </span>
+    </button>
+  </div>
+
+  <!-- camada de jogo: trocar não apaga nada (o que fica guardado em qualquer modo) -->
+  <section class="c-card flat" aria-label="Trocar de modo não apaga nada" style="flex-direction: row; align-items: center; gap: 12px; padding: 10px 14px">
+    <span class="c-lvl" role="img" aria-label="Passe nível 39" style="--s: 36px"><b>39</b></span>
+    <span class="c-col c-f1" style="gap: 2px">
+      <span class="c-sm c-b">Trocar não apaga nada</span>
+      <span class="c-xs c-mute"><b class="c-ta c-tn">6.620 XP</b> · passe no <b style="color: var(--c-text)">39</b> · álbum <b class="c-tn" style="color: var(--c-text)">12/16</b> · sequência de <b class="c-tf">4 semanas</b>: tudo guardado</span>
+    </span>
+  </section>
+
+  <!-- pódio de presença: aparecer ou não (só no Completo) -->
+  <div class="c-sec"><h2 class="c-st">Pódio de presença</h2><span class="c-tag" style="height: 24px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--c-acc-t)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"></path></svg>Só no Completo</span></div>
+  <section class="c-card" aria-label="Pódio de presença" style="gap: 6px; padding: 14px 14px 4px">
+    <div class="c-row" style="gap: 14px; align-items: flex-end">
+      <div class="c-pod c-f1" role="img" aria-label="Quem mais apareceu em novembro: Roger 13 treinos, Ana 12, você 11" style="gap: 6px">
+        <div style="gap: 4px">
+          <div style="position: relative"><img class="c-av s g" src="/fotos/ana.jpg" alt=""><span class="c-badge" style="min-width: 20px; height: 20px; right: -8px; bottom: -4px">2º</span></div>
+          <div class="c-step p2" style="min-height: 0; padding: 7px 4px 6px"><b style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">12</b><span>Ana</span></div>
+        </div>
+        <div style="gap: 4px">
+          <div style="position: relative"><img class="c-av s g" src="/fotos/av8.jpg" alt=""><span class="c-badge" style="min-width: 20px; height: 20px; right: -8px; bottom: -4px">1º</span></div>
+          <div class="c-step p1" style="min-height: 0; padding: 12px 4px 6px"><b style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">13</b><span>Roger</span></div>
+        </div>
+        <div style="gap: 4px">
+          <div style="position: relative"><img class="c-av s me" src="/fotos/av4.jpg" alt=""><span class="c-badge" style="min-width: 20px; height: 20px; right: -8px; bottom: -4px">3º</span></div>
+          <div class="c-step p3 me" style="min-height: 0; padding: 4px 4px 6px"><b style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">11</b><span class="c-ta" style="font-weight: 700">Você</span></div>
+        </div>
+      </div>
+      <div class="c-col" style="width: 112px; gap: 4px; padding-bottom: 4px">
+        <span class="c-sm c-b" style="line-height: 1.25">Só presença conta</span>
+        <span class="c-xs c-mute" style="line-height: 1.35">Treinos de novembro. Nunca ritmo, km ou peso.</span>
+      </div>
+    </div>
+    <hr class="c-hr" style="margin-top: 8px">
+    <div class="c-row" style="gap: 12px; min-height: 52px">
+      <span class="c-lico g"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20v-6h6v6M9 20V8h6v12M15 20v-9h6v9M2 20h20"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Aparecer no pódio</span><span class="c-xs c-mute">Fora dele, tudo conta igual</span></span>
+      <button type="button" class="c-sw on" aria-pressed="true" aria-label="Aparecer no pódio de presença do grupo"></button>
+    </div>
+  </section>
+
+  <!-- passe: grátis em cima, régua no meio, Premium embaixo; e a opção de esconder as prévias Premium -->
+  <div class="c-sec"><h2 class="c-st">Passe da temporada</h2><a class="c-lk" href="CPasse.dc.html">Ver passe<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a></div>
+  <section class="c-card" aria-label="Passe da temporada e prévias Premium" style="gap: 10px; padding: 14px 14px 10px">
+    <div class="c-row c-sb c-xs" style="gap: 8px; margin-bottom: -2px"><span><b class="c-tn">Nível 39</b><span class="c-mute"> de 50 · Temporada 1</span></span><span class="c-ta c-b c-tn">faltam 80 XP pro 40</span></div>
+    <div role="img" aria-label="Trecho da trilha, níveis 37 a 41. Grátis em cima: 37, título Motor da Largada, ganho; 38, figurinha Ninguém Fica pra Trás, 12 de 16, ganha; 39, adesivos, ganhos, você está aqui; 40, marco Reta Final, Turbo 24 h e medalha, faltam 80 XP; 41, figurinha Sol de Dezembro. Premium embaixo: 38, figurinha Ouro Japeri, alcançado, disponível no Premium; 40, tema Noite Dourada, Premium" style="display: grid; grid-template-columns: 50px repeat(5, minmax(0, 1fr)); gap: 5px; align-items: center">
+      <span class="c-xs c-b">Grátis</span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; background: var(--c-sel-soft); color: var(--c-sel-t)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="10" rx="3"></rect><path d="M7 12h10"></path></svg><i aria-hidden="true" style="position: absolute; right: 3px; bottom: 3px; width: 15px; height: 15px; border-radius: 50%; background: var(--c-sel); color: var(--c-sel-ink); display: flex; align-items: center; justify-content: center"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></i></span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; background: var(--c-sel-soft)"><span class="c-fig g flat" style="width: 26px; height: 26px; border-width: 2px; border-radius: 8px; padding: 0; gap: 0; box-shadow: none"><span class="c-num" style="font-size: 12px">12</span></span><i aria-hidden="true" style="position: absolute; right: 3px; bottom: 3px; width: 15px; height: 15px; border-radius: 50%; background: var(--c-sel); color: var(--c-sel-ink); display: flex; align-items: center; justify-content: center"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></i></span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; background: var(--c-sel-soft); color: var(--c-sel-t); box-shadow: inset 0 0 0 1.5px var(--c-acc-line)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6.5A2.5 2.5 0 0 1 7.5 4h9A2.5 2.5 0 0 1 19 6.5V13l-6 6H7.5A2.5 2.5 0 0 1 5 16.5z"></path><path d="M19 13h-3.5a2.5 2.5 0 0 0-2.5 2.5V19"></path><path d="M9 12.2c.9.9 2.4 1 3.4.3"></path><path d="M9.2 9h.01M14.2 9h.01"></path></svg><i aria-hidden="true" style="position: absolute; right: 3px; bottom: 3px; width: 15px; height: 15px; border-radius: 50%; background: var(--c-sel); color: var(--c-sel-ink); display: flex; align-items: center; justify-content: center"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></i></span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; gap: 2px; background: var(--c-acc-soft); color: var(--c-acc-t); border: 1.5px dashed var(--c-acc)"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2.5L5 13.5h6l-1 8 8.5-11.5h-6z"></path></svg><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="6"></circle><path d="M9 3l3 5 3-5"></path></svg></span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; border: 1.5px dashed var(--c-line2)"><span class="c-fig g flat" style="width: 26px; height: 26px; border-width: 2px; border-radius: 8px; padding: 0; gap: 0; box-shadow: none"><span class="c-num" style="font-size: 12px">13</span></span></span>
+      <span></span>
+      <span style="grid-column: 2 / -1; position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; height: 32px; align-items: center; justify-items: center">
+        <i style="position: absolute; left: 0; right: 0; top: 14px; height: 4px; border-radius: 2px; background: var(--c-card2)"></i>
+        <i style="position: absolute; left: 0; width: 50%; top: 14px; height: 4px; border-radius: 2px; background: var(--c-acc)"></i>
+        <i style="position: absolute; left: 50%; width: 20%; top: 14px; height: 4px; background: repeating-linear-gradient(90deg, var(--c-acc) 0 5px, transparent 5px 9px)"></i>
+        <span style="display: flex; align-items: center; justify-content: center; position: relative; z-index: 1; width: 22px; height: 22px; border-radius: 50%; font: 700 calc(11px * var(--c-fs))/1 var(--c-font); font-variant-numeric: tabular-nums; background: var(--c-acc); color: var(--c-acc-ink)">37</span>
+        <span style="display: flex; align-items: center; justify-content: center; position: relative; z-index: 1; width: 22px; height: 22px; border-radius: 50%; font: 700 calc(11px * var(--c-fs))/1 var(--c-font); font-variant-numeric: tabular-nums; background: var(--c-acc); color: var(--c-acc-ink)">38</span>
+        <span style="position: relative; z-index: 1; display: flex"><img class="c-av a" src="/fotos/av4.jpg" alt="" style="width: 30px; height: 30px; border-width: 2.5px"></span>
+        <span style="display: flex; align-items: center; justify-content: center; position: relative; z-index: 1; width: 22px; height: 22px; border-radius: 50%; font: 700 calc(11px * var(--c-fs))/1 var(--c-font); font-variant-numeric: tabular-nums; width: 24px; height: 24px; background: var(--c-card); border: 1.5px dashed var(--c-acc); color: var(--c-acc-t)">40</span>
+        <span style="display: flex; align-items: center; justify-content: center; position: relative; z-index: 1; width: 22px; height: 22px; border-radius: 50%; font: 700 calc(11px * var(--c-fs))/1 var(--c-font); font-variant-numeric: tabular-nums; background: var(--c-card); border: 1.5px solid var(--c-line2); color: var(--c-mute)">41</span>
+      </span>
+      <span class="c-xs c-mute">Premium</span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; border: 1.5px dashed var(--c-line)"><i style="width: 5px; height: 5px; border-radius: 50%; background: var(--c-line2)"></i></span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; background: var(--c-card2)"><span class="c-scope t-brasa a-laranja" style="background: none; display: flex"><span class="c-fig g flat" style="width: 26px; height: 26px; border-width: 2px; border-radius: 8px; padding: 0; gap: 0; box-shadow: none"><span class="c-num" style="font-size: 12px">8</span></span></span><i aria-hidden="true" style="position: absolute; right: 3px; bottom: 3px; z-index: 2; width: 16px; height: 16px; border-radius: 50%; background: var(--c-inv); color: var(--c-inv-text); display: flex; align-items: center; justify-content: center"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></i></span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; border: 1.5px dashed var(--c-line)"><i style="width: 5px; height: 5px; border-radius: 50%; background: var(--c-line2)"></i></span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; border: 1.5px dashed var(--c-line2)"><span class="c-scope t-brasa a-laranja" style="position: absolute; inset: 3px; border-radius: 7px; overflow: hidden; display: flex; align-items: center; justify-content: center"><img src="/fotos/noite.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55"><span class="c-d" style="position: relative; font-size: 17px; line-height: 1; color: var(--c-grp)">Aa</span></span><i aria-hidden="true" style="position: absolute; right: 3px; bottom: 3px; z-index: 2; width: 16px; height: 16px; border-radius: 50%; background: var(--c-inv); color: var(--c-inv-text); display: flex; align-items: center; justify-content: center"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></i></span>
+      <span style="height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; position: relative; border: 1.5px dashed var(--c-line)"><i style="width: 5px; height: 5px; border-radius: 50%; background: var(--c-line2)"></i></span>
+    </div>
+    <p class="c-row c-xs c-mute" style="gap: 7px; margin-top: -2px; align-items: flex-start; line-height: 1.35"><span aria-hidden="true" style="width: 16px; height: 16px; flex: none; border-radius: 50%; background: var(--c-inv); color: var(--c-inv-text); display: flex; align-items: center; justify-content: center"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span><span>No 38: alcançado · disponível no Premium. O XP é igual pra todo mundo.</span></p>
+    <hr class="c-hr" style="margin-top: 4px">
+    <div class="c-row" style="gap: 12px; min-height: 56px; margin-bottom: -4px">
+      <span class="c-lico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.8 8.3 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Ocultar prévias Premium</span><span class="c-xs c-mute">A faixa de baixo do Passe some</span></span>
+      <button type="button" class="c-sw" aria-pressed="false" aria-label="Ocultar prévias Premium no passe"></button>
+    </div>
+  </section>
+
+  <!-- sons e vibração das conquistas (o Yuri desligou o som: a linha leva o selo Personalizado) -->
+  <div class="c-sec"><h2 class="c-st">Sons e vibração</h2><span class="c-xs c-mute">1 de 2 ligado</span></div>
+  <section class="c-list" aria-label="Sons e vibração das conquistas">
+    <div class="c-li" style="min-height: 60px">
+      <span class="c-lico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z"></path><path d="M17 9.5l4.5 5M21.5 9.5l-4.5 5"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 4px; align-items: flex-start"><span class="c-b">Som de conquista</span><span class="c-custom" style="height: 20px">Personalizado</span></span>
+      <button type="button" class="c-lk" aria-label="Ouvir o som de conquista" style="padding: 0 6px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5l11 7-11 7z"></path></svg>Ouvir</button>
+      <button type="button" class="c-sw" aria-pressed="false" aria-label="Som de conquista"></button>
+    </div>
+    <div class="c-li" style="min-height: 60px">
+      <span class="c-lico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="8" height="16" rx="2"></rect><path d="M4.5 8v8M19.5 8v8M2 10.5v3M22 10.5v3"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Vibração de conquista</span><span class="c-xs c-mute">Leve, e nunca durante o treino</span></span>
+      <button type="button" class="c-sw on" aria-pressed="true" aria-label="Vibração de conquista"></button>
+    </div>
+  </section>
+  <!-- mais sobre o jogo; o resto dos ajustes (quem vê, localização, avisos, dados) mora no CConfig -->
+  <div class="c-row c-sb" style="margin-top: -6px">
+    <a class="c-lk" href="CMissoes.dc.html">Como o XP é contado<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+    <a class="c-lk" href="CConfig.dc.html">Privacidade e avisos<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+  </div>
+
+  <!-- voltar ao padrão -->
+  <button type="button" class="c-btn ln in sm" style="gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg>Voltar ao padrão</button>
+  <p class="c-xs c-mute" style="text-align: center; margin-top: -6px">Completo, com som e vibração. Treinos e XP não mudam.</p>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1700}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

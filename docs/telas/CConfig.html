@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Privacidade e ajustes</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 1850px">
+
+  <!-- topo com foto: texto branco sobre a foto escurecida; a foto some no fundo do tema (vale pra todos os temas) -->
+  <div data-photo="" style="position: relative; flex: none; margin: -52px -18px -36px; padding: 36px 18px 44px; display: flex; flex-direction: column; gap: 4px">
+    <div aria-hidden="true" style="position: absolute; inset: 0; -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 calc(100% - 48px), rgba(0,0,0,0) 100%); mask-image: linear-gradient(180deg, #000 0%, #000 calc(100% - 48px), rgba(0,0,0,0) 100%)">
+      <img src="/fotos/casal.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 34%">
+      <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.46) 55%, rgba(0,0,0,.6) 100%)"></div>
+    </div>
+    <div class="c-hd" style="position: relative">
+      <a class="c-bk" href="CPerfil.dc.html" aria-label="Voltar pro perfil" style="color: #FFFFFF"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <span class="c-lbl c-f1" style="color: #FFFFFF">Privacidade e ajustes</span>
+      <span style="position: relative; flex: none; display: flex">
+        <img class="c-av m" src="/fotos/av4.jpg" alt="Foto do Yuri" style="border-color: #FFFFFF">
+        <span aria-hidden="true" style="position: absolute; right: -5px; bottom: -4px; width: 24px; height: 24px; border-radius: 50%; background: var(--c-sel); color: var(--c-sel-ink); border: 2px solid #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg></span>
+      </span>
+    </div>
+    <div class="c-col" style="position: relative; gap: 4px">
+      <h1 class="c-d c-h1" style="color: #FFFFFF">Seu treino, suas regras</h1>
+      <p class="c-sm" style="color: #FFFFFF">Você escolhe quem vê e o que aparece. Vale na hora.</p>
+    </div>
+  </div>
+
+  <!-- entrada em destaque pra central de personalização (a central é o CPersonalizar; aqui só o resumo do que está em uso) -->
+  <a class="c-card hi" href="CPersonalizar.dc.html" aria-label="Aparência: tema Petróleo, paleta Clássico, modo Completo. Sóbrio e Neon ganhos no passe. Abrir Personalizar" style="flex-direction: row; align-items: center; gap: 14px; padding: 12px 8px 12px 12px; z-index: 1">
+    <span class="c-tprev" aria-hidden="true" style="width: 86px; height: 74px; flex: none; background: var(--c-bg-img), var(--c-bg); border-color: var(--c-line2)">
+      <span class="c-row c-sb"><span class="c-d">Aa</span><i class="c-tbtn"></i></span>
+      <span class="c-tcard"><i class="c-sk dot g"></i><i class="c-sk dot s"></i><i class="c-sk m" style="flex: 1; height: 4px"></i></span>
+    </span>
+    <span class="c-col c-f1" style="gap: 3px">
+      <span class="c-lbl">Aparência</span>
+      <span class="c-d c-h3">Tema, cores e seu Início</span>
+      <span class="c-xs c-mute">Petróleo · Clássico · Completo</span>
+      <span class="c-row c-xs c-b c-ta" style="gap: 5px; margin-top: 1px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"></path><path d="M14 7v2M14 12v1M14 16v1"></path></svg>2 temas ganhos no passe</span>
+    </span>
+    <svg class="c-chev" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+  </a>
+
+  <!-- quem vê seus treinos -->
+  <div class="c-sec"><h2 class="c-st">Quem vê seus treinos</h2></div>
+  <section class="c-card" aria-label="Quem vê seus treinos" style="gap: 12px; padding: 14px">
+    <div class="c-g3" role="radiogroup" aria-label="Quem vê seus treinos">
+      <button type="button" class="c-opt col on" role="radio" aria-checked="true" style="min-height: 62px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="2.6"></circle><circle cx="5.5" cy="10" r="2.2"></circle><circle cx="18.5" cy="10" r="2.2"></circle><path d="M7.5 20c.4-3 2.2-4.5 4.5-4.5s4.1 1.5 4.5 4.5M2 19c.3-2 1.5-3.2 3.5-3.2M22 19c-.3-2-1.5-3.2-3.5-3.2"></path></svg>Meus grupos</button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" style="min-height: 62px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="9" r="3"></circle><circle cx="16" cy="9" r="3"></circle><path d="M2 20c.5-3 3-4.5 6-4.5s5.5 1.5 6 4.5M14.5 15.6c.5-.1 1-.1 1.5-.1 3 0 5.5 1.5 6 4.5"></path></svg>Amigos</button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" style="min-height: 62px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Só eu</button>
+    </div>
+    <div class="c-row" style="gap: 12px; padding-top: 12px; border-top: var(--c-bw) solid var(--c-div)">
+      <div class="c-stk"><img class="c-av s g" src="/fotos/av8.jpg" alt="Roger"><img class="c-av s g" src="/fotos/ana.jpg" alt="Ana"><img class="c-av s g" src="/fotos/av6.jpg" alt="Jú"></div>
+      <div class="c-col c-f1" style="gap: 1px"><span class="c-sm"><b>Roger, Ana e Jú</b> veem agora</span><span class="c-xs c-mute">Trio das 6h · Caminhada com a Jú</span></div>
+    </div>
+  </section>
+
+  <!-- localização: ao vivo só na sessão, pontas da rota escondidas -->
+  <div class="c-sec"><h2 class="c-st">Localização</h2><span class="c-tag"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--c-sel-t)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg>Protegida</span></div>
+  <section class="c-card" aria-label="Localização" style="gap: 0; padding: 14px 14px 2px">
+    <div style="position: relative; height: 92px; margin-bottom: 4px; border-radius: var(--c-r2); overflow: hidden; border: var(--c-bw) solid var(--c-div); background: var(--c-card2)">
+      <svg role="img" aria-label="Exemplo de rota com os primeiros e os últimos 300 metros escondidos" width="100%" height="92" viewBox="0 0 322 100" preserveAspectRatio="xMidYMid slice" style="display: block">
+        <path d="M-10 22 L340 10 M-10 86 L340 76 M52 -10 L68 120 M172 -10 L184 120 M268 -10 L282 120" style="stroke: var(--c-line); stroke-width: 10; fill: none"></path>
+        <path d="M-10 54 L340 46 M114 -10 L124 120 M226 -10 L234 120" style="stroke: var(--c-div); stroke-width: 5; fill: none"></path>
+        <path d="M22 94 C 40 96, 58 88, 78 78" style="fill: none; stroke: var(--c-mute); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 2 6"></path>
+        <path d="M248 42 C 262 30, 280 22, 300 20" style="fill: none; stroke: var(--c-mute); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 2 6"></path>
+        <circle cx="40" cy="84" r="30" style="fill: var(--c-card2); opacity: .88"></circle>
+        <circle cx="286" cy="28" r="30" style="fill: var(--c-card2); opacity: .88"></circle>
+        <circle cx="40" cy="84" r="22" style="fill: none; stroke: var(--c-mute); stroke-width: 1.5; stroke-dasharray: 3 4"></circle>
+        <circle cx="286" cy="28" r="22" style="fill: none; stroke: var(--c-mute); stroke-width: 1.5; stroke-dasharray: 3 4"></circle>
+        <path d="M78 78 C 100 66, 116 46, 150 48 S 206 64, 248 42" style="fill: none; stroke: var(--c-grp); stroke-width: 11; stroke-linecap: round; opacity: .22"></path>
+        <path d="M78 78 C 100 66, 116 46, 150 48 S 206 64, 248 42" style="fill: none; stroke: var(--c-grp); stroke-width: 4; stroke-linecap: round"></path>
+        <circle cx="78" cy="78" r="5" style="fill: var(--c-text); stroke: var(--c-grp); stroke-width: 2.5"></circle>
+        <circle cx="248" cy="42" r="5" style="fill: var(--c-text); stroke: var(--c-grp); stroke-width: 2.5"></circle>
+        <path d="M32 86 l8 -7 8 7 v8 h-16 z" style="fill: none; stroke: var(--c-mute); stroke-width: 2; stroke-linejoin: round"></path>
+        <path d="M28 76 L52 98" style="stroke: var(--c-mute); stroke-width: 2; stroke-linecap: round"></path>
+      </svg>
+      <img class="c-av s me" src="/fotos/av4.jpg" alt="Yuri no mapa da sessão" style="position: absolute; left: 114px; top: 32px; width: 30px; height: 30px">
+      <img class="c-av s g" src="/fotos/av8.jpg" alt="Roger no mapa da sessão" style="position: absolute; left: 182px; top: 35px; width: 26px; height: 26px">
+      <span class="c-live" style="position: absolute; left: 8px; top: 7px; height: 26px; padding: 0 10px; font-size: calc(11px * var(--c-fs)); background: var(--c-card)"><i></i>Ao vivo · só a sessão vê · some no fim</span>
+      <span class="c-tag" style="position: absolute; right: 8px; bottom: 7px; background: var(--c-card); box-shadow: inset 0 0 0 1px var(--c-line2)"><svg aria-hidden="true" width="14" height="10" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 4"><path d="M2 6h20"></path></svg>300 m escondidos</span>
+    </div>
+    <div class="c-li" style="min-height: 64px; align-items: flex-start; padding: 8px 0">
+      <span class="c-lico g"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.8 8.3 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Esconder início e fim da rota</span><span class="c-xs c-mute">Corta 300 m de cada ponta, pra não mostrar onde você mora.</span></span>
+      <button type="button" class="c-sw on" aria-pressed="true" aria-label="Esconder início e fim da rota"></button>
+    </div>
+    <div class="c-li" style="min-height: 60px; padding: 8px 0">
+      <span style="position: relative; width: 40px; height: 44px; flex: none; border-radius: 9px; overflow: hidden; border: var(--c-bw) solid var(--c-line2)"><img src="/fotos/selfie.jpg" alt="Miniatura do cartão do treino" style="width: 100%; height: 100%; object-fit: cover; object-position: 30% center; display: block"><svg aria-hidden="true" width="40" height="44" viewBox="0 0 40 44" style="position: absolute; inset: 0"><path d="M6 36 C 10 26, 18 32, 21 22 S 31 14, 34 7" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Mapa no cartão postado</span><span class="c-xs c-mute">Só o desenho, sem nome de rua</span></span>
+      <button type="button" class="c-sw on" aria-pressed="true" aria-label="Mostrar o mapa no cartão postado"></button>
+    </div>
+  </section>
+
+  <!-- seu jogo (modo Completo): o que o grupo vê, a meta da semana e as prévias Premium do passe -->
+  <div class="c-sec"><h2 class="c-st">Seu jogo</h2><a class="c-lk" href="CJogo.dc.html" aria-label="Modo de jogo Completo. Trocar modo" style="margin: -9px 0">Modo Completo</a></div>
+  <section class="c-card" aria-label="Seu jogo: o que o grupo vê, sua meta e as prévias Premium" style="gap: 10px; padding: 14px">
+    <div class="c-g3">
+      <button type="button" class="c-opt col on" aria-pressed="true" aria-label="Mostrar pro grupo meu nível no passe: 39" style="min-height: 62px"><span class="c-lvl sm" aria-hidden="true" style="--s: 26px"><b>39</b></span>Meu nível</button>
+      <button type="button" class="c-opt col on" aria-pressed="true" aria-label="Aparecer no pódio de presença" style="min-height: 62px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20v-6h6v6M9 20V8h6v12M15 20v-9h6v9M2 20h20"></path></svg>Pódio</button>
+      <button type="button" class="c-opt col on" aria-pressed="true" aria-label="Mostrar pro grupo o status que você marca: cheguei, tô indo" style="min-height: 62px"><span aria-hidden="true" style="position: relative; display: flex"><img class="c-av xs me" src="/fotos/av4.jpg" alt="" style="width: 24px; height: 24px"><i class="c-st-dot go" style="width: 10px; height: 10px; right: -3px; bottom: -2px; border-color: var(--c-card)"></i></span>Meu status</button>
+    </div>
+    <p class="c-xs c-mute">O grupo vê o que está marcado. Pódio é só presença; status, só quando você marca.</p>
+    <div class="c-row" style="gap: 12px; padding-top: 10px; border-top: var(--c-bw) solid var(--c-div)">
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Meta da semana: 3 dias</span><span class="c-xs c-mute">Bater vale <b class="c-ta">+80 XP</b>. Mudou? Vale a partir da próxima segunda.</span></span>
+      <div class="c-row" role="group" aria-label="Meta da semana: 3 dias, mínimo 2" style="gap: 4px; flex: none">
+        <button type="button" class="c-icobtn sm" aria-label="Diminuir a meta pra 2 dias"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14"></path></svg></button>
+        <b class="c-num" style="min-width: 28px; text-align: center; font-size: calc(30px * var(--c-dz) * var(--c-fs))">3</b>
+        <button type="button" class="c-icobtn sm" aria-label="Aumentar a meta pra 4 dias"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M12 5v14"></path></svg></button>
+      </div>
+    </div>
+    <div class="c-g2" style="gap: 8px; padding-top: 10px; border-top: var(--c-bw) solid var(--c-div)">
+      <button type="button" class="c-opt" aria-pressed="false" aria-label="Ocultar prévias Premium: no Passe, a faixa Premium vira uma linha só" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b">Sem prévias</span><span class="c-xs c-mute">do Premium</span></span></button>
+      <button type="button" class="c-opt" aria-pressed="false" aria-label="Seu nome no Mural da Temporada, se você fechar a trilha" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b">Nome no Mural</span><span class="c-xs c-mute">se fechar a trilha</span></span></button>
+    </div>
+  </section>
+
+  <!-- avisos por tipo + horário de silêncio -->
+  <div class="c-sec"><h2 class="c-st">Avisos</h2><span class="c-xs c-mute">5 de 6 ligados</span></div>
+  <section class="c-card" aria-label="Avisos por tipo" style="gap: 12px; padding: 14px">
+    <div class="c-g2" style="gap: 8px">
+      <button type="button" class="c-opt on" aria-pressed="true" aria-label="Convites pra treinar: quando marcam treino com você" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b" style="color: var(--c-text)">Convites</span><span class="c-xs" style="color: var(--c-sel-t); font-weight: 500">pra treinar</span></span></button>
+      <button type="button" class="c-opt on" aria-pressed="true" aria-label="Sessão aberta por um amigo, pra entrar na hora" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b" style="color: var(--c-text)">Sessão aberta</span><span class="c-xs" style="color: var(--c-sel-t); font-weight: 500">por um amigo</span></span></button>
+      <button type="button" class="c-opt on" aria-pressed="true" aria-label="Lembrete do desafio do Trio das 6h" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b" style="color: var(--c-text)">Desafio</span><span class="c-xs" style="color: var(--c-sel-t); font-weight: 500">falta 1 treino</span></span></button>
+      <button type="button" class="c-opt on" aria-pressed="true" aria-label="Treino surpresa do grupo: no máximo 1 por semana, registro com foto até 23h59, nunca entre 22h e 6h nem, no calor, entre 10h e 16h" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b" style="color: var(--c-text)">Treino surpresa</span><span class="c-xs" style="color: var(--c-sel-t); font-weight: 500">1 por semana</span></span></button>
+      <button type="button" class="c-opt" aria-pressed="false" aria-label="Dicas novas da Ana e do Roger, depois do treino" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b">Dicas novas</span><span class="c-xs c-mute">Ana e Roger</span></span></button>
+      <button type="button" class="c-opt on" aria-pressed="true" aria-label="Resumo da semana, todo domingo, com o grupo" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b" style="color: var(--c-text)">Resumo</span><span class="c-xs" style="color: var(--c-sel-t); font-weight: 500">todo domingo</span></span></button>
+    </div>
+    <div class="c-row" style="gap: 12px; padding-top: 6px; margin-bottom: -6px; border-top: var(--c-bw) solid var(--c-div)">
+      <span class="c-lico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 1px"><span class="c-b">Horário de silêncio</span><span class="c-xs c-mute">22h às 6h · nada toca</span></span>
+      <button type="button" class="c-lk" aria-label="Mudar o horário de silêncio, hoje das 22h às 6h">Mudar</button>
+    </div>
+  </section>
+
+  <!-- celular e dados -->
+  <div class="c-sec"><h2 class="c-st">Celular e dados</h2><span class="c-xs c-mute">Modo leve ligado</span></div>
+  <section class="c-card" aria-label="Celular e dados" style="padding: 14px">
+    <div class="c-g2" style="gap: 8px">
+      <button type="button" class="c-opt on" aria-pressed="true" aria-label="Economia de bateria: mapa ao vivo a cada 10 segundos" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b" style="color: var(--c-text)">Poupar bateria</span><span class="c-xs" style="color: var(--c-sel-t); font-weight: 500">mapa a cada 10 s</span></span></button>
+      <button type="button" class="c-opt on" aria-pressed="true" aria-label="Usar pouco dado móvel: vídeos das dicas só no Wi-Fi" style="justify-content: flex-start; text-align: left; gap: 8px; padding: 6px 10px; min-height: 48px"><span class="c-ck" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span class="c-col" style="gap: 1px"><span class="c-sm c-b" style="color: var(--c-text)">Pouco dado</span><span class="c-xs" style="color: var(--c-sel-t); font-weight: 500">vídeo só no Wi-Fi</span></span></button>
+    </div>
+  </section>
+
+  <!-- seus dados: consentimentos separados (LGPD), baixar e apagar -->
+  <div class="c-sec"><h2 class="c-st">Seus dados</h2><button type="button" class="c-lk" style="margin: -9px 0">Termos e privacidade<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button></div>
+  <section class="c-card" aria-label="Seus dados e o que você autoriza" style="gap: 0; padding: 14px">
+    <div class="c-row" style="gap: 12px; align-items: flex-start; padding-bottom: 12px">
+      <span class="c-lico" style="color: var(--c-sel-t); background: var(--c-sel-soft)"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg></span>
+      <div class="c-col c-f1" style="gap: 2px">
+        <span class="c-sm c-b">Dados de saúde não são vendidos nem usados em propaganda.</span>
+        <span class="c-xs c-mute">Cada permissão é separada, parceiro pede a dele. Desligar não tira o XP já ganho.</span>
+      </div>
+    </div>
+    <div class="c-li" style="min-height: 56px; border-top: var(--c-bw) solid var(--c-div); border-bottom: 0">
+      <span class="c-lico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 8.8a4.8 4.8 0 0 0-8.5-3.1 4.8 4.8 0 0 0-8.5 3.1c0 5.2 8.5 11.2 8.5 11.2s8.5-6 8.5-11.2z"></path><path d="M4 12.5h4l1.8-2.8 2.8 5.3 1.8-2.5H20"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Saúde do celular no XP</span><span class="c-xs c-mute">Treinos de relógio e outros apps</span></span>
+      <button type="button" class="c-sw" aria-pressed="false" aria-label="Usar treinos da Saúde do celular no XP"></button>
+    </div>
+    <div class="c-g2" style="gap: 8px; padding-top: 12px; border-top: var(--c-bw) solid var(--c-div)">
+      <button type="button" class="c-btn sec sm in" aria-label="Baixar meus dados: treinos, rotas e fotos num arquivo só" style="padding: 0 10px; gap: 7px; font-size: calc(14px * var(--c-fs))"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"></path></svg>Baixar dados</button>
+      <button type="button" class="c-btn sec sm in" aria-label="Apagar minha conta e todos os meus dados, sem volta" style="padding: 0 10px; gap: 7px; font-size: calc(14px * var(--c-fs))"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path></svg>Apagar a conta</button>
+    </div>
+    <p class="c-xs c-mute" style="padding-top: 6px">Baixar é grátis. Apagar a conta leva tudo, sem volta.</p>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1850}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

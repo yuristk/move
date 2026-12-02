@@ -1,0 +1,62 @@
+[nota: capa: não há foto de piscina, então a raia é desenhada com os tokens do tema (água, boias da raia e marcação do fundo); o retrato da Carla é foto real]
+ {aria-label: Voltar pros profissionais} {href: CProfissionais.dc.html} 
+ Mandar no grupo 
+ {aria-label: Salvar a Carla nos seus profissionais} 
+ {alt: Carla Duarte, professora de natação} {src: /fotos/av3.jpg} 
+ Professora de natação 
+ Carla Duarte 
+ Duque de Caxias · 25 de Agosto 
+ 4,9 (23) · 9 anos dando aula 
+[nota: selo "Registro verificado" com o número do CREF e o curso que a TB3 exige pra natação]
+ Registro verificado CREF1 012345-G 
+ Salvamento aquático e primeiros socorros 
+[nota: pra quem é (o "por que" da receita vira o jeito dela), onde dá aula e o aviso de risco da piscina]
+ Pra quem é 
+ Adulto que tá começando e quem trava na água . Começa na parte rasa. 
+ Adultos iniciantes Medo de água Flutuação 
+ Clube Raia Mansa 
+ Piscina parceira · coberta · 25 m 
+ Guarda-vidas em todo horário 
+ {aria-label: Ver a piscina no mapa} Mapa 
+ Aula só em piscina com guarda-vidas. Avise o professor se você não sabe nadar. 
+[nota: camada de jogo (modo Completo): prêmio do nível 25 da trilha grátis, ainda "esperando por você" (falta escolher a turma). O cupom já existe (o mesmo do CResgate) e vale na turma escolhida. Único cartão em destaque da tela]
+ Prêmio do passe · nível 25 {href: CResgate.dc.html} Seus prêmios 
+ Usa sua aula aberta com ela 
+ Escolhe a turma · sábado, 8h 
+ +100 XP 
+ {src: /fotos/av6.jpg} Sáb 5 dez · a Jú vai 
+ Sáb 12 dez 
+ {aria-label: QR code do cupom TB3-7K2Q} 
+ Seu cupom 
+ TB3-7K2Q 
+ Uso único · vale até 28 nov 2027 
+ Copiar código 
+ Ela lê o QR na piscina e recebe só seu nome e esse código . Nada de treinos, XP ou dados de saúde. 
+[nota: como contratar (os passos da receita). O ponto de ajuste da tela é a mensagem: horário e o que você quer contar]
+ Como contratar direto com ela 
+ {aria-label: Como contratar a Carla em 3 passos} 
+ 1 
+ Escolhe o horário 
+ Ter 7h 
+ Ter 19h 
+ Qui 7h 
+ Qui 19h tá lotada · turma de até 4 
+ 2 
+ Pede no WhatsApp 
+ Contar que ainda não sei nadar 
+ Oi, Carla! Dá pra marcar terça, 19h ? Ainda não sei nadar. 
+ 3 
+ Paga direto a ela 
+ R$ 60 a aula, no Pix ou na piscina. 
+ Aceita Vale TB3: na 1ª aula, a TB3 paga R$ 30 e ela recebe o valor cheio. 
+ Falar no WhatsApp 
+[nota: avaliações: só de quem fez aula pelo app]
+ Avaliações Só avalia quem fez aula pelo app 4,9 · ver as 23 
+ {alt: Jú} {src: /fotos/av6.jpg} Jú 6 aulas 
+ {aria-label: 5 de 5 estrelas} 
+ “Eu travava só de molhar o rosto. Ela teve uma paciência!” 
+ {alt: Marcos} {src: /fotos/av9.jpg} Marcos aula aberta 
+ {aria-label: 5 de 5 estrelas} 
+ “Explica antes de pedir. Saí da aula aberta e já marquei a segunda.” 
+[nota: aviso fixo (o lugar do aviso da receita)]
+ Aula paga é direto com ela. Roger e Ana são sócios da TB3. A TB3 cobra uma taxa fixa mensal dos profissionais listados e não cobra por indicação.

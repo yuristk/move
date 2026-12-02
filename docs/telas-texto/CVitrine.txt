@@ -1,0 +1,108 @@
+[nota: barra de edição: Cancelar · título · Salvar (o único botão cheio da tela)]
+ {href: CPerfil.dc.html} Cancelar 
+ Editar vitrine 
+ {href: CPerfil.dc.html} Salvar 
+[nota: desfazer: um caminho só (o contador) + voltar ao padrão. As 3 mudanças: moldura Chama, título Bonde da Largada e a 3ª figurinha (Café Depois). Salvando, o Perfil fica como no CPerfil]
+ {aria-label: Desfazer a última mudança. 3 mudanças até agora} Desfazer 3 
+ {aria-label: Voltar a vitrine ao padrão. Figurinhas, molduras e títulos ganhos continuam guardados} Voltar ao padrão 
+ {aria-label: Marca de mudança} A bolinha marca o que você mudou agora. 
+[nota: prévia ao vivo (no app gruda no topo enquanto rola): assim o grupo vê. O único cartão em destaque]
+ {aria-label: Prévia ao vivo: assim o grupo vê o seu perfil} 
+ {alt: Capa: a galera correndo junto na areia da praia} {src: /fotos/grupo.jpg} 
+ Assim o grupo vê 
+ {aria-label: Ver a vitrine em tela cheia} 
+[nota: foto com a moldura Chama (nível 19 do passe) e o selo da sequência do grupo]
+ {alt: Foto do Yuri com a moldura Chama} {src: /fotos/av4.jpg} 
+ 4 semanas 
+[nota: as 3 figurinhas em destaque, na ordem escolhida]
+ {aria-label: Figurinhas em destaque do Álbum da Temporada: Fundador, Praça Cheia e Café Depois} 
+ #01 
+ #11 
+ #07 
+ Yuri 
+ {aria-label: Título: Bonde da Largada} Bonde da Largada 
+ Cria da Praça 
+ Duque de Caxias, RJ 
+ Treinava e parava. Agora tem grupo. 
+ {aria-label: Desde 5 de outubro: 26 treinos, 18 em grupo e 8 sozinho} 
+ 26 treinos 
+ 18 em grupo 
+ 8 sozinho 
+[nota: capa (fotos) e moldura da foto (ganhas no passe; Premium alcançado com cadeado)]
+ Capa e moldura {aria-label: Como ganhar molduras no passe} {href: CPasse.dc.html} Como ganhar 
+ {aria-label: Capa do perfil} 
+ {aria-label: Capa: a galera correndo na praia. Em uso} {src: /fotos/grupo.jpg} 
+ {aria-label: Capa: três amigos correndo ao amanhecer} {src: /fotos/hero.jpg} 
+ {aria-label: Capa: selfie da galera numa prova} {src: /fotos/selfie.jpg} 
+ {aria-label: Capa: galera treinando na praça} {src: /fotos/rua.jpg} 
+ {aria-label: Capa: rua da cidade à noite} {src: /fotos/noite.jpg} 
+ {aria-label: Capa: escolher uma foto do celular} Fotos 
+ {aria-label: Moldura da foto} 
+ {aria-label: Moldura Simples, grátis} 
+ {src: /fotos/av4.jpg} 
+ Simples Grátis 
+ {aria-label: Moldura Largada, ganha no nível 2 do passe} 
+ {src: /fotos/av4.jpg} 
+ Largada Nível 2 
+ {aria-label: Moldura Chama, ganha no nível 19 do passe. Escolhida agora} 
+ {src: /fotos/av4.jpg} 
+ Chama Nível 19 
+ {aria-label: Moldura Onda, ganha no nível 32 do passe} 
+ {src: /fotos/av4.jpg} 
+ Onda Nível 32 
+[nota: Premium: já alcançadas no nível do Yuri. Arte inteira (ouro do escopo Brasa, igual ao CPasse), cadeado pequeno; toque abre a prévia. Sem botão de compra fora do Passe]
+ {aria-label: Moldura dourada Largada, alcançada no nível 1. Disponível no Premium. Toque pra ver como fica} 
+ {src: /fotos/av4.jpg} 
+ Largada dourada Premium 
+ {aria-label: Moldura animada Chama Dourada, alcançada no nível 5. Disponível no Premium. Toque pra ver como fica} 
+ {src: /fotos/av4.jpg} 
+ Chama Dourada Premium 
+ Alcançadas 
+ Já chegou nos níveis delas, na trilha Premium do passe. Toque numa pra ver como fica. 
+[nota: 3 figurinhas em destaque do Álbum da Temporada (12/16): a ordem é a do toque. A 13ª, Sol de Dezembro, sai no nível 41 do passe]
+ Figurinhas em destaque {aria-label: Ver o álbum inteiro: 12 de 16 figurinhas} Álbum 12/16 
+ {aria-label: Escolha 3 figurinhas do álbum. Aparecem na ordem do toque} 
+ {aria-label: Fundador, figurinha 1 do álbum, 1ª da vitrine. Toque pra tirar} #01 1 Fundador 
+ {aria-label: Praça Cheia, figurinha 11 do álbum, 2ª da vitrine. Toque pra tirar} #11 2 Praça Cheia 
+ {aria-label: Café Depois, figurinha 7 do álbum, 3ª da vitrine. Mudou agora. Toque pra tirar} #07 3 Café Depois 
+ {aria-label: Sol de Dezembro, figurinha 13 do álbum, ainda não ganha: sai no nível 41 do passe} 
+ Sol de Dezembro 
+ sai no 41 
+ {aria-label: Ninguém Fica pra Trás, figurinha 12 do álbum} #12 Ninguém Fica pra Trás 
+ {aria-label: Pé na Praça, figurinha 3 do álbum} #03 Pé na Praça 
+ {aria-label: Bora Junto, figurinha 2 do álbum} #02 Bora Junto 
+ {aria-label: Sol na Nuca, figurinha 4 do álbum} #04 Sol na Nuca 
+ {aria-label: Ver as outras 5 figurinhas que você já tem} +5 no álbum 
+[nota: título (ganhos no passe) e bio. A patente aparece só pelo nome, sempre]
+ Título e bio Títulos saem no passe 
+ {aria-label: Título e bio} 
+ {aria-label: Título do lado do nome. 4 ganhos no passe} 
+ {aria-label: Bonde da Largada, ganho no nível 8 do passe. Escolhido agora} Bonde da Largada Nível 8 
+ {aria-label: Constante, ganho no nível 17 do passe} Constante Nível 17 
+ {aria-label: Chama Firme, ganho no nível 27 do passe} Chama Firme Nível 27 
+ {aria-label: Motor da Largada, ganho no nível 37 do passe} Motor da Largada Nível 37 
+ Sem título 
+ {aria-label: Título Inabalável, ainda não ganho: sai no nível 47 do passe} Inabalável sai no 47 
+ Sua patente, Cria da Praça , sempre aparece. 
+ Bio curta 35 de 60 
+[nota: quais números aparecem (3) e o que mais entra]
+ Números na vitrine 3 de 3 
+ {aria-label: Escolha 3 números. Desmarque um pra trocar} 
+ {aria-label: 26 treinos desde 5 de outubro, aparece} 26 treinos 
+ {aria-label: 18 treinos em grupo, aparece} 18 em grupo 
+ {aria-label: 8 treinos sozinho, aparece} 8 sozinho 
+ {aria-label: 69% dos treinos com a galera, escondido} 69% com a galera 
+ {aria-label: Nível 39 do passe da Temporada 1, escondido} 39 nível no passe 
+ {aria-label: 41,8 km em novembro, escondido} 41,8 km em novembro 
+ {aria-label: Também na vitrine} 
+ Cidade 
+ Últimos treinos 
+ Meta da semana 
+[nota: quem vê]
+ Quem vê {href: CConfig.dc.html} Privacidade 
+ {aria-label: Quem vê a sua vitrine} 
+ Seus grupos 
+ Quem tem o link 
+ Só você 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av6.jpg} 
+ Roger, Ana e Jú veem. Sem localização.

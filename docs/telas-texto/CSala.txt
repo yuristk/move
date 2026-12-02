@@ -1,0 +1,73 @@
+[nota: cabeçalho de tela interna: voltar, título e atalho pra entrar na sala de outra pessoa]
+ {aria-label: Voltar pro Início} {href: CPainel.dc.html} 
+ Sala do Trio das 6h · você abriu Treinar junto 
+ {aria-label: Entrar na sala de outra pessoa: ler QR ou digitar o código} {href: CEntrar.dc.html} 
+[nota: modalidade (a última escolhida vem marcada)]
+ {aria-label: Modalidade do treino} 
+ Caminhada 
+ Corrida 
+ Academia 
+ Natação 
+ Lembramos a última. Natação: metros, sem mapa. 
+[nota: QR grande + código, como um ingresso]
+ {aria-label: QR code e código da sala} 
+ Sala aberta 
+ 6h15 · Praça do Pacificador 
+[nota: o QR é sempre preto no branco, em qualquer tema: é o que a câmera lê]
+ {alt: Yuri, quem abriu a sala} {src: /fotos/av4.jpg} 
+ Mostra pra quem vai treinar com você 
+ O QR muda a cada 30 s e vale pra quem tá até 100 m 
+[nota: picote do ingresso]
+ Ou digita o código 
+ {aria-label: Código da sala: 482 615} 
+ 4 
+ 8 
+ 2 
+ 6 
+ 1 
+ 5 
+ {aria-label: Copiar o código 482 615} 
+[nota: lobby: quem já entrou + bônus de treinar junto + convite]
+ {aria-label: Quem já entrou na sala} 
+ Quem já entrou 
+ 3 na sala · trio completo 
+ {alt: Yuri} {src: /fotos/av4.jpg} 
+ Você abriu a sala 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger pronto 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Ana entrou agora 
+ {aria-label: Chamar mais alguém pro treino pelo WhatsApp} 
+ Convidar mais alguém 
+[nota: bônus de treinar junto: liga com 2 ou mais no mesmo lugar]
+ Bônus junto ligado: +50 XP cada 
+ Mesmo lugar, juntos em 70% do treino 
+ Convidar pelo WhatsApp 
+ Amigo que estreia pelo seu convite: +60 XP pra você 
+[nota: ajustes da sessão: valem pra sala toda. Os dados da SUA tela ficam em "Dados na tela"]
+ Ajustes da sessão {href: CTelaTreino.dc.html} Dados na tela 
+ {aria-label: Ajustes da sessão: valem pra todo mundo da sala} 
+ Quem vê a sala Só o Trio das 6h 
+ {src: /fotos/ana.jpg} Aviso por voz: Ana A cada 1 km, fala km juntos e tempo 
+ Aparece pra todos Km juntos, tempo, meta de 5 km e mapa 
+ Ritmo, cada um vê o seu. Localização ao vivo só pra quem tá na sala. 
+[nota: camada de jogo (modo Completo): quanto essa corrida vale, com o bônus junto dentro da conta]
+ {aria-label: Quanto essa corrida vale} 
+ Cada um ganha Hoje fecha o desafio e a semana 
+ +270 XP 
+ +100 treino feito 
+ +50 bônus junto 
+ +80 desafio 4/4 
+ +40 sequência 
+ {aria-label: Passe da temporada: nível 39 de 50} Nível 39 
+ Passe · Nível 39 110 / 190 XP 
+ {aria-label: Passe: 110 de 190 XP no nível 39, faltam 80 pro 40. A corrida de hoje soma 270 e passa pro nível 40} 
+ 40 
+ Essa corrida te leva pro nível 40 · Reta Final 
+ {aria-label: Prêmio grátis do nível 40, Reta Final: Turbo 24 h e medalha Reta Final. Ver o passe da temporada} {href: CPasse.dc.html} 
+ No 40: Turbo 24 h + medalha Prêmio grátis do passe · Ver o passe 
+[nota: ação: começa a sessão no celular de todo mundo]
+ {href: CAoVivo.dc.html} Começar pra todos 
+ Prefere ir só? 
+ {href: CAoVivo.dc.html} Treinar sozinho 
+ · +100 e conta pro desafio

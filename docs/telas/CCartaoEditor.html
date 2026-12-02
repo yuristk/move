@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Editar cartão</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 1600px">
+
+  <!-- barra de edição: Cancelar · título · Pronto (o único botão cheio da dobra) + desfazer com contador -->
+  <div class="c-editbar">
+    <div class="c-row c-sb" style="gap: 12px">
+      <a class="c-cancel" href="CCartao.dc.html">Cancelar</a>
+      <div class="c-col c-ctr c-f1" style="gap: 2px">
+        <h1 class="c-d c-h2">Editar cartão</h1>
+        <span class="c-xs c-mute">Corrida do Trio · sáb, 28 nov</span>
+      </div>
+      <a class="c-btn sm" href="CCartao.dc.html" style="padding: 0 18px">Pronto</a>
+    </div>
+    <div class="c-row c-sb">
+      <button type="button" class="c-undo" aria-label="Desfazer a última mudança. 2 mudanças até agora"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"></path><path d="M4 9h11a5 5 0 0 1 0 10h-3"></path></svg>Desfazer<b>2</b></button>
+      <button type="button" class="c-lk" style="color: var(--c-text); gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg>Voltar ao padrão</button>
+    </div>
+  </div>
+
+  <!-- prévia 9:16 do cartão: é o que sai no story. O adesivo recém-colado fica marcado pra mover -->
+  <section aria-label="Prévia do cartão" style="position: relative; flex: none; margin: -2px -18px 0; padding-top: 0; display: flex; flex-direction: column; align-items: center; gap: 10px">
+    <span aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(180px 230px at 50% 44%, color-mix(in srgb, var(--c-grp) calc(22% * var(--c-glow)), transparent) 0%, transparent 100%), radial-gradient(140px 90px at 70% 72%, color-mix(in srgb, var(--c-fire) calc(18% * var(--c-glow)), transparent) 0%, transparent 100%)"></span>
+
+    <article class="c-card ph" role="img" aria-label="Prévia do cartão no modelo Foto do grupo, com o fundo do tema: selfie do Trio das 6h na chegada, 5,0 km juntos em 31:02, Roger, Ana e Yuri, 5 semanas seguidas, a medalha Reta Final de hoje e o adesivo Tamo junto, que você acabou de colar. O ritmo está escondido. A marca fica embaixo." style="width: 234px; height: 416px; flex: none; --c-fs: 1; background-color: var(--c-card); box-shadow: var(--c-lift-sh)">
+      <div class="c-photo" aria-hidden="true" style="height: 240px; border: 0; border-radius: 0">
+        <img src="/fotos/selfie.jpg" alt="" style="object-position: 56% 30%">
+        <div class="c-row c-sb" style="position: absolute; top: 10px; left: 10px; right: 10px">
+          <span class="c-tag ov" style="gap: 5px; letter-spacing: .6px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg>Corrida · 6h15</span>
+          <span class="c-tag ov" style="letter-spacing: .6px">28 nov</span>
+        </div>
+
+        <!-- adesivo recém-colado (pacote TB3), selecionado: contorno tracejado, tirar e girar -->
+        <span style="position: absolute; right: 9px; top: 121px; padding: 4px; border-radius: 14px; outline: 2px dashed var(--c-sel); outline-offset: 0; transform: rotate(5deg)">
+          <span class="c-d" style="display: block; padding: 5px 10px 6px; border-radius: 11px; background: var(--c-grp); color: var(--c-grp-ink); border: 3px solid #FFFFFF; font-size: calc(17px * var(--c-dz)); line-height: 1; white-space: nowrap; box-shadow: 2px 3px 0 rgba(0,0,0,.3)">Tamo junto!</span>
+          <i style="position: absolute; left: -9px; top: -9px; width: 20px; height: 20px; border-radius: 50%; background: var(--c-inv); color: var(--c-inv-text); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(0,0,0,.35)"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></i>
+          <i style="position: absolute; right: -6px; bottom: -6px; width: 12px; height: 12px; border-radius: 4px; background: var(--c-sel); border: 2px solid var(--c-card)"></i>
+        </span>
+
+        <div class="c-col" style="position: absolute; left: 14px; bottom: 7px; gap: 4px; max-width: calc(100% - 72px)">
+          <span class="c-tag" style="align-self: flex-start; height: 22px; padding: 0 9px; background: var(--c-grp); color: var(--c-grp-ink); font-size: calc(11px * var(--c-fs)); font-weight: 700; letter-spacing: .8px; text-transform: uppercase; box-shadow: none">Trio das 6h</span>
+          <span class="c-row c-wrap" style="gap: 2px 7px; align-items: flex-end">
+            <span class="c-num" style="font-size: calc(64px * var(--c-dz)); line-height: .86; color: #FFFFFF">5,0</span>
+            <span class="c-col c-d" style="gap: 1px; font-size: calc(19px * var(--c-dz)); line-height: 1; color: #FFFFFF; padding-bottom: 2px"><span>km</span><span style="color: var(--c-grp)">juntos</span></span>
+          </span>
+        </div>
+        <!-- medalha de hoje colada no canto, longe dos rostos -->
+        <span class="c-fig" style="position: absolute; right: 6px; bottom: 8px; width: 62px; height: 62px; border-width: 3px; border-radius: 15px; padding: 2px; gap: 2px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"></circle><path d="M8.5 10.2L6 3h4l2 4.5L14 3h4l-2.5 7.2"></path><path d="M12 12.5v5"></path></svg><span class="c-ft">Reta Final</span></span>
+      </div>
+
+      <div class="c-col" aria-hidden="true" style="flex: 1; gap: 8px; padding: 9px 12px 11px">
+        <!-- sem o ritmo: só o tempo e a rota (sem o início e o fim, em pontilhado) -->
+        <div class="c-row" style="gap: 12px">
+          <div class="c-col" style="gap: 2px"><span class="c-num" style="font-size: calc(30px * var(--c-dz))">31:02</span><span class="c-xs c-mute">tempo</span></div>
+          <svg class="c-f1" width="140" height="38" viewBox="0 0 140 38" preserveAspectRatio="none" style="display: block; height: 38px"><path d="M2 34 L12 30" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="1 4" style="stroke: var(--c-mute)"></path><path d="M12 30 C 26 30, 30 13, 48 13 S 74 27, 92 23 S 116 7, 128 7" fill="none" stroke-width="3" stroke-linecap="round" style="stroke: var(--c-grp)"></path><path d="M128 7 L138 4" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="1 4" style="stroke: var(--c-mute)"></path></svg>
+        </div>
+        <div class="c-row" style="gap: 8px; padding: 6px 8px 6px 6px; border-radius: 14px; background: var(--c-card2)">
+          <span class="c-stk"><img class="c-av s g" src="/fotos/av8.jpg" alt=""><img class="c-av s g" src="/fotos/ana.jpg" alt=""><img class="c-av s me" src="/fotos/av4.jpg" alt=""></span>
+          <span class="c-col c-f1" style="gap: 1px"><span class="c-xs c-b">Roger, Ana e Yuri</span><span class="c-row c-xs c-tf c-bb" style="gap: 4px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" style="fill: var(--c-fire)"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg>5 semanas seguidas</span></span>
+        </div>
+        <div class="c-row c-sb c-mta" style="gap: 8px; border-top: var(--c-bw) dashed var(--c-line2); padding-top: 9px">
+          <span class="c-row" style="gap: 5px; min-width: 0"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 48 48" fill="none"><path d="M8 40C16 37 19 30 24.5 24S33 14 41 9" stroke-width="6" stroke-linecap="round" opacity="0.3" style="stroke: var(--c-text)"></path><circle cx="12" cy="34" r="6" style="fill: var(--c-grp2)"></circle><circle cx="24.5" cy="24" r="6" style="fill: var(--c-acc2)"></circle><circle cx="37" cy="13.5" r="6.5" style="fill: var(--c-text)"></circle></svg><span class="c-d" style="font-size: calc(12.5px * var(--c-dz)); font-style: italic; letter-spacing: 0; white-space: nowrap">TB3 MOVE <span class="c-ta">JUNTO</span></span></span>
+          <span class="c-xs c-bb c-tsel">#MoveJunto</span>
+        </div>
+      </div>
+    </article>
+
+    <p class="c-row c-wrap c-xs c-mute" style="position: relative; gap: 2px 12px; justify-content: center; padding: 0 18px"><span class="c-row" style="gap: 6px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg><b style="color: var(--c-text)">Assim o grupo vê</b></span><span class="c-row" style="gap: 6px"><span class="c-custom dot" role="img" aria-label="A bolinha"></span>marca o que você mudou agora</span></p>
+  </section>
+
+  <!-- modelo -->
+  <div class="c-sec"><h2 class="c-st">Modelo</h2><button type="button" class="c-lk"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"></rect><circle cx="12" cy="13" r="3.5"></circle><path d="M8.5 6l1.5-2.5h4L15.5 6"></path></svg>Trocar foto</button></div>
+  <div class="c-g4" role="radiogroup" aria-label="Modelo do cartão" style="gap: 8px">
+    <button type="button" class="c-opt col on" role="radio" aria-checked="true" aria-label="Com foto do grupo, o seu padrão. Em uso" style="background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card); position: relative; padding: 8px 4px; gap: 5px; font-size: calc(12px * var(--c-fs)); line-height: 1.2">
+      <span aria-hidden="true" style="position: relative; width: 28px; height: 48px; flex: none; display: block; border-radius: 6px; overflow: hidden; background: var(--c-card); border: 1.5px solid var(--c-sel)">
+        <img src="/fotos/selfie.jpg" alt="" style="display: block; width: 100%; height: 28px; object-fit: cover; object-position: 40% 30%">
+        <i style="position: absolute; left: 3px; top: 32px; width: 13px; height: 4px; border-radius: 2px; background: var(--c-text)"></i>
+        <i style="position: absolute; left: 3px; top: 39px; width: 18px; height: 3px; border-radius: 2px; background: var(--c-fire)"></i>
+        <i style="position: absolute; right: 2px; top: 17px; width: 10px; height: 10px; border-radius: 3px; background: var(--c-fire); box-shadow: 0 0 0 1.5px #FFFFFF; transform: rotate(-10deg)"></i>
+      </span>
+      Com foto
+      <span aria-hidden="true" style="position: absolute; top: 5px; right: 5px; width: 20px; height: 20px; border-radius: 50%; background: var(--c-sel); color: var(--c-sel-ink); display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>
+    </button>
+    <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Só a rota: a rota sem o início e o fim e os números" style="padding: 8px 4px; gap: 5px; font-size: calc(12px * var(--c-fs)); line-height: 1.2">
+      <span aria-hidden="true" style="width: 28px; height: 48px; flex: none; display: block; border-radius: 6px; overflow: hidden; background: var(--c-card); border: 1px solid var(--c-line2)">
+        <svg width="28" height="48" viewBox="0 0 28 48" style="display: block"><rect x="4" y="6" width="12" height="4" rx="2" style="fill: var(--c-text)"></rect><rect x="4" y="13" width="8" height="2.5" rx="1.25" style="fill: var(--c-mute)"></rect><path d="M5 41 C 5 33, 10 30, 14 30 C 18 30, 17 35, 21 34 C 25 33, 23 24, 23 20" fill="none" stroke-width="2.4" stroke-linecap="round" style="stroke: var(--c-grp)"></path></svg>
+      </span>
+      Só a rota
+    </button>
+    <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Minimalista: só os números, sem foto" style="padding: 8px 4px; gap: 5px; font-size: calc(12px * var(--c-fs)); line-height: 1.2">
+      <span aria-hidden="true" style="width: 28px; height: 48px; flex: none; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 3px; padding: 0 4px; border-radius: 6px; overflow: hidden; background: var(--c-card); border: 1px solid var(--c-line2)">
+        <span class="c-num" style="font-size: calc(15px * var(--c-dz))">5,0</span>
+        <i style="display: block; width: 16px; height: 3px; border-radius: 2px; background: var(--c-mute)"></i>
+        <i style="display: block; width: 11px; height: 3px; border-radius: 2px; background: var(--c-mute); opacity: .6"></i>
+      </span>
+      Minimalista
+    </button>
+    <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Figurinha: a medalha Reta Final grande, com os números embaixo" style="padding: 8px 4px; gap: 5px; font-size: calc(12px * var(--c-fs)); line-height: 1.2">
+      <span aria-hidden="true" style="width: 28px; height: 48px; flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; border-radius: 6px; overflow: hidden; background: var(--c-card); border: 1px solid var(--c-line2)">
+        <i style="display: block; width: 17px; height: 17px; border-radius: 5px; background: var(--c-fire); box-shadow: 0 0 0 2px #FFFFFF; transform: rotate(calc(-12deg * var(--c-tilt)))"></i>
+        <i style="display: block; width: 14px; height: 3px; border-radius: 2px; background: var(--c-text)"></i>
+      </span>
+      Figurinha
+    </button>
+  </div>
+
+  <!-- quais dados aparecem -->
+  <div class="c-sec"><h2 class="c-st">Dados</h2><span class="c-row c-xs c-mute" style="gap: 5px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>XP e nível ficam com você</span></div>
+  <div class="c-g5" role="group" aria-label="Dados que aparecem no cartão" style="gap: 5px">
+    <button type="button" class="c-opt col on" aria-pressed="true" aria-label="Distância: 5,0 km. Aparece" style="background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card); position: relative; min-height: 66px; padding: 8px 2px 7px; gap: 4px; font-size: calc(12px * var(--c-fs)); font-weight: 500"><span class="c-num" aria-hidden="true" style="font-size: calc(20px * var(--c-dz) * var(--c-fs))">5,0</span>km</button>
+    <button type="button" class="c-opt col on" aria-pressed="true" aria-label="Tempo: 31:02. Aparece" style="background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card); position: relative; min-height: 66px; padding: 8px 2px 7px; gap: 4px; font-size: calc(12px * var(--c-fs)); font-weight: 500"><span class="c-num" aria-hidden="true" style="font-size: calc(20px * var(--c-dz) * var(--c-fs))">31:02</span>tempo</button>
+    <button type="button" class="c-opt col" aria-pressed="false" aria-label="Ritmo: 6:12 por km. Escondido agora" style="position: relative; min-height: 66px; padding: 8px 2px 7px; gap: 4px; font-size: calc(12px * var(--c-fs)); font-weight: 500"><span class="c-num" aria-hidden="true" style="font-size: calc(20px * var(--c-dz) * var(--c-fs)); color: var(--c-mute)">6:12</span><span class="c-row" style="gap: 4px">ritmo<span class="c-custom dot" aria-hidden="true"></span></span></button>
+    <button type="button" class="c-opt col on" aria-pressed="true" aria-label="Sequência: 5 semanas seguidas. Aparece" style="background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card); position: relative; min-height: 66px; padding: 8px 2px 7px; gap: 4px; font-size: calc(12px * var(--c-fs)); font-weight: 500"><span class="c-row c-num" aria-hidden="true" style="gap: 2px; font-size: calc(20px * var(--c-dz) * var(--c-fs))"><svg width="12" height="12" viewBox="0 0 24 24" style="fill: var(--c-fire)"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg>5</span>semanas</button>
+    <button type="button" class="c-opt col on" aria-pressed="true" aria-label="Grupo: Roger, Ana e Yuri. Aparece" style="background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card); position: relative; min-height: 66px; padding: 8px 2px 7px; gap: 4px; font-size: calc(12px * var(--c-fs)); font-weight: 500"><span class="c-stk" aria-hidden="true"><img class="c-av xs g" src="/fotos/av8.jpg" alt=""><img class="c-av xs g" src="/fotos/ana.jpg" alt=""><img class="c-av xs me" src="/fotos/av4.jpg" alt=""></span>grupo</button>
+  </div>
+  <p class="c-row c-xs c-mute" style="gap: 8px; align-items: flex-start; margin-top: -2px">
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--c-grp-t); margin-top: 1px"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+    <span>Roger e Ana toparam aparecer. Rota <b style="color: var(--c-text)">sem início e fim</b>.</span>
+  </p>
+
+  <!-- cor de fundo: as do tema e os cartões de story que saem na trilha grátis do passe (sem sorte) -->
+  <div class="c-sec"><h2 class="c-st">Fundo</h2><span class="c-xs c-mute"><b style="color: var(--c-text)">Do tema</b> · segue o seu tema</span></div>
+  <div class="c-row c-sb" role="radiogroup" aria-label="Fundo do cartão" style="gap: 0">
+    <button type="button" class="c-color on" role="radio" aria-checked="true" aria-label="Do tema: segue o seu tema. Em uso" style="--c-acc2: var(--c-card); --c-acc3: var(--c-card2); --c-acc-ink: var(--c-text)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></button>
+    <button type="button" class="c-color" role="radio" aria-checked="false" aria-label="Invertido: claro no tema escuro, escuro no tema claro" style="--c-acc2: var(--c-inv); --c-acc3: var(--c-inv)"></button>
+    <button type="button" class="c-color" role="radio" aria-checked="false" aria-label="Cor do grupo" style="--c-acc2: var(--c-grp2); --c-acc3: var(--c-grp3)"></button>
+    <button type="button" class="c-color" role="radio" aria-checked="false" aria-label="Cartão Largada, ganho no nível 6 do passe">
+      <img src="/fotos/hero.jpg" alt="" style="position: absolute; inset: 6px; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; object-position: 50% 60%">
+    </button>
+    <button type="button" class="c-color" role="radio" aria-checked="false" aria-label="Cartão Pôr do Sol na Baixada, ganho no nível 16 do passe">
+      <img src="/fotos/amigos.jpg" alt="" style="position: absolute; inset: 6px; width: 36px; height: 36px; border-radius: 50%; object-fit: cover">
+    </button>
+    <button type="button" class="c-color" role="radio" aria-checked="false" aria-label="Cartão Temporada, ganho no nível 29 do passe">
+      <img src="/fotos/grupo.jpg" alt="" style="position: absolute; inset: 6px; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; object-position: 40% 50%">
+    </button>
+    <button type="button" class="c-color" role="radio" aria-checked="false" aria-label="Cartão Reta Final: sai no nível 43 do passe, na trilha grátis. Toque pra ver como fica">
+      <img src="/fotos/movimento.jpg" alt="" style="position: absolute; inset: 6px; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; opacity: .55">
+      <span aria-hidden="true" style="position: absolute; right: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--c-inv); color: var(--c-inv-text); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"></path></svg></span>
+    </button>
+  </div>
+  <p class="c-col c-xs c-mute" style="margin-top: -4px; gap: 0"><span>Ganhos no passe: Largada, Pôr do Sol e Temporada</span><span>Reta Final: sai no nível 43, na trilha grátis</span></p>
+
+  <!-- posição da marca -->
+  <div class="c-row c-sb" style="gap: 12px">
+    <h2 class="c-st">Marca</h2>
+    <div class="c-seg c-f1" role="radiogroup" aria-label="Posição da marca TB3 no cartão" style="max-width: 252px">
+      <button type="button" class="on" role="radio" aria-checked="true">Embaixo</button>
+      <button type="button" role="radio" aria-checked="false">Em cima</button>
+      <button type="button" role="radio" aria-checked="false" aria-label="Discreta: só o símbolo, pequeno">Discreta</button>
+    </div>
+  </div>
+
+  <!-- adesivos: a medalha de hoje, os pacotes TB3 e as figurinhas ganhos no passe (trilha grátis) -->
+  <div class="c-sec"><h2 class="c-st">Adesivos</h2><a class="c-lk" href="CPerfil.dc.html" aria-label="Ver o álbum da Temporada 1: 12 de 16 figurinhas">Álbum 12/16<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a></div>
+  <div data-bleed="" style="margin: 0 -18px; padding: 4px 18px 2px; overflow-x: auto">
+    <div class="c-row" role="group" aria-label="Adesivos no cartão" style="gap: 8px; width: max-content; align-items: stretch">
+      <button type="button" class="c-opt col on" aria-pressed="true" aria-label="Medalha Reta Final, ganha hoje no nível 40 do passe. Está no cartão" style="background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card); position: relative; width: 84px; min-height: 100px; padding: 10px 4px 8px; gap: 7px; font-size: calc(12px * var(--c-fs)); line-height: 1.2">
+        <span class="c-fig sm" aria-hidden="true" style="width: 42px; height: 42px; border-width: 2.5px; border-radius: 12px; padding: 2px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"></circle><path d="M8.5 10.2L6 3h4l2 4.5L14 3h4l-2.5 7.2"></path><path d="M12 12.5v5"></path></svg></span>
+        Reta Final
+        <span aria-hidden="true" style="position: absolute; top: 5px; right: 5px; width: 20px; height: 20px; border-radius: 50%; background: var(--c-sel); color: var(--c-sel-ink); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>
+      </button>
+      <button type="button" class="c-opt col on" aria-pressed="true" aria-label="Adesivo Tamo junto, do pacote TB3. Colado agora: mova arrastando na prévia ou com as setas do teclado" style="background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card); position: relative; width: 84px; min-height: 100px; padding: 10px 4px 8px; gap: 7px; font-size: calc(12px * var(--c-fs)); line-height: 1.2">
+        <span class="c-d" aria-hidden="true" style="height: 42px; display: flex; align-items: center"><span style="display: block; padding: 3px 5px 4px; border-radius: 8px; background: var(--c-grp); color: var(--c-grp-ink); border: 2px solid #FFFFFF; font-size: calc(13px * var(--c-dz)); line-height: 1; white-space: nowrap; transform: rotate(5deg)">Tamo junto!</span></span>
+        <span class="c-row" style="gap: 5px; justify-content: center">Tamo junto<span class="c-custom dot" aria-hidden="true"></span></span>
+        <span aria-hidden="true" style="position: absolute; top: 5px; right: 5px; width: 20px; height: 20px; border-radius: 50%; background: var(--c-sel); color: var(--c-sel-ink); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>
+      </button>
+      <button type="button" class="c-opt col" aria-pressed="false" aria-label="Adesivo da chama: 5 semanas seguidas" style="width: 84px; min-height: 100px; padding: 10px 4px 8px; gap: 7px; font-size: calc(12px * var(--c-fs)); line-height: 1.2">
+        <span class="c-fig sm flat" aria-hidden="true" style="width: 42px; height: 42px; border-width: 2.5px; border-radius: 50%; padding: 0; flex-direction: row; gap: 0"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg><span class="c-num" style="font-size: calc(19px * var(--c-dz))">5</span></span>
+        5 semanas
+      </button>
+      <button type="button" class="c-opt col" aria-pressed="false" aria-label="Adesivo Bora, do pacote TB3" style="width: 84px; min-height: 100px; padding: 10px 4px 8px; gap: 7px; font-size: calc(12px * var(--c-fs)); line-height: 1.2">
+        <span class="c-d" aria-hidden="true" style="height: 42px; display: flex; align-items: center"><span style="display: block; padding: 4px 9px 5px; border-radius: 999px; background: var(--c-inv); color: var(--c-inv-text); border: 2px solid #FFFFFF; font-size: calc(18px * var(--c-dz)); line-height: 1; white-space: nowrap; transform: rotate(5deg)">Bora!</span></span>
+        Bora!
+      </button>
+      <button type="button" class="c-opt col" aria-pressed="false" aria-label="Figurinha Praça Cheia, 11 de 16 do álbum da temporada" style="width: 84px; min-height: 100px; padding: 10px 4px 8px; gap: 7px; font-size: calc(12px * var(--c-fs)); line-height: 1.2">
+        <span class="c-fig sm g" aria-hidden="true" style="width: 42px; height: 42px; border-width: 2.5px; border-radius: 12px; padding: 2px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="7" cy="9" r="2.5"></circle><circle cx="17" cy="9" r="2.5"></circle><circle cx="12" cy="7" r="2.5"></circle><path d="M3 19c.4-3 2-4.5 4-4.5M21 19c-.4-3-2-4.5-4-4.5M7.5 19c.5-3.2 2.3-5 4.5-5s4 1.8 4.5 5"></path></svg></span>
+        Praça Cheia
+      </button>
+    </div>
+  </div>
+  <p class="c-xs c-mute" style="margin-top: -4px">Pacotes TB3 e figurinhas: ganhos na trilha grátis do passe</p>
+
+  <!-- salvar como meu padrão -->
+  <div class="c-row" style="gap: 12px; padding: 0 0 0 2px; border-top: var(--c-bw) solid var(--c-div); padding-top: 4px">
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--c-sel-t)"><path d="M6 3h12v18l-6-4-6 4z"></path></svg>
+    <span class="c-col c-f1" style="gap: 1px"><span class="c-b">Salvar como meu padrão</span><span class="c-xs c-mute">Os próximos cartões já saem assim</span></span>
+    <button type="button" class="c-sw" aria-pressed="false" aria-label="Salvar como meu padrão: os próximos cartões já saem com este modelo, dados, fundo, marca e adesivos"></button>
+  </div>
+
+  <!-- postar: a única ação cheia desta dobra -->
+  <button type="button" class="c-btn xl"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-dasharray="4 2.5"></circle><path d="M12 8.5v7M8.5 12h7"></path></svg>Postar nos stories</button>
+  <div class="c-row c-wrap" style="gap: 10px; margin-top: -2px">
+    <a class="c-btn sec in" href="CGrupo.dc.html" style="flex: 1 1 150px; padding: 0 10px; gap: 8px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--c-grp-t)"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M17 14.5c2.2.2 3.6 1.7 4 4.5"></path></svg>Mandar no Trio</a>
+    <button type="button" class="c-btn sec in" style="flex: 1 1 150px; padding: 0 10px; gap: 8px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--c-grp-t)"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"></path></svg>Salvar imagem</button>
+  </div>
+
+  <!-- dica da Ana depois da corrida -->
+  <a class="c-card inv" href="CDica.dc.html" style="flex-direction: row; align-items: center; gap: 12px; padding: 12px 12px 12px 14px; margin-top: 2px">
+    <img class="c-av m" src="/fotos/ana.jpg" alt="Ana, nutricionista" style="border-color: var(--c-inv-line)">
+    <span class="c-col c-f1" style="gap: 2px"><span class="c-lbl">Dica da Ana · pós-corrida</span><span class="c-d c-h3">Bota proteína no prato</span><span class="c-xs c-mute">Orientação geral, não substitui consulta.</span></span>
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M9 6l6 6-6 6"></path></svg>
+  </a>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1600}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

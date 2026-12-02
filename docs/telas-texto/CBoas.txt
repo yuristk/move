@@ -1,0 +1,66 @@
+[nota: capa: foto real, marca no topo e as quatro modalidades. A foto some no fundo do tema (máscara), sem emenda; o escuro do topo é o --c-photo-ov]
+ {alt: Duda e amigos sorrindo juntos na largada de uma corrida de rua} {src: /fotos/selfie.jpg} 
+ {aria-label: TB3 Move Junto} 
+ TB3 
+ Move Junto 
+ {aria-label: Modalidades} 
+ Caminhada 
+ Corrida 
+ Academia 
+ Natação 
+[nota: promessa da marca: sobre o fundo do tema, onde a foto já sumiu]
+ Ninguém começa sozinho. 
+ Saúde de verdade é melhor em grupo. Chama um amigo, abre uma sessão e se mexe junto. 
+[nota: prova social]
+ {aria-label: Quem treinou junto hoje} 
+ {aria-label: Bia, Marcos, Jú, Lucas e Duda treinaram hoje} 
+ {src: /fotos/av2.jpg} 
+ {src: /fotos/av9.jpg} 
+ {src: /fotos/av6.jpg} 
+ {src: /fotos/av10.jpg} 
+ {src: /fotos/av5.jpg} 
+ 1.284 ao vivo 
+ pessoas da Baixada treinaram juntas hoje 
+[nota: o que tem no app]
+ {aria-label: O que tem no app} 
+ Mapa ao vivo 
+ a galera na rota, só no treino 
+ Sequência 
+ semana junto acende a chama 
+ {src: /fotos/ana.jpg} {src: /fotos/av8.jpg} 
+ Dicas de nutri 
+ Ana e Roger, sem dieta pronta 
+[nota: promessa "do seu jeito": o mesmo Início em três temas. Escolha no fim do cadastro]
+ Do seu jeito o grupo vê tudo igual 
+ {aria-label: Prévia do Início no tema Petróleo, o padrão} 
+ {src: /fotos/hero.jpg} 
+ Aa 
+ Petróleo 
+ Grátis · padrão 
+ {aria-label: Prévia do Início no tema Simply, claro} 
+ {src: /fotos/hero.jpg} 
+ Aa 
+ Simply 
+ Grátis · claro 
+ {aria-label: Prévia do Início no tema Neon, que sai no nível 30 do passe, trilha grátis} 
+ {src: /fotos/hero.jpg} 
+ Aa 
+ Neon 
+ Passe 30 
+ Tema, cor e quanto de jogo aparece. Escolhe no fim do cadastro e troca quando quiser. 
+[nota: camada de jogo (modo Completo): o presente de toda temporada (níveis 1 e 2 já ganhos), a Largada (6 primeiros treinos em dobro) e como se ganha. Sem números de XP. Temporada 1 "Largada", 5 out a 27 dez]
+ {aria-label: Passe da Temporada Largada} 
+ {aria-label: Nível 2 do passe} 2 
+ Passe · Temporada Largada 
+ Você já entra no nível 2 
+ Já vem com a figurinha Fundador T1 e a moldura Largada . Os 6 primeiros treinos valem XP em dobro. 
+ {aria-label: Como se ganha} 
+ +XP 
+ Treino vale XP junto vale mais 
+ 16 figurinhas no álbum da T1 
+ Sem sorte nem caixa surpresa: é só treinar. Prefere sem jogo? No cadastro tem o modo Zen. 
+[nota: ação: no app, os dois botões ficam presos embaixo enquanto a tela rola]
+ {href: CCadastro.dc.html} Criar conta 
+ {href: CPainel.dc.html} Já tenho conta 
+ Sem ranking de velocidade: aqui conta quem aparece 
+ App pra maiores de 18 anos.

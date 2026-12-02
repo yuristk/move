@@ -1,0 +1,75 @@
+[nota: topo com foto: texto branco sobre a foto escurecida; a foto some no fundo do tema (vale pra todos os temas)]
+ {src: /fotos/casal.jpg} 
+ {aria-label: Voltar pro perfil} {href: CPerfil.dc.html} 
+ Privacidade e ajustes 
+ {alt: Foto do Yuri} {src: /fotos/av4.jpg} 
+ Seu treino, suas regras 
+ Você escolhe quem vê e o que aparece. Vale na hora. 
+[nota: entrada em destaque pra central de personalização (a central é o CPersonalizar; aqui só o resumo do que está em uso)]
+ {aria-label: Aparência: tema Petróleo, paleta Clássico, modo Completo. Sóbrio e Neon ganhos no passe. Abrir Personalizar} {href: CPersonalizar.dc.html} 
+ Aa 
+ Aparência 
+ Tema, cores e seu Início 
+ Petróleo · Clássico · Completo 
+ 2 temas ganhos no passe 
+[nota: quem vê seus treinos]
+ Quem vê seus treinos 
+ {aria-label: Quem vê seus treinos} 
+ {aria-label: Quem vê seus treinos} 
+ Meus grupos 
+ Amigos 
+ Só eu 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} {alt: Jú} {src: /fotos/av6.jpg} 
+ Roger, Ana e Jú veem agora Trio das 6h · Caminhada com a Jú 
+[nota: localização: ao vivo só na sessão, pontas da rota escondidas]
+ Localização Protegida 
+ {aria-label: Localização} 
+ {alt: Yuri no mapa da sessão} {src: /fotos/av4.jpg} 
+ {alt: Roger no mapa da sessão} {src: /fotos/av8.jpg} 
+ Ao vivo · só a sessão vê · some no fim 
+ 300 m escondidos 
+ Esconder início e fim da rota Corta 300 m de cada ponta, pra não mostrar onde você mora. 
+ {aria-label: Esconder início e fim da rota} 
+ {alt: Miniatura do cartão do treino} {src: /fotos/selfie.jpg} 
+ Mapa no cartão postado Só o desenho, sem nome de rua 
+ {aria-label: Mostrar o mapa no cartão postado} 
+[nota: seu jogo (modo Completo): o que o grupo vê, a meta da semana e as prévias Premium do passe]
+ Seu jogo {aria-label: Modo de jogo Completo. Trocar modo} {href: CJogo.dc.html} Modo Completo 
+ {aria-label: Seu jogo: o que o grupo vê, sua meta e as prévias Premium} 
+ {aria-label: Mostrar pro grupo meu nível no passe: 39} 39 Meu nível 
+ {aria-label: Aparecer no pódio de presença} Pódio 
+ {aria-label: Mostrar pro grupo o status que você marca: cheguei, tô indo} {src: /fotos/av4.jpg} Meu status 
+ O grupo vê o que está marcado. Pódio é só presença; status, só quando você marca. 
+ Meta da semana: 3 dias Bater vale +80 XP . Mudou? Vale a partir da próxima segunda. 
+ {aria-label: Meta da semana: 3 dias, mínimo 2} 
+ {aria-label: Diminuir a meta pra 2 dias} 
+ 3 
+ {aria-label: Aumentar a meta pra 4 dias} 
+ {aria-label: Ocultar prévias Premium: no Passe, a faixa Premium vira uma linha só} Sem prévias do Premium 
+ {aria-label: Seu nome no Mural da Temporada, se você fechar a trilha} Nome no Mural se fechar a trilha 
+[nota: avisos por tipo + horário de silêncio]
+ Avisos 5 de 6 ligados 
+ {aria-label: Avisos por tipo} 
+ {aria-label: Convites pra treinar: quando marcam treino com você} Convites pra treinar 
+ {aria-label: Sessão aberta por um amigo, pra entrar na hora} Sessão aberta por um amigo 
+ {aria-label: Lembrete do desafio do Trio das 6h} Desafio falta 1 treino 
+ {aria-label: Treino surpresa do grupo: no máximo 1 por semana, registro com foto até 23h59, nunca entre 22h e 6h nem, no calor, entre 10h e 16h} Treino surpresa 1 por semana 
+ {aria-label: Dicas novas da Ana e do Roger, depois do treino} Dicas novas Ana e Roger 
+ {aria-label: Resumo da semana, todo domingo, com o grupo} Resumo todo domingo 
+ Horário de silêncio 22h às 6h · nada toca 
+ {aria-label: Mudar o horário de silêncio, hoje das 22h às 6h} Mudar 
+[nota: celular e dados]
+ Celular e dados Modo leve ligado 
+ {aria-label: Celular e dados} 
+ {aria-label: Economia de bateria: mapa ao vivo a cada 10 segundos} Poupar bateria mapa a cada 10 s 
+ {aria-label: Usar pouco dado móvel: vídeos das dicas só no Wi-Fi} Pouco dado vídeo só no Wi-Fi 
+[nota: seus dados: consentimentos separados (LGPD), baixar e apagar]
+ Seus dados Termos e privacidade 
+ {aria-label: Seus dados e o que você autoriza} 
+ Dados de saúde não são vendidos nem usados em propaganda. 
+ Cada permissão é separada, parceiro pede a dele. Desligar não tira o XP já ganho. 
+ Saúde do celular no XP Treinos de relógio e outros apps 
+ {aria-label: Usar treinos da Saúde do celular no XP} 
+ {aria-label: Baixar meus dados: treinos, rotas e fotos num arquivo só} Baixar dados 
+ {aria-label: Apagar minha conta e todos os meus dados, sem volta} Apagar a conta 
+ Baixar é grátis. Apagar a conta leva tudo, sem volta.

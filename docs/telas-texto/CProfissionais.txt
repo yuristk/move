@@ -1,0 +1,74 @@
+[nota: cabeçalho: tela interna da aba Dicas]
+ {aria-label: Voltar pras Dicas} {href: CDicas.dc.html} 
+ Com registro verificado Profissionais 
+[nota: aviso fixo (sempre aqui, não fecha)]
+ {aria-label: Quem ganha com esta lista} 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} 
+ Roger e Ana são sócios da TB3. A TB3 cobra uma taxa fixa mensal dos profissionais listados e não cobra por indicação. 
+[nota: camada de jogo: o prêmio do passe que se usa aqui (aula aberta com professor parceiro)]
+ {alt: Turma de seis pessoas correndo juntas na areia da praia} {src: /fotos/grupo.jpg} 
+ Prêmio do passe · nível 25 
+ Sua aula aberta tá guardada 
+ Natação, corrida ou funcional Grátis, em grupo · conta como treino 
+ +100 XP 
+ {href: CResgate.dc.html} Escolher turma 
+[nota: busca]
+ Buscar profissional 
+[nota: filtro por tipo]
+ {aria-label: Tipo de profissional} 
+ Todos 
+ Natação 
+ Corrida 
+ Personal 
+ Nutrição 
+ Fisioterapia 
+[nota: onde, Vale TB3 e salvar este filtro (o ponto de personalização da tela: vira um atalho nos filtros)]
+ {aria-label: Baixada, todas as cidades. Trocar cidade ou bairro} Baixada 
+ Aceita Vale TB3 
+ {aria-label: Salvar este filtro: Todos, Baixada} 
+[nota: 1. personal e corrida (Educação Física: Vale TB3 e aula aberta)]
+ {href: CProfissional.dc.html} 
+ {alt: Thiago Moura} {src: /fotos/amigos.jpg} 
+ Thiago Moura 
+ Personal e treinador de corrida 
+ Registro verificado CREF1 034567-G 
+ Do zero aos 5 km, musculação e treino em dupla 
+ Nova Iguaçu, Centro · praça e academia 
+ Seg, qua e sex, 6h e 19h 
+ Aula aberta · ter, 19h 
+ Aceita Vale TB3 
+[nota: 2. natação (Educação Física, com o aviso de risco da piscina)]
+ {href: CProfissional.dc.html} 
+ {alt: Carla Duarte} {src: /fotos/av3.jpg} 
+ Carla Duarte 
+ Professora de natação 
+ Registro verificado CREF1 012345-G 
+ Adulto iniciante e quem tem medo de água 
+ Duque de Caxias, 25 de Agosto 
+ Ter e qui, 7h e 19h · sáb, 8h 
+ Aula aberta · sáb, 8h 
+ Aceita Vale TB3 
+ Aula só em piscina com guarda-vidas. Avise o professor se você não sabe nadar. 
+[nota: 3. nutricionista: no diretório, sem preço, desconto ou cupom]
+ {href: CProfissional.dc.html} 
+ {alt: Patrícia Rocha} {src: /fotos/amigas.jpg} 
+ Patrícia Rocha 
+ Nutricionista 
+ Registro verificado CRN-4 21100417 
+ Comportamento alimentar e marmita da semana 
+ Nilópolis, Centro · e online 
+ Seg a qui, 9h às 18h 
+ Nutricionista aparece aqui sem preço, desconto ou cupom. Entra por critério público, sem Roger e sem Ana. 
+[nota: como a gente confere]
+ Como a gente confere 
+ Registro no conselho, a cada 12 meses 
+ Entrevista pra quem é de Educação Física 
+ Termo de conduta assinado 
+ Seguro de responsabilidade civil 
+ Venceu o registro, sai da lista na hora. 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

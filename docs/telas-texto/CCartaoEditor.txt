@@ -1,0 +1,98 @@
+[nota: barra de edição: Cancelar · título · Pronto (o único botão cheio da dobra) + desfazer com contador]
+ {href: CCartao.dc.html} Cancelar 
+ Editar cartão 
+ Corrida do Trio · sáb, 28 nov 
+ {href: CCartao.dc.html} Pronto 
+ {aria-label: Desfazer a última mudança. 2 mudanças até agora} Desfazer 2 
+ Voltar ao padrão 
+[nota: prévia 9:16 do cartão: é o que sai no story. O adesivo recém-colado fica marcado pra mover]
+ {aria-label: Prévia do cartão} 
+ {aria-label: Prévia do cartão no modelo Foto do grupo, com o fundo do tema: selfie do Trio das 6h na chegada, 5,0 km juntos em 31:02, Roger, Ana e Yuri, 5 semanas seguidas, a medalha Reta Final de hoje e o adesivo Tamo junto, que você acabou de colar. O ritmo está escondido. A marca fica embaixo.} 
+ {src: /fotos/selfie.jpg} 
+ Corrida · 6h15 
+ 28 nov 
+[nota: adesivo recém-colado (pacote TB3), selecionado: contorno tracejado, tirar e girar]
+ Tamo junto! 
+ Trio das 6h 
+ 5,0 
+ km juntos 
+[nota: medalha de hoje colada no canto, longe dos rostos]
+ Reta Final 
+[nota: sem o ritmo: só o tempo e a rota (sem o início e o fim, em pontilhado)]
+ 31:02 tempo 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av4.jpg} 
+ Roger, Ana e Yuri 5 semanas seguidas 
+ TB3 MOVE JUNTO 
+ #MoveJunto 
+ Assim o grupo vê {aria-label: A bolinha} marca o que você mudou agora 
+[nota: modelo]
+ Modelo Trocar foto 
+ {aria-label: Modelo do cartão} 
+ {aria-label: Com foto do grupo, o seu padrão. Em uso} 
+ {src: /fotos/selfie.jpg} 
+ Com foto
+ {aria-label: Só a rota: a rota sem o início e o fim e os números} 
+ Só a rota
+ {aria-label: Minimalista: só os números, sem foto} 
+ 5,0 
+ Minimalista
+ {aria-label: Figurinha: a medalha Reta Final grande, com os números embaixo} 
+ Figurinha
+[nota: quais dados aparecem]
+ Dados XP e nível ficam com você 
+ {aria-label: Dados que aparecem no cartão} 
+ {aria-label: Distância: 5,0 km. Aparece} 5,0 km 
+ {aria-label: Tempo: 31:02. Aparece} 31:02 tempo 
+ {aria-label: Ritmo: 6:12 por km. Escondido agora} 6:12 ritmo 
+ {aria-label: Sequência: 5 semanas seguidas. Aparece} 5 semanas 
+ {aria-label: Grupo: Roger, Ana e Yuri. Aparece} {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av4.jpg} grupo 
+ Roger e Ana toparam aparecer. Rota sem início e fim . 
+[nota: cor de fundo: as do tema e os cartões de story que saem na trilha grátis do passe (sem sorte)]
+ Fundo Do tema · segue o seu tema 
+ {aria-label: Fundo do cartão} 
+ {aria-label: Do tema: segue o seu tema. Em uso} 
+ {aria-label: Invertido: claro no tema escuro, escuro no tema claro} 
+ {aria-label: Cor do grupo} 
+ {aria-label: Cartão Largada, ganho no nível 6 do passe} 
+ {src: /fotos/hero.jpg} 
+ {aria-label: Cartão Pôr do Sol na Baixada, ganho no nível 16 do passe} 
+ {src: /fotos/amigos.jpg} 
+ {aria-label: Cartão Temporada, ganho no nível 29 do passe} 
+ {src: /fotos/grupo.jpg} 
+ {aria-label: Cartão Reta Final: sai no nível 43 do passe, na trilha grátis. Toque pra ver como fica} 
+ {src: /fotos/movimento.jpg} 
+ Ganhos no passe: Largada, Pôr do Sol e Temporada Reta Final: sai no nível 43, na trilha grátis 
+[nota: posição da marca]
+ Marca 
+ {aria-label: Posição da marca TB3 no cartão} 
+ Embaixo 
+ Em cima 
+ {aria-label: Discreta: só o símbolo, pequeno} Discreta 
+[nota: adesivos: a medalha de hoje, os pacotes TB3 e as figurinhas ganhos no passe (trilha grátis)]
+ Adesivos {aria-label: Ver o álbum da Temporada 1: 12 de 16 figurinhas} {href: CPerfil.dc.html} Álbum 12/16 
+ {aria-label: Adesivos no cartão} 
+ {aria-label: Medalha Reta Final, ganha hoje no nível 40 do passe. Está no cartão} 
+ Reta Final
+ {aria-label: Adesivo Tamo junto, do pacote TB3. Colado agora: mova arrastando na prévia ou com as setas do teclado} 
+ Tamo junto! 
+ Tamo junto 
+ {aria-label: Adesivo da chama: 5 semanas seguidas} 
+ 5 
+ 5 semanas
+ {aria-label: Adesivo Bora, do pacote TB3} 
+ Bora! 
+ Bora!
+ {aria-label: Figurinha Praça Cheia, 11 de 16 do álbum da temporada} 
+ Praça Cheia
+ Pacotes TB3 e figurinhas: ganhos na trilha grátis do passe 
+[nota: salvar como meu padrão]
+ Salvar como meu padrão Os próximos cartões já saem assim 
+ {aria-label: Salvar como meu padrão: os próximos cartões já saem com este modelo, dados, fundo, marca e adesivos} 
+[nota: postar: a única ação cheia desta dobra]
+ Postar nos stories 
+ {href: CGrupo.dc.html} Mandar no Trio 
+ Salvar imagem 
+[nota: dica da Ana depois da corrida]
+ {href: CDica.dc.html} 
+ {alt: Ana, nutricionista} {src: /fotos/ana.jpg} 
+ Dica da Ana · pós-corrida Bota proteína no prato Orientação geral, não substitui consulta.

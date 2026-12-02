@@ -1,0 +1,63 @@
+[nota: capa: foto sangrando; voltar, mandar no grupo e salvar sobre a foto escurecida; título em branco (o degradê é escuro em todos os temas)]
+ {alt: Omelete de forno com legumes e queijo gratinado, servida na frigideira} {src: /fotos/omelete.jpg} 
+ {aria-label: Voltar pras dicas} {href: CDicas.dc.html} 
+ Mandar no grupo 
+ Salvar 
+ Receita · depois do treino 
+ Omelete de forno com legumes 
+ 15 min de preparo 
+ Fácil 
+ uma assadeira 
+ {src: /fotos/av6.jpg} {src: /fotos/av9.jpg} {src: /fotos/ana.jpg} Jú, Marcos e Ana já fizeram 
+[nota: quem assina e por que depois do treino: cartão invertido (fala de nutricionista) com o aviso]
+ {alt: Roger, nutricionista} {src: /fotos/av8.jpg} 
+ Por que depois do treino 
+ Receita do Roger 
+ Nutricionista · revisada em nov 2026 
+ Junta proteína do ovo com legumes num prato só, rápido de fazer quando você chega cansado. 
+ Dá pra deixar pronto na véspera. 
+ Orientação geral, não substitui consulta. Quantidades individuais dependem de avaliação com nutricionista. 
+[nota: ingredientes: o ponto de ajuste da tela (porções de 1 a 4 e trocas por preferência); as trocas possíveis do Roger ficam na linha de cada item]
+ Ingredientes 6 itens · já é vegetariana 
+ {aria-label: Ingredientes pra 3 porções, sem lactose} 
+ Porções 
+ {aria-label: 1 porção} 1 
+ {aria-label: 2 porções, o padrão da receita} 2 
+ {aria-label: 3 porções} 3 
+ {aria-label: 4 porções} 4 
+ Trocas 
+ Sem lactose 
+ Vegetariana 
+ Ovos 6 unidades 
+ Tomate picado 1 e meio 
+ Cebola picada 1 pequena 
+ Abobrinha ou cenoura ralada Outro legume? O que tiver em casa. 1 e ½ xícara 
+ Queijo ralado sem lactose Trocado · sem queijo fica bom igual 
+ 3 colheres 
+ Sal, pimenta e cheiro-verde a gosto 
+ Personalizado 
+ {aria-label: Voltar ao padrão: 2 porções, sem trocas} Voltar ao padrão 
+[nota: modo de preparo: os passos já usam as porções e a troca; atalho pro tamanho do texto]
+ Modo de preparo {aria-label: Letra maior: tamanho do texto} {href: CTemaCores.dc.html} Letra maior 
+ {aria-label: Modo de preparo em 4 passos} 
+ 1 
+ Bate os 6 ovos com sal e pimenta numa tigela. 
+ 2 
+ Mistura os legumes e o cheiro-verde. 
+ 3 
+ Despeja numa assadeira untada e cobre com o queijo sem lactose. 
+ 4 
+ Forno a 200 °C ou airfryer até dourar. Sem forno? Faz na frigideira com tampa. 
+ {aria-label: Ligar um timer} 
+ {aria-label: Ligar timer de 12 minutos pro forno} Forno 12 min 
+ {aria-label: Ligar timer de 8 minutos pra airfryer} Airfryer 8 min 
+[nota: fez essa: o pico de jogo da tela (modo Completo). Receita feita com foto do prato vale +15 XP (1 por dia, até 2 por semana); ler, salvar e mandar no grupo valem 0.
+ Receita não dá figurinha: o álbum da T1 (12/16) é só o do passe. Antes da corrida: passe nível 39, 110 de 190, faltam 80 pro 40; com a receita, faltam 65.
+ Mostra só o próximo prêmio grátis (40 ★ Reta Final), nada de Premium]
+ Fez essa? Mostra o prato +15 XP 
+ Foto do prato · 1 por dia · 0 de 2 nesta semana 
+ {aria-label: Passe da temporada, nível 39 de 50: 110 de 190 XP, faltam 80 pro 40. Com essa receita, faltam 65. Nível 40, Reta Final: Turbo 24 horas e medalha. Ver o passe} {href: CPasse.dc.html} 
+ 39 
+ Passe · Nível 39 110 / 190 XP 
+ Com essa, faltam 65 pro 40 ★ Reta Final: Turbo 24 h e medalha 
+ Fiz essa receita

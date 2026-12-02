@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Treino de natação</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 844px">
+
+  <!-- topo: a piscina vista de cima (sem mapa, sem GPS). A água é tingida com a cor do grupo do tema; raia 3 = Yuri, raia 4 = Jú -->
+  <section aria-label="Tempo de treino na piscina" style="position: relative; flex: none; margin: -52px -18px 0; padding: 40px 18px 12px; overflow: hidden; display: flex; flex-direction: column; gap: 4px; border-radius: 0 0 calc(var(--c-r) + 8px) calc(var(--c-r) + 8px); border-bottom: var(--c-bw) solid var(--c-line); background: linear-gradient(180deg, color-mix(in srgb, var(--c-bg) 62%, transparent) 0%, transparent 34%, transparent 72%, color-mix(in srgb, var(--c-bg) 46%, transparent) 100%), linear-gradient(180deg, color-mix(in srgb, var(--c-grp) 22%, var(--c-bg)) 0%, color-mix(in srgb, var(--c-grp) 11%, var(--c-bg)) 100%)">
+
+    <!-- as raias: cordas, a faixa do fundo com o T na ponta e a parede da virada; somem atrás do cronômetro -->
+    <svg aria-hidden="true" width="390" height="280" viewBox="0 0 390 280" fill="none" style="position: absolute; left: 0; top: 0; pointer-events: none">
+      <defs>
+        <linearGradient id="natFundo" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset=".2" stop-color="#FFFFFF"></stop><stop offset=".33" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset=".67" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset=".8" stop-color="#FFFFFF"></stop><stop offset="1" stop-color="#FFFFFF"></stop></linearGradient>
+        <linearGradient id="natCorda" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset=".2" stop-color="#FFFFFF"></stop><stop offset=".33" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset=".67" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset=".8" stop-color="#FFFFFF"></stop><stop offset="1" stop-color="#FFFFFF"></stop></linearGradient>
+        <mask id="natMFundo" maskUnits="userSpaceOnUse" x="0" y="0" width="390" height="280"><rect width="390" height="280" fill="url(#natFundo)"></rect></mask>
+        <mask id="natMCorda" maskUnits="userSpaceOnUse" x="0" y="0" width="390" height="280"><rect width="390" height="280" fill="url(#natCorda)"></rect></mask>
+      </defs>
+      <g mask="url(#natMFundo)" style="stroke: var(--c-text); opacity: .16" stroke-linecap="round">
+        <path d="M40 119H338M40 182H338" stroke-width="7"></path>
+        <path d="M338 107v24M338 170v24M40 107v24M40 170v24" stroke-width="5"></path>
+      </g>
+      <g mask="url(#natMCorda)" stroke-width="4" stroke-linecap="round">
+        <path d="M0 26H390M0 88H390M0 151H390M0 214H390" style="stroke: var(--c-grp); opacity: .7" stroke-dasharray="7 9"></path>
+        <path d="M8 26H390M8 88H390M8 151H390M8 214H390" style="stroke: var(--c-text); opacity: .36" stroke-dasharray="7 9"></path>
+      </g>
+      <path d="M384 0V280" style="stroke: var(--c-text); opacity: .16" stroke-width="6"></path>
+    </svg>
+
+    <div class="c-row" style="position: relative; min-height: 44px; gap: 8px">
+      <a class="c-icobtn sm" href="CPainel.dc.html" aria-label="Minimizar, o treino continua rodando" style="background: color-mix(in srgb, var(--c-bg) 55%, transparent)">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+      </a>
+      <h1 class="c-live" style="height: auto; min-height: 30px; padding: 4px 12px; line-height: 1.15; background: color-mix(in srgb, var(--c-bg) 88%, transparent)"><i></i>Natação ao vivo</h1>
+      <button type="button" class="c-icobtn sm" aria-pressed="false" aria-label="Trava de água: com a mão molhada, só o mais 1 volta responde" style="margin-left: auto; background: color-mix(in srgb, var(--c-bg) 55%, transparent)">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.4 6 10.8A6 6 0 0 1 6 13.8C6 9.4 12 3 12 3z"></path><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.4"></path></svg>
+      </button>
+      <a class="c-icobtn sm" href="CTelaTreino.dc.html" aria-label="Editar os dados que aparecem na tela do treino" style="background: color-mix(in srgb, var(--c-bg) 55%, transparent)">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"></path><circle cx="15" cy="7" r="2"></circle><circle cx="9" cy="17" r="2"></circle></svg>
+      </a>
+    </div>
+
+    <!-- número das raias e quem está em cada uma (o grupo se vê; nada de posição na água) -->
+    <span class="c-xs c-b c-mute c-tn" aria-hidden="true" style="position: absolute; left: 16px; top: 111px">3</span>
+    <span class="c-xs c-b c-mute c-tn" aria-hidden="true" style="position: absolute; left: 16px; top: 174px">4</span>
+    <div role="img" aria-label="Você na raia 3 e a Jú na raia 4" style="position: absolute; right: 18px; top: 103px; display: flex; flex-direction: column; align-items: flex-end; gap: 31px">
+      <span class="c-row" style="gap: 6px"><span class="c-xs c-b">Você</span><img class="c-av s me" src="/fotos/av4.jpg" alt="" style="width: 32px; height: 32px"></span>
+      <span class="c-row" style="gap: 6px"><span class="c-xs c-b">Jú</span><img class="c-av s g" src="/fotos/av6.jpg" alt="" style="width: 32px; height: 32px"></span>
+    </div>
+
+    <div class="c-col c-ctr" role="timer" aria-label="Tempo de treino: 16 minutos e 36 segundos. Sessão do grupo Caminhada com a Jú, começou às 19h04" style="position: relative; gap: 0; margin-top: 4px; min-height: 119px">
+      <span class="c-lbl" style="color: var(--c-text)">Tempo de treino</span>
+      <span class="c-num" style="font-size: calc(84px * var(--c-dz) * min(var(--c-fs), 1.12)); margin-top: 2px; text-shadow: 0 0 calc(60px * var(--c-glow) * (1 - var(--c-tilt))) color-mix(in srgb, var(--c-grp) 40%, transparent)">16<span class="c-tg">:</span>36</span>
+      <span class="c-sm c-mute" style="margin-top: 2px">Começou às 19h04</span>
+    </div>
+
+    <div class="c-row c-sb c-wrap c-xs" style="position: relative; gap: 4px 12px; margin-top: 8px">
+      <span class="c-row" role="img" aria-label="Check-in por QR feito às 19h02 no Clube Raia Mansa, piscina da lista TB3" style="gap: 6px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"></path><path d="M14 17l2 2 4-4"></path></svg><span>Check-in · <b>Clube Raia Mansa</b></span></span>
+      <span class="c-row" role="img" aria-label="Piscina de 25 metros, com guarda-vidas de plantão" style="gap: 6px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="3.5"></circle><path d="M6 6l3.5 3.5M14.5 14.5L18 18M18 6l-3.5 3.5M9.5 14.5L6 18"></path></svg><span>25&nbsp;m · <span style="white-space: nowrap">guarda-vidas</span></span></span>
+    </div>
+  </section>
+
+  <!-- os dados que o Yuri escolheu pra natação: metros, voltas e ritmo por 100 m -->
+  <section aria-label="Seus números na piscina" style="display: grid; grid-template-columns: auto var(--c-bw) auto var(--c-bw) auto; justify-content: space-between; column-gap: 6px; padding: 0 2px">
+    <div class="c-col" style="gap: 4px"><span class="c-num" style="font-size: calc(42px * var(--c-dz) * min(var(--c-fs), 1.12))">275<span class="c-mute" style="font-size: .44em"> m</span></span><span class="c-sm c-mute">Metros</span></div>
+    <i aria-hidden="true" style="background: var(--c-div)"></i>
+    <div class="c-col" style="gap: 4px"><span class="c-num" style="font-size: calc(42px * var(--c-dz) * min(var(--c-fs), 1.12))">11<span class="c-mute" style="font-size: .44em"> de 16</span></span><span class="c-sm c-mute">Voltas</span></div>
+    <i aria-hidden="true" style="background: var(--c-div)"></i>
+    <div class="c-col" style="gap: 4px"><span class="c-num" style="font-size: calc(42px * var(--c-dz) * min(var(--c-fs), 1.12))">3:20<span class="c-mute" style="font-size: .44em">/100 m</span></span><span class="c-sm c-mute">Ritmo médio</span></div>
+  </section>
+
+  <!-- meio: rola sozinho se o texto estiver grande; Pausar e Encerrar ficam sempre à vista -->
+  <div class="c-col" style="flex: 1 1 auto; min-height: 0; overflow-y: auto; scrollbar-width: none; gap: var(--c-gap); margin: 0 -18px; padding: 0 18px 2px">
+
+  <!-- séries do dia + contador de voltas (o botão cheio da tela: na borda, com a mão molhada) -->
+  <section class="c-card hi" aria-label="Séries de hoje" style="flex: none; gap: 12px">
+    <div class="c-row c-sb c-wrap" style="align-items: flex-end; gap: 6px 10px">
+      <div class="c-col" style="gap: 3px">
+        <span class="c-lbl">Série 3 de 4 · crawl</span>
+        <h2 class="c-d c-h2">Volta 4 de 6</h2>
+      </div>
+      <span class="c-tag" style="margin-bottom: 2px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M9 2h6"></path></svg>descanso 30 s</span>
+    </div>
+
+    <!-- 16 voltas de 25 m: cada traço é uma volta, agrupadas por série -->
+    <div role="img" aria-label="Séries: aquecimento 4 voltas feitas, pernada 4 voltas feitas, crawl 3 de 6 feitas, solto 2 voltas a fazer" style="display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 4fr) minmax(0, 6fr) minmax(max-content, 2fr); gap: 8px">
+      <div class="c-col" style="gap: 6px"><div class="c-steps" style="gap: 3px"><i></i><i></i><i></i><i></i></div><span class="c-xs c-mute">Aquecer</span></div>
+      <div class="c-col" style="gap: 6px"><div class="c-steps" style="gap: 3px"><i></i><i></i><i></i><i></i></div><span class="c-xs c-mute">Pernada</span></div>
+      <div class="c-col" style="gap: 6px"><div class="c-steps" style="gap: 3px"><i></i><i></i><i></i><i class="nx" style="border-color: var(--c-sel); background: var(--c-sel-soft)"></i><i class="nx"></i><i class="nx"></i></div><span class="c-xs c-b c-tsel">Crawl · agora</span></div>
+      <div class="c-col" style="gap: 6px"><div class="c-steps" style="gap: 3px"><i class="nx"></i><i class="nx"></i></div><span class="c-xs c-mute">Solto</span></div>
+    </div>
+
+    <div class="c-row" style="gap: 10px">
+      <button type="button" class="c-btn sec ico" aria-label="Tirar uma volta, se contou a mais"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 12h12"></path></svg></button>
+      <button type="button" class="c-btn" aria-label="Mais 1 volta, 25 metros" style="flex: 1"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg>1 volta<span style="font-family: var(--c-font); font-weight: 600; font-size: calc(13px * var(--c-fs)); letter-spacing: 0; text-transform: none">25 m</span></button>
+    </div>
+  </section>
+
+  <!-- nadando junto + XP rolando (modo Completo): +100 treino e +50 junto quando passar dos 20 min -->
+  <section class="c-card" aria-label="Nadando junto: você e a Jú, do grupo Caminhada com a Jú, 650 metros somados. XP deste treino" style="flex: none; gap: 12px">
+    <div class="c-row" style="gap: 12px">
+      <div class="c-stk" style="flex: none; position: relative">
+        <span style="position: relative; display: flex"><img class="c-av me" src="/fotos/av4.jpg" alt="Você, Yuri"><i class="c-st-dot"></i></span>
+        <span style="position: relative; display: flex; margin-left: -9px"><img class="c-av g" src="/fotos/av6.jpg" alt="Jú"><i class="c-st-dot"></i></span>
+        <!-- a reação que a Jú mandou agora: a ponta do balão fica em cima da Jú -->
+        <span role="status" aria-label="A Jú mandou Boa! pra você agora" style="position: absolute; z-index: 2; bottom: calc(100% + 4px); right: 0; padding: 5px 10px; border-radius: 12px 12px 3px 12px; background: var(--c-inv); color: var(--c-inv-text); font: 700 calc(12px * var(--c-fs))/1 var(--c-font); white-space: nowrap; box-shadow: 0 6px 14px rgba(0, 0, 0, .25)">Boa, Yuri!</span>
+      </div>
+      <div class="c-col c-f1" style="gap: 2px">
+        <span class="c-b">Você e a Jú</span>
+        <span class="c-xs c-mute">nadando junto · <b class="c-tg">650 m</b></span>
+      </div>
+      <button type="button" class="c-react" aria-label="Mandar Boa! pra Jú"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--c-fire-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-2.8 7-7 0-3-1.6-5.4-3.4-7.2-.3 1.8-1.2 3-2.6 3.6.3-3.2-1-6.2-3.5-8.4C9.2 6 5 8.8 5 15c0 4.2 3 7 7 7z"></path></svg>Boa!</button>
+    </div>
+
+    <!-- XP rolando: garantido quando o treino passar dos 20 min com os metros registrados -->
+    <div class="c-row" style="gap: 14px; align-items: center">
+      <div class="c-col" role="img" aria-label="150 XP rolando: 100 do treino e 50 por nadar junto" style="gap: 3px; flex: none">
+        <span class="c-num c-ta" style="font-size: calc(32px * var(--c-dz) * var(--c-fs))">+150<span style="font-size: .5em"> XP</span></span>
+        <span class="c-row c-xs c-mute" style="gap: 5px"><i class="c-dot live" style="width: 8px; height: 8px"></i>rolando</span>
+      </div>
+      <div class="c-col c-f1" style="gap: 7px">
+        <div class="c-row c-sb c-wrap c-xs" style="gap: 2px 8px"><b>Valida aos 20 min</b><span class="c-mute c-tn" style="white-space: nowrap">faltam 3:24</span></div>
+        <div class="c-bar a" role="img" aria-label="16 min 36 s de 20 min: faltam 3 min 24 s pra validar o treino"><i style="width: 83%"></i></div>
+        <span class="c-xs c-mute">+100 treino · +50 junto</span>
+      </div>
+    </div>
+
+    <div class="c-row" style="gap: 10px; margin: 0 calc(var(--c-pad) * -1) calc(var(--c-pad) * -1); padding: 8px var(--c-pad); border-top: var(--c-bw) solid var(--c-div)">
+      <span class="c-lico a" style="width: 34px; height: 34px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"></circle><circle cx="12" cy="12" r="4.5"></circle><circle cx="12" cy="12" r=".8" fill="currentColor"></circle></svg></span>
+      <span class="c-sm c-f1">Fecha a mega <b>Experimente uma modalidade nova</b></span>
+      <span class="c-tag a">+150</span>
+    </div>
+  </section>
+  </div>
+
+  <!-- com a mão molhada: encerrar pede um toque longo, pra não fechar o treino sem querer -->
+  <div class="c-row c-mta" style="gap: 10px">
+    <button type="button" class="c-btn sec ico" aria-label="Pausar o treino"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1.2"></rect><rect x="14" y="4" width="4" height="16" rx="1.2"></rect></svg></button>
+    <a class="c-btn sec" href="CResumoTreino.dc.html" aria-label="Encerrar treino: segure por 2 segundos" style="flex: 1; gap: 12px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="16" height="16" rx="3"></rect></svg><span class="c-col" style="gap: 3px; align-items: flex-start">Encerrar treino<span class="c-xs c-mute" style="font-family: var(--c-font); font-weight: 500; letter-spacing: 0; text-transform: none; line-height: 1">segure 2 s</span></span></a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

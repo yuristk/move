@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Painel · tema Brasa</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-brasa a-rosa" style="height: 1800px; padding-top: 34px">
+
+  <!-- cabeçalho: perfil, saudação, personalizar (paleta) e avisos -->
+  <div class="c-row" style="gap: 12px">
+    <a href="CPerfil.dc.html" aria-label="Seu perfil" style="flex: none; display: flex; border-radius: 50%"><img class="c-av me" src="/fotos/av4.jpg" alt="Foto do Yuri" style="width: 52px; height: 52px"></a>
+    <div class="c-col c-f1"><span class="c-mute c-xs">Sábado, 28 de novembro</span><h1 class="c-d c-h1">Fala, Yuri!</h1></div>
+    <!-- ajuste: a paleta leva ao CPersonalizar. O balão é de primeira vez (depois da atualização que trouxe os temas) e some ao fechar -->
+    <div style="position: relative; flex: none">
+      <a class="c-icobtn sm" href="CPersonalizar.dc.html" aria-label="Personalizar o app: tema, cores e o que aparece no Início" style="background: transparent">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.9 1.8-1.9 0-.5-.2-.9-.5-1.3-.3-.3-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8H16a5 5 0 0 0 5-5c0-3.9-4-6.7-9-6.7z"></path><circle cx="7.5" cy="11.5" r="1.1" fill="currentColor"></circle><circle cx="10.5" cy="7.5" r="1.1" fill="currentColor"></circle><circle cx="15" cy="7.8" r="1.1" fill="currentColor"></circle></svg>
+      </a>
+      <div class="c-tip" role="note" style="top: calc(100% + 8px); right: -60px; --tip-x: 75px; width: 176px">
+        <span><b>Novo:</b> deixa o app do seu jeito</span>
+        <button type="button" aria-label="Fechar aviso"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+      </div>
+    </div>
+    <a class="c-icobtn" href="CNotificacoes.dc.html" aria-label="Avisos, 3 novos">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"></path></svg>
+      <span class="c-ping">3</span>
+    </a>
+  </div>
+
+  <!-- 1. Sequência (grande, cartão em destaque) -->
+  <section class="c-card hi ph c-w" aria-label="Sequência do grupo">
+    <div class="c-photo" style="height: 128px; border: 0; border-radius: 0">
+      <img src="/fotos/hero.jpg" alt="Três amigos correndo juntos ao amanhecer" style="object-position: center 30%">
+      <div class="c-row c-sb" style="position: absolute; top: 4px; left: 14px; right: 6px">
+        <span class="c-tag ov">Sequência do grupo</span>
+        <a class="c-row" href="CGrupo.dc.html" aria-label="Ver o Trio das 6h: Yuri, Roger e Ana" style="gap: 2px; min-height: 44px; padding: 0 4px 0 8px; color: #FFFFFF"><span class="c-stk"><img class="c-av s me" src="/fotos/av4.jpg" alt=""><img class="c-av s g" src="/fotos/av8.jpg" alt=""><img class="c-av s g" src="/fotos/ana.jpg" alt=""></span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+      </div>
+      <div class="c-col" style="position: absolute; left: 16px; right: 16px; bottom: 10px; gap: 2px">
+        <div class="c-row" style="gap: 8px; align-items: flex-end">
+          <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="var(--c-fire)" style="margin-bottom: 6px"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg>
+          <span class="c-num" style="font-size: calc(66px * var(--c-dz)); line-height: .9; color: var(--c-fire); text-shadow: 0 0 calc(26px * var(--c-glow)) color-mix(in srgb, var(--c-fire) 55%, transparent)">4</span>
+          <span class="c-d c-h2" style="color: #FFFFFF; padding-bottom: 4px">semanas seguidas</span>
+        </div>
+        <span class="c-xs" style="color: #FFFFFF">treinando juntos · <b>3 de 4</b> nesta semana</span>
+      </div>
+    </div>
+    <div class="c-col" style="padding: 12px 16px 14px; gap: 10px">
+      <div class="c-g7" style="gap: 2px">
+        <div class="c-col c-ctr" style="gap: 5px"><span class="c-xs c-mute">S</span><div class="c-dayck g" role="img" aria-label="Segunda, 23: treino em grupo"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></div></div><div class="c-col c-ctr" style="gap: 5px"><span class="c-xs c-mute">T</span><div class="c-dayck" role="img" aria-label="Terça, 24: sem treino"></div></div><div class="c-col c-ctr" style="gap: 5px"><span class="c-xs c-mute">Q</span><div class="c-dayck s" role="img" aria-label="Quarta, 25: treino sozinho"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></div></div><div class="c-col c-ctr" style="gap: 5px"><span class="c-xs c-mute">Q</span><div class="c-dayck g" role="img" aria-label="Quinta, 26: treino em grupo"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></div></div><div class="c-col c-ctr" style="gap: 5px"><span class="c-xs c-mute">S</span><div class="c-dayck" role="img" aria-label="Sexta, 27: sem treino"></div></div><div class="c-col c-ctr" style="gap: 5px"><span class="c-xs c-bb">hoje</span><div class="c-dayck hj" role="img" aria-label="Hoje, sábado 28: corrida às 6h15"></div></div><div class="c-col c-ctr" style="gap: 5px"><span class="c-xs c-mute">D</span><div class="c-dayck fut" role="img" aria-label="Domingo, 29: ainda não chegou"></div></div>
+      </div>
+      <div class="c-legend" style="justify-content: center; margin-top: -2px"><span><i class="c-dot"></i>em grupo</span><span><i class="c-dot s"></i>sozinho</span><span><i class="c-dayck hj" style="width: 12px; height: 12px; margin: 0; border-width: 1.5px"></i>hoje</span></div>
+      <!-- o que a corrida de hoje libera: a medalha Reta Final (nível 40 do passe, o próximo prêmio grátis) aparece meio transparente, com cadeado -->
+      <div class="c-row" style="gap: 14px; padding: 10px 12px; border-radius: 14px; background: var(--c-card2)">
+        <div class="c-fig sm soon" role="img" aria-label="Medalha Reta Final, ainda não ganha: sai no nível 40 do passe, com a corrida de hoje"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l8 4.6v9.8l-8 4.6-8-4.6V7.1z"></path><path d="M12 7.6l1.3 2.7 3 .4-2.2 2.1.5 3L12 14.4l-2.6 1.4.5-3-2.2-2.1 3-.4z"></path></svg><span class="c-pin"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span></div>
+        <div class="c-col c-f1" style="gap: 2px">
+          <span class="c-b">Fecha hoje e vira <span class="c-tf">5 semanas</span></span>
+          <span class="c-xs c-mute">E a corrida libera a medalha <b style="color: var(--c-text)">Reta&nbsp;Final</b>&nbsp;no&nbsp;passe</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Treinar junto (grande): treino de agora + quem do trio já está de pé -->
+  <section class="c-card c-w" aria-label="Treinar junto">
+    <div class="c-col" style="gap: 4px">
+      <div class="c-row" style="gap: 8px"><h2 class="c-d c-h2">Corrida das 6h15</h2><span class="c-tag g">em 25 min</span></div>
+      <div class="c-row c-sb"><span class="c-mute c-sm">Praça do Pacificador · 5 km</span><span class="c-xptag">+50 XP junto</span></div>
+    </div>
+    <div class="c-row" style="gap: 10px; margin-top: -4px">
+      <div class="c-row" style="gap: 4px" role="group" aria-label="Seu trio agora: Roger já chegou, Ana está saindo de casa">
+        <span style="position: relative; display: flex"><img class="c-av s g" src="/fotos/av8.jpg" alt="Roger"><i class="c-st-dot"></i></span>
+        <span style="position: relative; display: flex"><img class="c-av s g" src="/fotos/ana.jpg" alt="Ana"><i class="c-st-dot go"></i></span>
+      </div>
+      <div class="c-col c-f1" style="gap: 1px">
+        <span class="c-xs c-b">Seu trio agora</span>
+        <span class="c-xs c-mute">Roger: <b class="c-tl">“cheguei na praça”</b> · Ana: “tô indo”</span>
+      </div>
+    </div>
+    <a class="c-btn xl" href="CSala.dc.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M17 14.5c2.2.2 3.6 1.7 4 4.5"></path></svg>Entrar na corrida</a>
+    <div class="c-g2">
+      <a class="c-btn sec sm" href="CEntrar.dc.html" style="padding: 0 10px; gap: 8px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"></path><path d="M14 14h2v2h-2zM20 14v2M14 20h2M18 18h2v2"></path></svg>Entrar com QR</a>
+      <a class="c-btn sec sm" href="CSala.dc.html" style="padding: 0 10px; gap: 8px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--c-solo-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg>Treinar sozinho</a>
+    </div>
+  </section>
+
+  <!-- 3. Passe da temporada (grande, modo Completo): "Passe · Nível 39", barra do nível com o tracejado do que hoje rende e, no rodapé, só o PRÓXIMO PRÊMIO GRÁTIS (nada de Premium no Início). A patente não aparece aqui: ela é só do Perfil -->
+  <section class="c-card c-w" aria-label="Passe da temporada, nível 39">
+    <div class="c-wh"><span class="c-lbl">Passe da temporada</span><a class="c-lk" href="CMissoes.dc.html">Como ganhar</a></div>
+    <div class="c-row" style="gap: 14px">
+      <div class="c-lvl" role="img" aria-label="Passe, nível 39 de 50"><small>Nível</small><b>39</b></div>
+      <div class="c-col c-f1" style="gap: 3px"><span class="c-d c-h2">Faltam <span class="c-ta">80 XP</span> pro 40</span><span class="c-sm c-mute">Temporada 1 · Largada · até&nbsp;27&nbsp;dez</span></div>
+    </div>
+    <div class="c-col" style="gap: 6px">
+      <div class="c-row" style="gap: 8px">
+        <div class="c-xp c-f1" role="img" aria-label="110 de 190 XP no nível 39 do passe. A corrida de hoje pode somar 270 e passar pro nível 40"><i style="width: 58%"></i><u></u></div>
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--c-acc-t)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+        <div class="c-lvl sm" role="img" aria-label="Nível 40 do passe, marco Reta Final" style="--s: 30px; opacity: .55"><b>40</b></div>
+      </div>
+      <div class="c-row c-sb c-xs"><span class="c-tn"><b>110</b><span class="c-mute"> / 190 XP</span></span><span class="c-ta c-b">+270 hoje passa pro 40</span></div>
+    </div>
+    <p class="c-xs c-mute" style="margin-top: -4px"><b style="color: var(--c-text)">+100</b> treino · <b style="color: var(--c-text)">+50</b> junto · <b style="color: var(--c-text)">+80</b> desafio · <b style="color: var(--c-text)">+40</b> sequência</p>
+    <a class="c-row" href="CPasse.dc.html" aria-label="Próximo prêmio grátis: nível 40, Reta Final, Turbo 24 h e medalha. Ver o passe" style="gap: 12px; min-height: 56px; margin: -4px -16px -16px; padding: 6px 16px; border-top: var(--c-bw) solid var(--c-div)">
+      <span class="c-lico a" style="width: 36px; height: 36px"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"></path><path d="M14 7v2M14 12v1M14 16v1"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 1px"><span class="c-sm c-b">Nível 40 ★ Reta Final</span><span class="c-xs c-mute">Grátis: Turbo 24&nbsp;h + medalha</span></span>
+      <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+    </a>
+  </section>
+
+  <!-- 4 e 5. Desafio e Próximo treino (pequenos, lado a lado) -->
+  <div class="c-wgrid">
+    <a class="c-card c-w sm" href="CDesafios.dc.html" aria-label="Desafio do grupo: 3 de 4 treinos na semana, vale 80 XP. Ver desafios" style="gap: 6px">
+      <div class="c-row c-sb"><span class="c-lbl">Desafio</span><span class="c-tag a" style="height: 24px">+80 XP</span></div>
+      <span class="c-num c-tg" style="font-size: calc(44px * var(--c-dz) * var(--c-fs)); margin-top: 2px">3<span style="font-size: .55em; color: var(--c-mute)">/4</span></span>
+      <span class="c-sm c-b">treinos na semana</span>
+      <span class="c-xs c-mute">até domingo</span>
+      <div class="c-steps c-mta" style="gap: 4px; margin-top: 6px"><i></i><i class="s"></i><i></i><i class="nx"></i></div>
+    </a>
+    <section class="c-card c-w sm" aria-label="Próximo treino" style="gap: 6px">
+      <div class="c-row c-sb"><span class="c-lbl">Próximo</span><span class="c-tag" style="height: 24px">Academia</span></div>
+      <span class="c-d c-h2" style="margin-top: 2px">Terça, 18h30</span>
+      <div class="c-row" style="gap: 6px"><div class="c-stk"><img class="c-av xs g" src="/fotos/av8.jpg" alt="Roger"><img class="c-av xs g" src="/fotos/ana.jpg" alt="Ana"></div><span class="c-xs c-mute">confirmaram</span></div>
+      <div class="c-g2 c-mta" style="gap: 6px; margin-top: 6px">
+        <button type="button" class="c-btn sec sm in" aria-pressed="false" style="padding: 0 4px; font-size: calc(13px * var(--c-fs))">Eu vou</button>
+        <button type="button" class="c-btn sec sm in" aria-pressed="false" style="padding: 0 4px; font-size: calc(13px * var(--c-fs))">Não dá</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- 6. Dica do dia (grande): cartão invertido -->
+  <section class="c-card inv c-w" aria-label="Dica do dia" style="overflow: hidden">
+    <svg aria-hidden="true" width="76" height="76" viewBox="0 0 24 24" fill="var(--c-inv-mute)" style="position: absolute; right: 12px; top: 10px; opacity: .12"><path d="M4 17c0-5 2-8 6-10l1 2c-2 1-3 3-3 4h3v6H4zM13 17c0-5 2-8 6-10l1 2c-2 1-3 3-3 4h3v6h-7z"></path></svg>
+    <div class="c-row" style="gap: 12px">
+      <img class="c-av m" src="/fotos/ana.jpg" alt="Ana, nutricionista" style="border-color: var(--c-inv-line)">
+      <div class="c-col c-f1"><span class="c-lbl">Dica do dia · Ana</span><span class="c-d c-h3">Antes de correr cedo</span></div>
+    </div>
+    <p class="c-b c-lg" style="line-height: 1.4">Vai sair às 6h? Uma banana 30 min antes já ajuda a segurar o ritmo.</p>
+    <div class="c-row c-sb" style="margin-bottom: -12px">
+      <span class="c-mute c-xs">Orientação geral, não substitui consulta.</span>
+      <a class="c-lk" href="CDicas.dc.html">Mais dicas</a>
+    </div>
+  </section>
+
+  <!-- 7. Atividade do grupo (grande): no Completo vira o pódio de presença; as reações ficam no feed -->
+  <section class="c-card c-w" aria-label="Quem mais apareceu em novembro">
+    <div class="c-wh"><span class="c-lbl">Quem mais apareceu · novembro</span><a class="c-lk" href="CFeed.dc.html">Atividades</a></div>
+    <div class="c-pod" style="margin-top: 2px">
+      <div>
+        <div style="position: relative"><img class="c-av m g" src="/fotos/ana.jpg" alt="Ana"><span class="c-badge">2º</span></div>
+        <span class="c-sm c-b">Ana</span>
+        <div class="c-step p2"><b>12</b><span>treinos</span></div>
+      </div>
+      <div>
+        <div style="position: relative"><img class="c-av m g" src="/fotos/av8.jpg" alt="Roger" style="width: 54px; height: 54px"><span class="c-badge">1º</span></div>
+        <span class="c-sm c-b">Roger</span>
+        <div class="c-step p1"><b>13</b><span>treinos</span></div>
+      </div>
+      <div>
+        <div style="position: relative"><img class="c-av m me" src="/fotos/av4.jpg" alt="Você, Yuri"><span class="c-badge">3º</span></div>
+        <span class="c-sm c-b c-ta">Você</span>
+        <div class="c-step p3 me"><b>11</b><span>treinos</span></div>
+      </div>
+    </div>
+    <div class="c-col" style="gap: 2px">
+      <p class="c-b">Mais 1 treino e você empata com a Ana.</p>
+      <p class="c-xs c-mute">Depois vêm Jú 8 · Duda 7 · Marcos 5</p>
+    </div>
+  </section>
+
+  <nav class="c-nav" aria-label="Navegação principal">
+    <a class="on" href="CPainel.dc.html" aria-current="page"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path></svg>Início</a>
+    <a href="CGrupos.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle></svg>Grupos</a>
+    <a class="go" href="CSala.dc.html" aria-label="Treinar"><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg></span>Treinar</a>
+    <a href="CDicas.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 3H9c0-1 0-2-1-3z"></path></svg>Dicas</a>
+    <a href="CPerfil.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg>Perfil</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

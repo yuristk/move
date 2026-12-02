@@ -1,0 +1,73 @@
+[nota: cabeçalho: voltar leva ao CPremium (onde o plano foi escolhido); sair do fluxo é o "Agora não", lá embaixo]
+ {aria-label: Voltar pra escolha do plano} {href: CPremium.dc.html} 
+ Premium · Temporada 1 Confirmar compra 
+ Nada é cobrado aqui: a loja do celular confirma antes. 
+[nota: 1. o resumo (Decreto 7.962, art. 4º): plano, preço total como o maior número da tela, a data em destaque logo abaixo, renovação]
+ {src: /fotos/hero.jpg} 
+ T1 
+ Largada 
+ Você vai comprar 
+ Passe da Temporada 1 · Largada 
+ R$ 49,90 
+ Vale até 27 dez · faltam 29 dias 
+ {aria-label: Como funciona a cobrança} 
+ Pagamento único 
+ Não renova 
+ XP igual pra todo mundo 
+ Vale R$ 30 
+ Vale Profissional, na 1ª compra Pra 1ª aula com professor parceiro, com registro verificado. 
+[nota: 2. o que libera agora: os cartões Premium da faixa do Passe (régua com os marcos, "Alcançado", cadeado pequeno), sem prêmio de sorte]
+ Libera agora 18 prêmios {src: /fotos/av4.jpg} níveis 1 a 39 
+ {aria-label: Os 4 marcos Premium que você já alcançou e que liberam com a compra} 
+ 15 
+ 20 
+ 25 
+ 35 
+ {aria-label: Nível 15, marco. Pulseira dourada: a pulseira do nível 15 vem dourada em vez de preta. Físico: retira a partir de domingo, 6 de dezembro. Você já tem os 6 treinos validados fora de casa} 
+ Alcançado 
+ Pulseira dourada 
+ retira 6 dez 
+ {aria-label: Nível 20, marco. Tema exclusivo Brasa. Digital: libera na hora} 
+ Alcançado 
+ Aa 
+ Tema Brasa 
+ na hora 
+ {aria-label: Nível 25, marco. Boné TB3, o item físico da T1. Retira a partir de domingo, 6 de dezembro. Você já tem os 10 treinos validados fora de casa} 
+ Alcançado 
+ Boné TB3 
+ retira 6 dez 
+ {aria-label: Nível 35, marco. 1 mês grátis na academia parceira: a semana da faixa grátis vira 1 mês. O cupom chega na hora} 
+ Alcançado 
+ {src: /fotos/academia.jpg} 1 mês 
+ Academia 
+ na hora 
+[nota: o resto dos 18: 14 digitais, na hora]
+ 1 2 8 
+ E mais 14 digitais, na hora 8 figurinhas Ouro, 2 molduras, título, ícone e paleta, adesivos animados e cartão do treino 
+[nota: o Passe é a faixa Premium inteira: os 5 que faltam (40, 43, 45, 48 e 50) chegam no ritmo de cada um, sem pular nível]
+ Depois, mais 5 até o nível 50, no seu ritmo 
+[nota: 3. quando chega: digital e cupons na hora; físicos a partir do 8º dia, depois dos 7 de arrependimento pela loja]
+ Pulseira e boné a partir de dom, 6 dez 
+ Com documento com foto, no encontro TB3 ou num parceiro da Baixada. Nada vai pelo correio. 
+ {aria-label: Hoje, sábado 28 de novembro, você compra. De 29 de novembro a 5 de dezembro são os 7 dias pra desistir pela loja. A partir de domingo, 6 de dezembro, o 8º dia, você retira os físicos.} 
+ 28 
+ 29 
+ 30 
+ 1 
+ 2 
+ 3 
+ 4 
+ 5 
+ 6 
+ hoje 
+ 7 dias pra desistir pela loja 
+ retira 
+[nota: 4. o que limita direitos, em destaque antes de pagar, e onde ler tudo]
+ {aria-label: Antes de confirmar} 
+ Físico e cupom valem 12 meses. Se a loja estornar, o Premium sai e o que você não retirou volta. 
+ Só pra maiores de 18. A TB3 não vê o seu cartão. 
+ Regulamento da T1 
+ Como cancelar 
+[nota: 5. ação: "Continuar na loja" (abre a folha da loja; confirmada, segue pro CPremiumLiberado) e "Agora não" do mesmo tamanho, um embaixo do outro; sem contagem regressiva, sem "oferta"]
+ {aria-label: Continuar na loja: Passe da Temporada 1, 49 reais e 90 centavos, pagamento único, não renova. A loja pede a sua confirmação antes de cobrar} {href: CPremiumLiberado.dc.html} Continuar na loja 
+ {href: CPasse.dc.html} Agora não

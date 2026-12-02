@@ -1,0 +1,65 @@
+[nota: o MESMO Início com t-simply a-grafite, modo Leve (sem XP), outra ordem, pequenos lado a lado, Agenda no lugar de Dicas]
+[nota: cabeçalho (mesma marcação do CPainel)]
+ {aria-label: Seu perfil} {href: CPerfil.dc.html} {alt: Foto do Yuri} {src: /fotos/av4.jpg} 
+ Sábado, 28 de novembro Fala, Yuri! 
+ {aria-label: Personalizar o app: tema, cores e o que aparece no Início} {href: CPersonalizar.dc.html} 
+ {aria-label: Avisos, 3 novos} {href: CNotificacoes.dc.html} 
+ 3 
+[nota: 1. Treinar junto (grande) com o trio agora e a dica discreta do modo Completo]
+ {aria-label: Treinar junto} 
+ Corrida das 6h15 em 25 min 
+ Praça do Pacificador · 5 km 
+ {aria-label: Seu trio agora: Roger já chegou, Ana está saindo de casa} 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Seu trio agora 
+ Roger: “cheguei na praça” · Ana: “tô indo” 
+ {href: CSala.dc.html} Entrar na corrida 
+ {href: CEntrar.dc.html} Entrar com QR 
+ {href: CSala.dc.html} Treinar sozinho 
+ No modo Completo, essa corrida valia +270 XP {href: CJogo.dc.html} Ver modos 
+[nota: 2 e 3. Sequência e Desafio (pequenos)]
+ {aria-label: Sequência do grupo: 4 semanas} 
+ Sequência 
+ 4 semanas 
+ {aria-label: Esta semana} {aria-label: Segunda: em grupo} {aria-label: Terça: sem treino} {aria-label: Quarta: sozinho} {aria-label: Quinta: em grupo} {aria-label: Sexta: sem treino} {aria-label: Hoje: corrida às 6h15} {aria-label: Domingo} 
+ Fecha hoje e vira 5 semanas 
+ {aria-label: Desafio do grupo: 3 de 4 treinos. Fechando hoje, você libera a medalha Reta Final. Ver desafios} {href: CDesafios.dc.html} 
+ Desafio 
+ 3 /4 
+ Fecha hoje: medalha Reta Final 
+[nota: 4. Próximo treino (grande), já confirmado: check cheio e "Mudar" pequeno]
+ {aria-label: Próximo treino marcado} 
+ Próximo treino do Trio {href: CAgenda.dc.html} Agenda 
+ {alt: Treino de academia em dupla} {src: /fotos/academia.jpg} 
+ Academia 
+ Terça, 18h30 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} Roger e Ana também vão 
+ Confirmado 
+ Mudar 
+[nota: 4. Dica do dia (grande): cartão invertido (escuro no Simply)]
+ {aria-label: Dica do dia} 
+ {alt: Ana, nutricionista} {src: /fotos/ana.jpg} 
+ Dica do dia · Ana Antes de correr cedo 
+ Vai sair às 6h? Uma banana 30 min antes já ajuda a segurar o ritmo. 
+ Orientação geral, não substitui consulta. 
+ {href: CDicas.dc.html} Mais dicas 
+[nota: 5. Atividade do grupo (grande, Leve): reação nova e reação já mandada]
+ {aria-label: Seu grupo agora} 
+ Seu grupo agora {href: CFeed.dc.html} Ver tudo 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger correu 5,0 km 
+ Quinta, 6h20 · com o Trio 
+ {alt: Ana} {src: /fotos/ana.jpg} {alt: Jú} {src: /fotos/av6.jpg} Ana e Jú mandaram boa 
+ {aria-label: Mandar boa pro Roger} Boa! 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Ana treinou 50 min 
+ Quarta, 19h · academia 
+ {alt: Você} {src: /fotos/av4.jpg} {alt: Roger} {src: /fotos/av8.jpg} Você e Roger mandaram boa 
+ {aria-label: Você já mandou boa pra Ana} Mandou 
+ {aria-label: Navegação principal} 
+ {href: CPainelClaro.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CAgenda.dc.html} Agenda 
+ {href: CPerfil.dc.html} Perfil

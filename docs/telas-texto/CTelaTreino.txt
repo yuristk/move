@@ -1,0 +1,86 @@
+[nota: barra de edição: Cancelar · título · Salvar (o único botão cheio da tela) + um caminho só pra desfazer]
+ {href: CAoVivo.dc.html} Cancelar 
+ Tela do treino 
+ Corrida e caminhada 
+ {href: CAoVivo.dc.html} Salvar 
+ {aria-label: Desfazer a última mudança. 1 mudança até agora} Desfazer 1 
+ Voltar ao padrão 
+[nota: prévia ao vivo: a corrida em miniatura, muda junto com cada escolha (no app gruda no topo enquanto rola)]
+ {aria-label: Prévia ao vivo} 
+ {aria-label: Prévia da corrida ao vivo: mapa em cima; distância 3,2 km, tempo 19:44, ritmo agora 6:10 e ritmo médio 6:10 em números grandes; meta de 5 km juntos; quem tá com você; XP rolando; Mandar pro trio; Pausar e Finalizar} 
+[nota: mapa (cores do tema)]
+ {src: /fotos/av8.jpg} 
+ {src: /fotos/ana.jpg} 
+ {src: /fotos/av4.jpg} 
+[nota: os 4 números grandes (Grande = 2 por linha). O ritmo médio acabou de entrar]
+ 3,2 
+ 19:44 
+ 6:10 
+ 6:10 
+[nota: meta do treino (aparece pra todos)]
+[nota: quem tá com você]
+ {src: /fotos/av4.jpg} 
+ {src: /fotos/ana.jpg} 
+ {src: /fotos/av8.jpg} 
+[nota: XP rolando (modo Completo)]
+[nota: mandar pro trio + pausar e finalizar]
+ Prévia ao vivo 
+ Grande 
+ 6 dados · mapa ligado · voz da Ana a cada km 
+ {aria-label: Marca de mudança} Ritmo médio entrou agora. A bolinha marca o que você mudou. 
+ Muda só no seu celular. O grupo não vê a sua tela. 
+ {href: CAoVivo.dc.html} Ver em tela cheia 
+[nota: dados na tela: de 3 a 6, na ordem que você arrastar]
+ Dados na tela de 3 a 6 {aria-label: 6 de 6 dados escolhidos} 6 de 6 
+ {aria-label: Dados que aparecem na corrida, em ordem} 
+ {aria-label: Mover Distância, 1º. Arraste ou use as setas} 
+ Distância 1º · número grande · 3,2 km 
+ {aria-label: Distância na tela. Toque pra tirar} 
+ {aria-label: Mover Tempo, 2º. Arraste ou use as setas} 
+ Tempo 2º · número grande · 19:44 
+ {aria-label: Tempo na tela. Toque pra tirar} 
+ {aria-label: Mover Ritmo agora, 3º. Arraste ou use as setas} 
+ Ritmo agora 3º · número grande · 6:10/km 
+ {aria-label: Ritmo agora na tela. Toque pra tirar} 
+ {aria-label: Mover Ritmo médio, 4º. Arraste ou use as setas} 
+ Ritmo médio {aria-label: mudou agora} 4º · entrou agora · 6:10/km 
+ {aria-label: Ritmo médio na tela. Toque pra tirar} 
+ {aria-label: Mover Quem tá com você, 5º. Arraste ou use as setas} 
+ Quem tá com você {src: /fotos/ana.jpg} {src: /fotos/av8.jpg} Ana e Roger, sem ranking 
+ {aria-label: Quem tá com você na tela. Toque pra tirar} 
+ {aria-label: Mover XP rolando, 6º. Arraste ou use as setas} 
+ 39 
+ XP rolando Completo +150 garantidos, o resto no fim 
+ {aria-label: XP rolando na tela. Toque pra tirar} 
+[nota: pra colocar: chegou no limite, então é trocar]
+ Máximo de 6. Pra colocar outro, tire um. 
+ {aria-label: Dados pra colocar} 
+ Passos 3.210 até agora 
+ Calorias Desligado no padrão 
+ Horário 6h35 
+ {aria-label: Batimentos: precisa ligar a Saúde do celular. Toque pra ligar} {href: CPermissoes.dc.html} 
+ Batimentos Ligar a Saúde 
+ Sempre na tela: ao vivo só pro grupo, meta de 5 km juntos, Boa!, Me espera, áudio, foto, Pausar e Finalizar. 
+[nota: layout e mapa]
+ Layout e mapa 
+ {aria-label: Layout da tela do treino} 
+ Grande 2 números por linha 
+ Compacto Faixa fina, mais mapa 
+ {aria-label: Mapa ao vivo} 
+ Mapa ao vivo Só quem tá na sessão vê. Desligado, poupa bateria e internet. 
+ {aria-label: Mapa ao vivo ligado. Toque pra desligar} 
+[nota: voz a cada km: Ana ou Roger]
+ Voz a cada km Personalizado 
+ {aria-label: Voz a cada km} 
+ {aria-label: Quem fala com você} 
+ {src: /fotos/ana.jpg} Ana 
+ {src: /fotos/av8.jpg} Roger 
+ Sem voz 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ No km 3 · sem comparar ninguém 
+ “Km 3 em 18:30, ritmo 6:10. O trio tá junto: faltam 2 km pra meta.” 
+ Volume da voz 70% · abaixa a música 
+ Ouvir exemplo 
+ Avisar XP e figurinha Completo No fim: “+80, fechou o desafio!” 
+ {aria-label: Avisar XP e figurinha na voz: ligado} 
+ Voltar ao padrão: 5 dados, grande, com mapa e a voz do Roger. Seus treinos não mudam.

@@ -1,0 +1,36 @@
+[nota: cabeçalho: fechar (dá pra voltar até 23h59), de onde veio o aviso e o ajuste do treino surpresa]
+ {aria-label: Fechar. Dá pra registrar até 23h59 de hoje} {href: CPainel.dc.html} 
+ Trio das 6h · aviso das 6h02 
+ {aria-label: Ajustar o treino surpresa: receber ou não. Nunca chega entre 22h e 6h nem, no calor, entre 10h e 16h} {href: CConfig.dc.html} 
+ Treino surpresa do Trio 
+ Registra até 23h59 com uma foto do treino de hoje. 
+[nota: prévia da câmera dupla: a de trás grande (rua), a selfie pequena no canto]
+ {alt: Câmera de trás: pernas correndo no asfalto da rua, de manhã} {src: /fotos/movimento.jpg} 
+ {alt: Câmera da frente: selfie do Yuri} {src: /fotos/av4.jpg} 
+ Só o Trio vê 
+ sáb, 6h04 
+ Tirar de novo 
+ {aria-label: Trocar as fotos: selfie grande, rua pequena} 
+[nota: quem do Trio já registrou]
+ {aria-label: Quem do Trio já registrou} 
+ Já registraram 2 de 3 
+ {aria-label: Mandar Boa! pro Roger e pra Ana. Não vale XP} Boa! 
+ {aria-label: Registro do Roger às 6h02: cheguei na praça. Ver no feed do Trio} {href: CFeed.dc.html} 
+ {alt: Foto do Roger: a praça com a galera aquecendo} {src: /fotos/rua.jpg} 
+ {alt: Selfie do Roger} {src: /fotos/av8.jpg} 
+ Roger · 6h02 
+ {aria-label: Registro da Ana às 6h03: tô indo. Ver no feed do Trio} {href: CFeed.dc.html} 
+ {alt: Foto da Ana: caminhando pelo parque até a praça} {src: /fotos/caminhada.jpg} 
+ {alt: Selfie da Ana} {src: /fotos/ana.jpg} 
+ Ana · 6h03 
+ Sua vez 
+ até 23h59 
+ Roger: “cheguei na praça” · Ana: “tô indo” 
+[nota: o que vale: XP fixo por critério conhecido, sem dobro (modo Completo)]
+ {aria-label: O que o treino surpresa vale} 
+ Vale XP fixo +30 XP 
+ Critério: 1 foto do treino de hoje, até 23h59 
+ XP fixo: turbo e evento não dobram 
+[nota: ação: o único botão cheio da tela]
+ Registrar 
+ Sem cronômetro: dá pra registrar depois da corrida, até 23h59. No máximo 1 por semana em cada grupo e nunca entre 22h e 6h.

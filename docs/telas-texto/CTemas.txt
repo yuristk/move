@@ -1,0 +1,42 @@
+{aria-label: Voltar pro Personalizar} {href: CPersonalizar.dc.html} 
+ Personalizar Temas 
+ 5 de 7 são seus 
+ Tema troca só cor, canto e fonte. O Início fica igual, não baixa nada e o grupo vê tudo do mesmo jeito. 
+[nota: prévia ao vivo: o tema tocado aparece no Início em miniatura; só vira o app quando toca em Usar]
+ {aria-label: Prévia ao vivo do tema Neon} 
+ {aria-label: Seu Início no tema Neon, paleta Limão: sequência de 4 semanas, botão de treinar e o nível 39 do passe} 
+ {src: /fotos/av4.jpg} {src: /fotos/hero.jpg} 4 Aa 
+ Prévia ao vivo 
+ Neon 
+ Ganho no nível 30 
+ Canto 22 px Fonte Unbounded Cartão sombra dura 
+ Paleta Limão 
+ {href: CPainelNeon.dc.html} Ver em tela cheia 
+ Usar o Neon 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ Muda na hora e dá pra desfazer. Roger e Ana seguem vendo o tema deles. 
+[nota: grátis de saída]
+ Grátis pra todo mundo, sempre 
+ {aria-label: Petróleo, o padrão, grátis. Em uso. Cantos de 18 px, títulos em Barlow Condensed, cartão de vidro. Paletas Clássico, Ciano, Rosa, Limão, Violeta e Sua cor} {src: /fotos/av4.jpg} Aa {src: /fotos/hero.jpg} Petróleo Barlow · 18 px Em uso 
+ {aria-label: Simply, claro, grátis. Cantos de 22 px, títulos em Inter, cartão branco. Paletas Grafite, Energia e Sua cor} {src: /fotos/av4.jpg} Aa {src: /fotos/hero.jpg} Simply Inter · 22 px Grátis 
+ {aria-label: Preto e branco, grátis. Cantos de 16 px, títulos em Inter grossa, contorno de 2 px. Paletas Puro e Sua cor} {src: /fotos/av4.jpg} Aa {src: /fotos/hero.jpg} Preto e branco Inter · 16 px Grátis 
+ Da trilha do passe {href: CPasse.dc.html} Ver o Passe 
+ {aria-label: Temas da trilha do passe, Temporada 1 Largada} 
+ Faixa grátis quem chega no nível leva 
+ {aria-label: Sóbrio, ganho no nível 10 da faixa grátis do passe. Cantos de 20 px, títulos em Barlow em caixa alta, cartão chapado. Paletas Clássico, Ciano, Rosa, Limão, Violeta e Sua cor} {src: /fotos/av4.jpg} Aa {src: /fotos/hero.jpg} Sóbrio Barlow · 20 px Ganho 
+ {aria-label: Neon, ganho no nível 30 da faixa grátis do passe. Na prévia agora. Cantos de 22 px, títulos em Unbounded, sombra dura. Paletas Limão, Clássico, Ciano, Rosa, Violeta e Sua cor} {src: /fotos/av4.jpg} Aa {src: /fotos/hero.jpg} Neon Unbounded · 22 px Ganho 
+ Você nível 39 
+ {aria-label: Trilha do passe: você está no nível 39 de 50. Sóbrio no 10 e Neon no 30, na faixa grátis, já são seus. Brasa no 20 e Noite Dourada no 40 são da faixa Premium} 10 20 30 40 {src: /fotos/av4.jpg} 50 
+ Faixa Premium 
+ Toque pra ver como fica 
+ {aria-label: Brasa, exclusivo da faixa Premium, nível 20. Alcançado, disponível no Premium. Toque pra ver como fica. Cantos de 20 px, títulos em Barlow Condensed, vidro quente} {src: /fotos/av4.jpg} Aa {src: /fotos/hero.jpg} Brasa Barlow · 20 px Alcançado disponível no Premium 
+ {aria-label: Noite Dourada, exclusivo da faixa Premium, nível 40. Toque pra ver como fica. Cantos de 20 px, títulos em Barlow Condensed em caixa alta, dourado sobre a noite} {src: /fotos/av4.jpg} Aa {src: /fotos/hero.jpg} Noite Dourada Barlow · 20 px Premium nível 40 
+ Tema se ganha treinando, sem sorteio. O Premium não dá XP a mais: o nível é igual pra todo mundo. 
+[nota: cores e claro de dia]
+ {href: CTemaCores.dc.html} 
+ Cores e paletas Clássico em uso · 3 ganhas na trilha 
+ Claro de dia Simply até as 18h 
+ {aria-label: Claro de dia: usar o Simply até as 18h} 
+[nota: voltar ao padrão]
+ Voltar ao Petróleo, o padrão 
+ Treinos, grupos, figurinhas e temas ganhos não mudam.

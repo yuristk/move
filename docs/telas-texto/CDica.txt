@@ -1,0 +1,79 @@
+[nota: cabeçalho de fluxo: volta pro cartão do treino; o tamanho do texto vale aqui (atalho pro CTemaCores: claro, texto e densidade)]
+ {aria-label: Voltar pro cartão do treino} {href: CCartao.dc.html} 
+ Corrida de 5,0 km concluída 
+ {aria-label: Tamanho do texto} {href: CTemaCores.dc.html} 
+ Mandou bem. E agora? 
+ A Ana separou uma dica pra fechar esse treino. 
+[nota: a dica vira carta da coleção da Ana: o pico da tela]
+ {aria-label: Carta nova desbloqueada: dica da Ana pra depois da corrida, número 7 de 24} 
+[nota: cartas anteriores da coleção, empilhadas atrás]
+ {alt: Ana, nutricionista} {src: /fotos/ana.jpg} 
+ Carta 07/24 
+ Dica da Ana 
+ Nutricionista · pra depois da corrida 
+ Na próxima refeição, coloca uma fonte de proteína no prato. 
+ Ovo 
+ Frango 
+ Feijão 
+ já resolvem 
+ E bebe água ao longo da manhã. 
+ {aria-label: Ver o vídeo da Ana, 40 segundos: ela monta o prato pós-treino} 
+ {src: /fotos/prato4.jpg} 
+ Ver o vídeo de 40 s A Ana monta o prato · 0:40 
+ Orientação geral, não substitui consulta. 
+ {href: CDicas.dc.html} Coleção 
+[nota: selo de carta nova colado na quina (chapado = ganhou)]
+ Carta nova! 
+[nota: quiz de uma pergunta: responder vale +10 XP, acertando ou não]
+ {aria-label: Quiz da Ana, uma pergunta, vale 10 XP} 
+ Quiz da Ana · 1 pergunta 
+ +10 XP 
+ Qual desses tem mais proteína? 
+ Ovo 
+ Banana 
+ Laranja 
+ Acertando ou não, os +10 XP são seus. 
+[nota: desafio da semana fechado: prêmio = +80 XP (já somado nos +270). A figurinha que vem é a do passe:
+ Sol de Dezembro (13/16) sai no nível 41, que as missões prontas (+150) alcançam]
+ {aria-label: Desafio do grupo concluído: os três fizeram 4 de 4 treinos na semana, mais 80 XP pra cada um} 
+ Desafio do grupo Trio das 6h · cada um fez 4 
+ Concluído 
+ 4 /4 
+ treinos na semana +80 XP 3 em grupo 1 sozinho 
+ {aria-label: Segunda em grupo, quarta sozinho, quinta em grupo, hoje em grupo} 
+ Seg Qua Qui Hoje 
+ A chama do Trio subiu pra 5 semanas 
+ {aria-label: Próxima figurinha do álbum: Sol de Dezembro, 13 de 16. Sai no nível 41 do passe: resgate as missões prontas, mais 150 XP, e ela é sua. Ver missões} {href: CMissoes.dc.html} 
+ Próxima figurinha · 13/16 
+ Sol de Dezembro 
+ Sai no nível 41, faltam 40 XP. Resgata as missões ( +150 ) e ela é sua. 
+[nota: próximo treino junto: Eu vou / Não dá neutros, nada pré-marcado]
+ {aria-label: Próximo treino junto: terça, 1º de dezembro, 18h30, academia} 
+ TER 1º 
+ Próximo treino junto Terça, 18h30 · Academia Academia do bairro · Trio das 6h 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} confirmaram 
+ Eu vou 
+ Não dá 
+[nota: ajuste desta tela: de quem, sobre o quê e quando chegam as dicas (vale pras próximas)]
+ {aria-label: Suas dicas: de quem, sobre o quê e quando} 
+ Dicas do seu jeito 
+ Personalizado 
+ De quem 
+ {src: /fotos/av8.jpg} Roger 
+ {src: /fotos/ana.jpg} Ana 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} Os dois 
+ Sobre o quê 3 de 6 
+ Pós-treino 
+ Água 
+ Treino cedo 
+ Lanche da rua 
+ Marmita 
+ Sono 
+ Quando 
+ Todo treino 
+ 1 por dia 
+ 3 na semana 
+ Próxima: terça, pós-academia 
+ Voltar ao padrão 
+[nota: fim do fluxo]
+ {href: CPainel.dc.html} Voltar pro início

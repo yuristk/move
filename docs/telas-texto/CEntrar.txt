@@ -1,0 +1,54 @@
+[nota: cabeçalho de tela interna: voltar, título e o atalho inverso do CSala (abrir a sua sala)]
+ {aria-label: Voltar pro Início} {href: CPainel.dc.html} 
+ Treinar junto Entrar na sessão 
+ {aria-label: Abrir sua própria sala e mostrar seu QR} {href: CSala.dc.html} 
+[nota: câmera lendo o QR: foto escurecida (sem blur), moldura branca e linha de leitura na cor do grupo]
+ {aria-label: Câmera lendo o QR code} 
+ {src: /fotos/rua.jpg} 
+ Câmera aberta 
+ {aria-label: Ligar lanterna} 
+[nota: o QR que a câmera está vendo: a tela do celular do Roger, com a foto dele no meio]
+ {src: /fotos/av8.jpg} 
+ Aponta pro QR code de quem abriu a sessão 
+[nota: ou o código de 6 números (o botão só acende com os 6)]
+ Ou digita o código de 6 números 
+ Entrar 
+ O código vem junto do convite no WhatsApp 
+[nota: amigos com sessão aberta: lugar marcado da sessão, nunca distância nem GPS]
+ Sessões dos amigos 2 abertas agora 
+[nota: a corrida do Trio (cartão em destaque, o único botão cheio da tela)]
+ {aria-label: Corrida das 6h15 do Trio das 6h, sala aberta pelo Roger} 
+ Trio das 6h · Roger abriu a sala 
+ Corrida das 6h15 em 4 min 
+ Praça do Pacificador · 5 km +270 XP 
+ {aria-label: Na sala: Roger já chegou na praça, Ana está a caminho} 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Na sala: Roger e Ana 
+ Roger: “cheguei na praça” · Ana: “tô indo” 
+ {href: CAoVivo.dc.html} Entrar na corrida 
+[nota: camada de jogo (modo Completo): de onde vêm os +270 e o que eles fazem no passe da temporada ("Nível" só existe no passe)]
+ +100 treino +50 junto +80 desafio +40 sequência 
+ {aria-label: Passe da temporada: nível 39 de 50} 39 
+ Passe · Nível 39 110 / 190 XP 
+ {aria-label: 110 de 190 XP no nível 39 do passe. Essa corrida soma 270 e passa pro nível 40} 
+ 40 
+ Entra e chega no nível 40 · Reta Final 
+ {aria-label: Prêmio grátis do nível 40, Reta Final: Turbo 24 h e medalha Reta Final. Ver o passe da temporada} {href: CPasse.dc.html} 
+ No 40: Turbo 24 h + medalha Prêmio grátis do passe · Ver o passe 
+[nota: a caminhada do Marcos, já rolando: valor em texto, botão secundário]
+ {aria-label: Caminhada do Marcos, rolando agora} 
+ {alt: Marcos} {src: /fotos/av9.jpg} 
+ {alt: Jú, na sala} {src: /fotos/av6.jpg} {alt: Lucas, na sala} {src: /fotos/av10.jpg} 
+ Marcos abriu 
+ Caminhada 
+ Rolando há 8 min 
+ Vila Olímpica · 3 na sala 
+ {aria-label: Entrar na caminhada do Marcos, vale 270 XP hoje} {href: CAoVivo.dc.html} Entrar 
+ vale +270 XP 
+ Aqui aparece só o lugar marcado. Localização ao vivo só pra quem tá na sala. 
+[nota: chegou atrasado]
+ Chegou atrasado? Dá pra entrar com a sessão já rolando. Seu treino conta a partir de quando você entra, e o +50 junto vale se você ficar 70% do treino com o grupo. 
+[nota: ponto de personalização desta tela: o que a SUA tela mostra no treino (só você vê)]
+ {href: CTelaTreino.dc.html} 
+ Dados na tela Personalizado 5 dados, mapa e voz da Ana · só você vê

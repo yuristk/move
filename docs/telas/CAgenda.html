@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Marcar treino</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 1800px; padding-top: 32px">
+
+  <!-- cabeçalho de tela interna: volta pro grupo -->
+  <div class="c-hd" style="align-items: flex-end">
+    <a class="c-bk" href="CGrupo.dc.html" aria-label="Voltar pro Trio das 6h"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <div class="c-col c-f1" style="gap: 2px"><span class="c-lbl">Trio das 6h</span><h1 class="c-d c-h1" style="font-size: calc(32px * var(--c-dz) * var(--c-fs))">Marcar treino</h1></div>
+  </div>
+
+  <!-- prévia do convite: é exatamente o que o grupo recebe (atualiza a cada escolha abaixo) -->
+  <section class="c-card hi ph" aria-label="Prévia do convite: academia na terça, 1º de dezembro, às 18h30, na Academia do bairro, toda terça">
+    <div class="c-photo" style="min-height: 180px; border: 0; border-radius: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; padding: 10px 12px 12px 16px; --c-photo-ov: linear-gradient(180deg, rgba(5,13,18,.5) 0%, rgba(5,13,18,.08) 30%, rgba(5,13,18,.62) 62%, rgba(5,13,18,.9) 100%)">
+      <img src="/fotos/academia.jpg" alt="Homem e mulher virando pneu juntos na academia" style="object-position: 53% 18%">
+      <div class="c-row c-sb" style="margin-left: -2px">
+        <span class="c-tag ov">Prévia do convite</span>
+        <span class="c-stk" role="img" aria-label="Trio das 6h: Roger, Ana e Yuri"><img class="c-av s g" src="/fotos/av8.jpg" alt=""><img class="c-av s g" src="/fotos/ana.jpg" alt=""><img class="c-av s me" src="/fotos/av4.jpg" alt="" style="border-color: #FFFFFF"></span>
+      </div>
+      <div class="c-col" style="gap: 6px">
+        <span class="c-xs c-b" style="color: #FFFFFF">Yuri chamou o Trio das 6h</span>
+        <span class="c-d c-x" style="color: #FFFFFF">Terça, 18h30</span>
+        <div class="c-row c-wrap" style="gap: 6px; margin-top: 2px">
+          <span class="c-tag ov" style="text-transform: none; letter-spacing: 0; font-weight: 600; gap: 5px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"></path></svg>Academia</span>
+          <span class="c-tag ov" style="text-transform: none; letter-spacing: 0; font-weight: 600; gap: 5px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M4 10h16M9 3v4M15 3v4"></path></svg>1º dez</span>
+          <span class="c-tag ov" style="text-transform: none; letter-spacing: 0; font-weight: 600; gap: 5px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>Academia do bairro</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- modalidade: as quatro do app, natação inclusa -->
+  <section class="c-col" aria-label="Modalidade" style="gap: 8px">
+    <span class="c-lbl">O que vai ser</span>
+    <div class="c-g4" role="radiogroup" aria-label="Modalidade do treino" style="gap: 8px">
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" style="min-height: 60px; padding: 8px 0; font-size: calc(12px * var(--c-fs))"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"></circle><path d="M12.5 8L11 14l-3 7M11 14l3 3 1 4M12.5 8L9 10.5 8 13M12.5 8l2.5 3 2.5.5"></path></svg>Caminhada</button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" style="min-height: 60px; padding: 8px 0; font-size: calc(12px * var(--c-fs))"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg>Corrida</button>
+      <button type="button" class="c-opt col on" role="radio" aria-checked="true" style="min-height: 60px; padding: 8px 0; font-size: calc(12px * var(--c-fs)); position: relative; background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card)"><span class="c-ck on" aria-hidden="true" style="position: absolute; top: -8px; right: -7px; box-shadow: 0 0 0 3px var(--c-bg)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"></path></svg>Academia</button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Natação: só em piscina da lista TB3, com metros registrados e sem mapa" style="min-height: 60px; padding: 8px 0; font-size: calc(12px * var(--c-fs))"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="6.5" r="2"></circle><path d="M5 13.5l4.5-4 3 2.5 3.5-2M2 18.5c1.7 0 1.7-1.2 3.3-1.2s1.7 1.2 3.4 1.2 1.6-1.2 3.3-1.2 1.7 1.2 3.3 1.2 1.7-1.2 3.4-1.2 1.6 1.2 3.3 1.2"></path></svg>Natação</button>
+    </div>
+  </section>
+
+  <!-- dia: os próximos 7; o pontinho mostra o que já tem (grupo ou sozinho) -->
+  <section class="c-col" aria-label="Dia" style="gap: 8px">
+    <div class="c-row c-sb"><span class="c-lbl">Que dia</span><span class="c-legend"><span><i class="c-dot"></i>grupo</span><span><i class="c-dot s"></i>sozinho</span></span></div>
+    <div class="c-g7" role="radiogroup" aria-label="Dia do treino" style="gap: 5px">
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Hoje, sábado 28: já tem a corrida do Trio às 6h15" style="min-height: 60px; padding: 6px 0 12px; gap: 2px; position: relative; border-color: var(--c-text)"><span class="c-lbl" style="color: var(--c-text)">Hoje</span><span class="c-num" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">28</span><i class="c-dot" aria-hidden="true" style="position: absolute; bottom: 4px; left: 50%; margin-left: -4px; width: 8px; height: 8px"></i></button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Domingo, 29: já tem o encontro TB3 às 7h, em Nova Iguaçu" style="min-height: 60px; padding: 6px 0 12px; gap: 2px; position: relative"><span class="c-lbl">Dom</span><span class="c-num" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">29</span><i class="c-dot" aria-hidden="true" style="position: absolute; bottom: 4px; left: 50%; margin-left: -4px; width: 8px; height: 8px"></i></button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Segunda, 30" style="min-height: 60px; padding: 6px 0 12px; gap: 2px"><span class="c-lbl">Seg</span><span class="c-num" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">30</span></button>
+      <button type="button" class="c-opt col on" role="radio" aria-checked="true" aria-label="Terça, 1º de dezembro" style="min-height: 60px; padding: 6px 0 12px; gap: 2px; background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card)"><span class="c-lbl" style="color: inherit">Ter</span><span class="c-num" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">1</span></button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Quarta, 2" style="min-height: 60px; padding: 6px 0 12px; gap: 2px"><span class="c-lbl">Qua</span><span class="c-num" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">2</span></button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Quinta, 3: você tem caminhada sozinho" style="min-height: 60px; padding: 6px 0 12px; gap: 2px; position: relative"><span class="c-lbl">Qui</span><span class="c-num" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">3</span><i class="c-dot s" aria-hidden="true" style="position: absolute; bottom: 4px; left: 50%; margin-left: -4px; width: 8px; height: 8px"></i></button>
+      <button type="button" class="c-opt col" role="radio" aria-checked="false" aria-label="Sexta, 4" style="min-height: 60px; padding: 6px 0 12px; gap: 2px"><span class="c-lbl">Sex</span><span class="c-num" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">4</span></button>
+    </div>
+    <div class="c-row" style="gap: 10px; padding: 7px 12px; border-radius: 14px; background: var(--c-card2)">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg>
+      <span class="c-xs c-f1"><span style="display: inline-block">Hoje, <b class="c-tg">corrida das 6h15</b> ·</span> <span style="display: inline-block">dom, <b class="c-tg">encontro TB3 às 7h</b> ·</span> <span style="display: inline-block">qui, <b class="c-ts">você sozinho</b></span></span>
+    </div>
+  </section>
+
+  <!-- horário -->
+  <section class="c-col" aria-label="Horário" style="gap: 8px">
+    <div class="c-row c-sb" style="margin: -14px 0 -12px"><span class="c-lbl">Que horas</span><button type="button" class="c-lk">Outro horário</button></div>
+    <div class="c-g4" role="radiogroup" aria-label="Horário do treino" style="gap: 8px">
+      <button type="button" class="c-opt" role="radio" aria-checked="false" style="min-height: 48px"><span class="c-num" style="font-size: calc(23px * var(--c-dz) * var(--c-fs))">6h</span></button>
+      <button type="button" class="c-opt" role="radio" aria-checked="false" style="min-height: 48px"><span class="c-num" style="font-size: calc(23px * var(--c-dz) * var(--c-fs))">12h</span></button>
+      <button type="button" class="c-opt on" role="radio" aria-checked="true" style="min-height: 48px; background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card)"><span class="c-num" style="font-size: calc(23px * var(--c-dz) * var(--c-fs))">18h30</span></button>
+      <button type="button" class="c-opt" role="radio" aria-checked="false" style="min-height: 48px"><span class="c-num" style="font-size: calc(23px * var(--c-dz) * var(--c-fs))">20h</span></button>
+    </div>
+    <div class="c-row c-xs c-mute" style="gap: 8px"><span class="c-stk"><img class="c-av xs g" src="/fotos/av8.jpg" alt=""><img class="c-av xs g" src="/fotos/ana.jpg" alt=""></span><span>Roger e Ana costumam treinar nesse horário</span></div>
+  </section>
+
+  <!-- local -->
+  <section class="c-field" aria-label="Local">
+    <label class="c-lbl" for="local">Onde</label>
+    <div style="position: relative">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--c-sel-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 14px; top: 16px"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>
+      <input class="c-in" id="local" type="text" value="Academia do bairro" aria-describedby="local-tb3" style="padding-left: 44px; padding-right: 128px; font-weight: 500">
+      <span class="c-tag" id="local-tb3" style="position: absolute; right: 12px; top: 13px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Na lista TB3</span>
+    </div>
+    <p class="c-row c-xs c-mute" style="gap: 6px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span>Na lista TB3, o treino conta. O endereço só o grupo vê.</span></p>
+  </section>
+
+  <!-- repetir -->
+  <section class="c-card" aria-label="Repetir" style="padding: 4px 14px">
+    <div class="c-row" style="gap: 12px; min-height: 60px">
+      <span class="c-lico g"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l3 3-3 3M4 11V9a4 4 0 0 1 4-4h16M7 22l-3-3 3-3M20 13v2a4 4 0 0 1-4 4H4"></path></svg></span>
+      <span class="c-col c-f1"><span class="c-b">Repetir toda terça</span><span class="c-xs c-mute"><b class="c-tg">1º, 8 e 15 dez</b> e segue</span></span>
+      <button type="button" class="c-sw on" aria-pressed="true" aria-label="Repetir toda terça"></button>
+    </div>
+  </section>
+
+  <!-- lembrete: o ponto de personalização desta tela (quando e como) -->
+  <div class="c-sec"><span class="c-row" style="gap: 8px"><h2 class="c-st">Lembrete</h2><span class="c-custom" style="background: linear-gradient(var(--c-sel-soft), var(--c-sel-soft)), var(--c-card)">Personalizado</span></span><button type="button" class="c-lk" aria-label="Voltar o lembrete ao padrão: 1 hora antes, com aviso"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg>Padrão</button></div>
+  <section class="c-card" aria-label="Lembrete" style="gap: 12px; padding: 6px 14px 14px">
+    <div class="c-row" style="gap: 12px; min-height: 44px; margin-bottom: -4px">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--c-sel-t)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"></path></svg>
+      <span class="c-b c-f1">Me lembrar deste treino</span>
+      <button type="button" class="c-sw on" aria-pressed="true" aria-label="Me lembrar deste treino"></button>
+    </div>
+
+    <div class="c-col" style="gap: 6px">
+      <span class="c-lbl">Quando · dá pra marcar mais de um</span>
+      <div class="c-g4" role="group" aria-label="Quando lembrar" style="gap: 6px">
+        <button type="button" class="c-opt col on" aria-pressed="true" style="min-height: 52px; padding: 6px 2px; gap: 1px"><span class="c-b">Véspera</span><span class="c-xs">às 20h</span></button>
+        <button type="button" class="c-opt col" aria-pressed="false" style="min-height: 52px; padding: 6px 2px; gap: 1px"><span class="c-b">2 horas</span><span class="c-xs c-mute">antes</span></button>
+        <button type="button" class="c-opt col on" aria-pressed="true" style="min-height: 52px; padding: 6px 2px; gap: 1px"><span class="c-b">1 hora</span><span class="c-xs">antes</span></button>
+        <button type="button" class="c-opt col" aria-pressed="false" style="min-height: 52px; padding: 6px 2px; gap: 1px"><span class="c-b">30 min</span><span class="c-xs c-mute">antes</span></button>
+      </div>
+    </div>
+
+    <div class="c-col" style="gap: 6px">
+      <span class="c-lbl">Como</span>
+      <div class="c-g3" role="radiogroup" aria-label="Como lembrar" style="gap: 6px">
+        <button type="button" class="c-opt on" role="radio" aria-checked="true" style="padding: 0 6px; gap: 6px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"></path></svg>Aviso</button>
+        <button type="button" class="c-opt" role="radio" aria-checked="false" style="padding: 0 6px; gap: 6px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7"></circle><path d="M12 10v3l2 2M5 4L2 7M19 4l3 3"></path></svg>Alarme</button>
+        <button type="button" class="c-opt" role="radio" aria-checked="false" style="padding: 0 6px; gap: 6px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="8" height="16" rx="2"></rect><path d="M4 8v8M20 8v8"></path></svg>Vibrar</button>
+      </div>
+    </div>
+
+    <!-- prévia em tamanho real: como o lembrete chega na tela de bloqueio -->
+    <div class="c-col" style="gap: 6px">
+      <span class="c-lbl">Assim chega, às 17h30</span>
+      <div class="c-wall" role="img" aria-label="Prévia do lembrete na tela de bloqueio: Academia em 1 hora, às 18h30. Roger e Ana confirmaram. Botões Tô indo e Não dá" style="padding: 8px; border-radius: var(--c-r2)">
+        <img src="/fotos/noite.jpg" alt="" style="opacity: .6; object-position: center 40%">
+        <div class="c-lockact" style="gap: 4px; padding: 9px 12px 2px; border-radius: 16px">
+          <div class="c-row" style="gap: 8px"><span class="c-appic c-scope t-petroleo a-laranja" aria-hidden="true" style="width: 22px; height: 22px; border-radius: 6px; background: var(--c-frame)"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 48 48" fill="none"><path d="M8 40C16 37 19 30 24.5 24S33 14 41 9" stroke="var(--c-text)" stroke-width="6" stroke-linecap="round" opacity="0.3"></path><circle cx="12" cy="34" r="6" fill="var(--c-grp2)"></circle><circle cx="24.5" cy="24" r="6" fill="var(--c-acc2)"></circle><circle cx="37" cy="13.5" r="6.5" fill="var(--c-text)"></circle></svg></span><span class="c-xs c-mute c-f1">TB3 Move Junto</span><span class="c-xs c-mute">17h30</span></div>
+          <div class="c-row" style="gap: 10px">
+            <span class="c-col c-f1" style="gap: 1px"><span class="c-sm c-b">Academia em 1 hora, às 18h30</span><span class="c-xs c-mute">Roger e Ana confirmaram. Bora, Yuri?</span></span>
+            <span class="c-stk"><img class="c-av s" src="/fotos/av8.jpg" alt="" style="border-color: #FFFFFF"><img class="c-av s" src="/fotos/ana.jpg" alt="" style="border-color: #FFFFFF"></span>
+          </div>
+          <div class="c-row c-sm c-b" style="gap: 22px; min-height: 28px">Tô indo<span>Não dá</span></div>
+        </div>
+      </div>
+      <p class="c-xs c-mute">Roger e Ana também recebem, do jeito de cada um.</p>
+    </div>
+  </section>
+
+  <!-- quem vai: presença do trio + XP de confirmar (modo Completo) -->
+  <div class="c-sec"><h2 class="c-st">Quem vai</h2><span class="c-sm c-b c-tg">2 de 3 confirmaram</span></div>
+  <section class="c-card" aria-label="Quem vai" style="gap: 12px">
+    <div class="c-g3" style="gap: 8px">
+      <div class="c-col c-ctr" style="gap: 3px; justify-content: flex-start">
+        <span style="position: relative; display: block"><img class="c-av m g" src="/fotos/av8.jpg" alt="Roger"><span aria-hidden="true" style="position: absolute; right: -3px; bottom: -3px; width: 22px; height: 22px; border-radius: 50%; background: var(--c-grp); color: var(--c-grp-ink); border: 2px solid var(--c-card); display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span></span>
+        <span class="c-b" style="margin-top: 4px">Roger</span><span class="c-xs c-b c-tg">Confirmou</span>
+      </div>
+      <div class="c-col c-ctr" style="gap: 3px; justify-content: flex-start">
+        <span style="position: relative; display: block"><img class="c-av m g" src="/fotos/ana.jpg" alt="Ana"><span aria-hidden="true" style="position: absolute; right: -3px; bottom: -3px; width: 22px; height: 22px; border-radius: 50%; background: var(--c-grp); color: var(--c-grp-ink); border: 2px solid var(--c-card); display: flex; align-items: center; justify-content: center"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span></span>
+        <span class="c-b" style="margin-top: 4px">Ana</span><span class="c-xs c-b c-tg">Confirmou</span>
+      </div>
+      <div class="c-col c-ctr" style="gap: 3px; justify-content: flex-start">
+        <span style="position: relative; display: block"><img class="c-av m me" src="/fotos/av4.jpg" alt="Você, Yuri" style="border-style: dashed; padding: 3px"><span aria-hidden="true" style="position: absolute; right: -3px; bottom: -3px; width: 22px; height: 22px; border-radius: 50%; background: var(--c-card2); color: var(--c-text); border: 2px solid var(--c-card); display: flex; align-items: center; justify-content: center; font: 700 calc(12px * var(--c-fs))/1 var(--c-font)">?</span></span>
+        <span class="c-b" style="margin-top: 4px">Você</span><span class="c-xs c-b">Falta responder</span>
+      </div>
+    </div>
+    <div class="c-steps" role="img" aria-label="2 de 3 confirmados" style="margin-top: -2px"><i></i><i></i><i class="nx"></i></div>
+
+    <div class="c-col" style="gap: 10px">
+      <div class="c-row c-sb" style="gap: 10px"><span class="c-b">Falta só você pra fechar o trio</span><span class="c-xptag">+10 XP</span></div>
+      <p class="c-xs c-mute" style="margin-top: -6px">Confirmar dá <b style="color: var(--c-text)">+10 XP</b>. No dia: treino <b style="color: var(--c-text)">+100</b> e junto <b style="color: var(--c-text)">+50</b>.</p>
+      <div class="c-g2">
+        <button type="button" class="c-btn sec sm in" aria-pressed="false" style="gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Eu vou</button>
+        <button type="button" class="c-btn sec sm in" aria-pressed="false" style="gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg>Não dá</button>
+      </div>
+    </div>
+
+    <button type="button" class="c-row" style="width: 100%; gap: 12px; min-height: 52px; border: 0; border-top: var(--c-bw) solid var(--c-div); background: none; padding: 10px 0 0; margin-bottom: -8px; color: var(--c-text); font: inherit; text-align: left; cursor: pointer">
+      <span style="width: 40px; height: 40px; flex: none; border-radius: 50%; border: 2px dashed var(--c-line2); display: flex; align-items: center; justify-content: center; color: var(--c-sel-t)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 3px"><span class="c-b">Chamar mais alguém</span><span class="c-row c-xs c-mute" style="gap: 6px"><span class="c-stk"><img class="c-av xs" src="/fotos/av6.jpg" alt=""><img class="c-av xs" src="/fotos/av9.jpg" alt=""><img class="c-av xs" src="/fotos/av10.jpg" alt=""></span>Jú, Marcos e Lucas</span></span>
+      <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+    </button>
+  </section>
+
+  <!-- ação principal -->
+  <div class="c-col c-mta" style="gap: 8px">
+    <a class="c-btn xl" href="CGrupo.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path></svg>Mandar convite</a>
+    <p class="c-sm c-mute" style="text-align: center">Roger e Ana recebem na hora. Dá pra mudar depois.</p>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

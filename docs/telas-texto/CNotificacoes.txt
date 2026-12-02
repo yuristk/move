@@ -1,0 +1,95 @@
+[nota: cabeçalho de tela interna: voltar, título com os novos, marcar como lidos e o atalho pros ajustes de avisos]
+ {aria-label: Voltar pro Início} {href: CPainel.dc.html} 
+ 3 novos Avisos 
+ Marcar como lidos 
+ {aria-label: Ajustes dos avisos: tipos, horário de silêncio e som} {href: CConfig.dc.html} 
+[nota: AGORA 1: treino surpresa (o cartão em destaque da tela). Sem cronômetro: registro com foto até 23h59, +30 fixo]
+ {aria-label: Treino surpresa do Trio das 6h, aviso das 6h02. Dá pra registrar com foto até 23h59} 
+ Treino surpresa 
+ {aria-label: Novo} 6h02 
+ +30 XP 
+ {aria-label: Ajustar avisos de treino surpresa} 
+ Surpresa do Trio: uma foto do treino de hoje 
+ Sem cronômetro: dá pra registrar até 23h59. 
+ {aria-label: Roger registrou às 6h02 e a Ana às 6h03. Falta você, até 23h59} 
+ {alt: Roger, registrou às 6h02} {src: /fotos/av8.jpg} 
+ {alt: Ana, registrou às 6h03} {src: /fotos/ana.jpg} 
+ Roger e Ana já registraram. Falta você. 
+ {href: CSurpresa.dc.html} Registrar 
+[nota: AGORA 2: sessão aberta pelo Roger (ao vivo). Foto em retrato à esquerda]
+ {aria-label: Ao vivo agora: Roger abriu a sessão da corrida das 6h15 do Trio das 6h} 
+ {alt: Dupla correndo junto sob o viaduto} {src: /fotos/casal.jpg} 
+ Ao vivo 
+ {aria-label: Novo} Sessão · há 2 min 
+ {aria-label: Ajustar avisos de sessão ao vivo} 
+ Roger abriu a sessão 
+ Corrida das 6h15 · até +270 XP 
+ {alt: Roger, na sessão} {src: /fotos/av8.jpg} {alt: Ana, tô indo} {src: /fotos/ana.jpg} {alt: Você, ainda fora} {src: /fotos/av4.jpg} 
+ 1 de 3 · Ana tá indo 
+ {href: CEntrar.dc.html} Entrar na sessão 
+ Localização só na sessão 
+[nota: PRA RESPONDER]
+ Te chamaram 2 convites 
+ {aria-label: Convite da Ana pra academia, terça 18h30} 
+ {aria-label: Ajustar avisos de convite pra treino} 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ {aria-label: Novo} Convite · há 40 min 
+ Ana te chamou pra treinar 
+ Academia Terça, 18h30 
+ {alt: Roger} {src: /fotos/av8.jpg} Roger já vai · confirmar vale +10 XP 
+ Eu vou 
+ Não dá 
+ {aria-label: Roger te convidou pro grupo Corrida da Praça} 
+ {alt: Grupo correndo junto na areia} {src: /fotos/grupo.jpg} 
+ {alt: Roger} {src: /fotos/av8.jpg} Roger te chamou · ontem 
+ {aria-label: Ajustar avisos de convite pra grupo} 
+ Corrida da Praça 
+ {alt: Marcos} {src: /fotos/av9.jpg} {alt: Duda} {src: /fotos/av5.jpg} {alt: Lucas} {src: /fotos/av10.jpg} 14 pessoas · sábados, 6h 
+ Entrar no grupo 
+ {href: CGrupos.dc.html} Ver grupo 
+[nota: ESTA SEMANA]
+ Esta semana 
+[nota: lembrete do desafio + a chama do grupo]
+ {aria-label: Lembrete do desafio do Trio das 6h: 3 de 4 treinos, até domingo} 
+ {aria-label: Ajustar avisos de lembrete do desafio} 
+ {href: CDesafios.dc.html} 
+ Lembrete · ontem, 20h 
+ Falta 1 treino pro 4/4 
+ Desafio do Trio das 6h · até domingo 
+ {aria-label: Segunda em grupo, quarta sozinho, quinta em grupo, falta 1} 
+ 3 /4 
+ Fecha hoje e vira 5 semanas 
+ +80 XP 
+[nota: prêmio do passe liberado (só a trilha grátis: aviso nunca fala de Premium) + o próximo prêmio grátis]
+ {aria-label: Passe da temporada: prêmio do nível 39 liberado na quinta} 
+ {aria-label: Adesivos TB3 pra WhatsApp, pacote 4, do nível 39 do passe} 
+ Passe · quinta 
+ {aria-label: Ajustar avisos do passe} 
+ Nível 39: prêmio liberado 
+ Adesivos TB3 pra WhatsApp (pacote 4). Todo mundo no 39 ganha. 
+ {aria-label: Próximo prêmio grátis: nível 40, Reta Final, Turbo 24 horas e medalha. 110 de 190 XP, faltam 80. Ver o passe} {href: CPasse.dc.html} 
+ Grátis no 40 ★ Reta Final: Turbo 24 h + medalha 
+ 110 /190 · faltam 80 
+[nota: o resto da semana: lista curta. Cada aviso tem o seu ajuste por tipo (⋯)]
+ {aria-label: Outros avisos da semana} 
+ {aria-label: Encontro TB3 amanhã, domingo, às 7h numa praça de Nova Iguaçu, com treino conduzido por profissional com CREF. Dá pra retirar a pulseira preta levando documento com foto. Vale 100 XP do encontro e 150 da mega missão} {href: CResgate.dc.html} 
+ Amanhã, 7h: encontro TB3 Pulseira: leve documento com foto 
+ {aria-label: Ajustar avisos de encontro e prêmio pra retirar} 
+ {aria-label: Conquista do grupo, domingo: Trio das 6h com 4 semanas seguidas, mais 40 XP. Compartilhar} {href: CCartao.dc.html} 
+ Trio: 4 semanas! Domingo · Compartilhar 
+ +40 XP 
+ {aria-label: Ajustar avisos de conquista} 
+ {aria-label: Dica nova da Ana, sexta: o que comer antes de correr cedo. Ler a dica} {href: CDica.dc.html} 
+ {src: /fotos/acai.jpg} {src: /fotos/ana.jpg} 
+ Dica nova: antes de correr cedo Ana · sexta · orientação geral, não substitui consulta. 
+ {aria-label: Ajustar avisos de dica nova} 
+[nota: reações: o ajuste por tipo aberto (silenciar esse tipo e horário de silêncio)]
+ {aria-label: Roger e Ana mandaram boa no seu treino de academia de quarta: Tamo junto, parceiro} {href: CFeed.dc.html} 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ Roger e Ana mandaram boa “Tamo junto, parceiro!” · quarta 
+ {aria-label: Ajustar avisos de reação} 
+ {aria-label: Ajustes dos avisos de reação} 
+ Silenciar reações Ficam só aqui na lista, sem tocar 
+ {aria-label: Silenciar avisos de reação} 
+ Horário de silêncio 22h às 6h 
+ {href: CConfig.dc.html} Mudar

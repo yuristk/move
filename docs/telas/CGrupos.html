@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Meus grupos</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja" style="height: 1756px; padding-top: 34px">
+
+  <!-- cabeçalho da aba: perfil, título e avisos (sem ícone de tema: aqui não se mexe no app) -->
+  <div class="c-row" style="gap: 12px">
+    <a href="CPerfil.dc.html" aria-label="Seu perfil" style="flex: none; display: flex; border-radius: 50%"><img class="c-av me" src="/fotos/av4.jpg" alt="Foto do Yuri" style="width: 52px; height: 52px"></a>
+    <div class="c-col c-f1"><span class="c-mute c-xs">Sábado, 28 de novembro</span><h1 class="c-d c-h1">Meus grupos</h1></div>
+    <a class="c-icobtn" href="CNotificacoes.dc.html" aria-label="Avisos, 3 novos">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"></path></svg>
+      <span class="c-ping">3</span>
+    </a>
+  </div>
+  <div class="c-row" style="gap: 10px; margin-top: -2px">
+    <div class="c-stk" role="img" aria-label="Quem treina com você: Roger, Ana e Jú"><img class="c-av s g" src="/fotos/av8.jpg" alt=""><img class="c-av s g" src="/fotos/ana.jpg" alt=""><img class="c-av s g" src="/fotos/av6.jpg" alt=""></div>
+    <p class="c-sm c-mute c-f1">2 grupos · 3 amigos · <b class="c-ta">1 convite</b> pra você</p>
+  </div>
+
+  <!-- 1. Trio das 6h: fixado no topo, o único cartão em destaque (a maior sequência) -->
+  <section class="c-card hi ph" aria-labelledby="g-trio">
+    <div class="c-photo" style="min-height: 170px; border: 0; border-radius: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; padding: 8px 10px 12px 14px">
+      <img src="/fotos/hero.jpg" alt="Capa do Trio das 6h: três amigos correndo ao amanhecer" style="object-position: center 28%">
+      <div class="c-row c-sb" style="margin-left: -4px">
+        <!-- fixar no topo: liga e desliga aqui mesmo (ajuste solto, com Desfazer no aviso) -->
+        <button type="button" class="c-chip on" aria-pressed="true" aria-label="Trio das 6h fixado no topo. Toque pra soltar" style="padding: 0 14px 0 11px; gap: 6px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l-1 6 3 3H7l3-3z"></path><path d="M12 12v9" fill="none"></path></svg>Fixado</button>
+        <!-- a cara do grupo: capa, cor e emblema de quem criou (o Roger; o grupo todo vê igual). Quem muda é só o criador, no CGrupo -->
+        <span class="c-tag ov" style="letter-spacing: .4px">Capa e emblema do Roger</span>
+      </div>
+      <div class="c-row" style="gap: 12px; align-items: flex-end; padding-right: 4px">
+        <!-- emblema na cor do grupo (a cor livre do grupo, com contraste corrigido pelo tema) -->
+        <span class="a-livre" role="img" aria-label="Emblema do Trio das 6h: sol nascendo, azul" style="--pick: #3D7BFF; width: 52px; height: 52px; flex: none; border-radius: var(--c-r2); border: 2px solid #FFFFFF; background: linear-gradient(160deg, var(--c-acc2), var(--c-acc3)); color: var(--c-acc-ink); display: flex; align-items: center; justify-content: center">
+          <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M6 18a6 6 0 0 1 12 0M12 6V3M5.6 9.6L3.5 7.5M18.4 9.6l2.1-2.1M8 21h8"></path></svg>
+        </span>
+        <a class="c-col c-f1" href="CGrupo.dc.html" style="gap: 4px; min-height: 52px; justify-content: flex-end; color: #FFFFFF">
+          <span id="g-trio" class="c-d c-h1" style="font-size: calc(30px * var(--c-dz) * var(--c-fs))">Trio das <span style="white-space: nowrap">6h <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: 1px"><path d="M9 6l6 6-6 6"></path></svg></span></span>
+          <span class="c-row c-xs" style="gap: 6px"><span class="c-stk" aria-hidden="true"><img class="c-av xs g" src="/fotos/av8.jpg" alt=""><img class="c-av xs g" src="/fotos/ana.jpg" alt=""><img class="c-av xs" src="/fotos/av4.jpg" alt="" style="border-color: #FFFFFF"></span><span class="c-b">Roger, Ana e você</span></span>
+        </a>
+        <div class="c-col" role="img" aria-label="Chama do Trio: 4 semanas seguidas" style="flex: none; align-items: center; gap: 1px; padding-bottom: 2px">
+          <span class="c-row" style="gap: 2px; align-items: flex-end">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="var(--c-fire)" style="margin-bottom: 5px"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg>
+            <span class="c-num" style="font-size: calc(56px * var(--c-dz) * var(--c-fs)); line-height: .9; color: var(--c-fire); text-shadow: 0 0 calc(22px * var(--c-glow)) color-mix(in srgb, var(--c-fire) 55%, transparent)">4</span>
+          </span>
+          <span class="c-xs c-b" style="color: #FFFFFF">semanas</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="c-col" style="padding: 14px 16px 16px; gap: 14px">
+      <!-- desafio da semana, com o prêmio em texto -->
+      <div class="c-col" style="gap: 8px">
+        <div class="c-row c-sb"><span class="c-lbl">Desafio da semana</span><span class="c-sm c-tn"><b class="c-tg">3 de 4</b><span class="c-mute"> · falta 1</span></span></div>
+        <div class="c-steps" role="img" aria-label="3 de 4 treinos: segunda em grupo, quarta sozinho, quinta em grupo. Falta o de hoje"><i></i><i class="s"></i><i></i><i class="nx"></i></div>
+        <p class="c-xs c-mute">Cada um faz 4, vale sozinho. Os três correndo hoje, fecha: <b class="c-ta">+80 XP</b> pra cada um e a chama vira <b class="c-tf">5 semanas</b>.</p>
+      </div>
+      <!-- o treino de agora e quem do trio já está de pé (status marcado, nunca GPS) -->
+      <div class="c-col" style="gap: 12px; padding-top: 14px; border-top: var(--c-bw) solid var(--c-div)">
+        <div class="c-row" style="gap: 12px">
+          <div class="c-col c-ctr" style="width: 56px; height: 50px; flex: none; justify-content: center; gap: 2px; border-radius: 14px; background: var(--c-grp-soft); border: var(--c-bw) solid color-mix(in srgb, var(--c-grp) 40%, transparent)"><span class="c-tg" style="font: 700 calc(11px * var(--c-fs))/1 var(--c-font); letter-spacing: 1px">HOJE</span><span class="c-num c-tg" style="font-size: calc(22px * var(--c-dz) * var(--c-fs))">6h15</span></div>
+          <div class="c-col c-f1" style="gap: 2px"><span class="c-b c-lg">Corrida · 5 km</span><span class="c-xs c-mute">na praça, em 25 min</span></div>
+          <span class="c-xptag">+270 XP</span>
+        </div>
+        <div class="c-row" style="gap: 10px">
+          <div class="c-row" style="gap: 4px" role="group" aria-label="Seu trio agora: Roger já chegou, Ana está saindo de casa">
+            <span style="position: relative; display: flex"><img class="c-av s g" src="/fotos/av8.jpg" alt="Roger"><i class="c-st-dot"></i></span>
+            <span style="position: relative; display: flex"><img class="c-av s g" src="/fotos/ana.jpg" alt="Ana"><i class="c-st-dot go"></i></span>
+          </div>
+          <div class="c-col c-f1" style="gap: 1px">
+            <span class="c-xs c-b">Seu trio agora</span>
+            <span class="c-xs c-mute">Roger: <b class="c-tl">“cheguei na praça”</b> · Ana: “tô indo”</span>
+          </div>
+          <a class="c-btn sm" href="CSala.dc.html" style="padding: 0 18px">Entrar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Caminhada com a Jú: a capa, a cor e o emblema que a Jú escolheu (só ela muda) -->
+  <section class="c-card ph" aria-labelledby="g-ju">
+    <div class="c-photo" style="min-height: 122px; border: 0; border-radius: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; padding: 8px 10px 10px 14px">
+      <img src="/fotos/caminhada.jpg" alt="Capa da Caminhada com a Jú: duas pessoas caminhando num parque" style="object-position: 60% 58%">
+      <div class="c-row c-sb" style="margin-left: -4px">
+        <button type="button" class="c-icobtn sm" aria-pressed="false" aria-label="Fixar a Caminhada com a Jú no topo">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l-1 6 3 3H7l3-3z"></path><path d="M12 12v9"></path></svg>
+        </button>
+        <span class="c-tag ov" style="letter-spacing: .4px">Capa e emblema da Jú</span>
+      </div>
+      <div class="c-row" style="gap: 12px; align-items: flex-end; padding-right: 4px">
+        <span class="a-livre" role="img" aria-label="Emblema da Caminhada com a Jú: folha, violeta" style="--pick: #9B5CF6; width: 46px; height: 46px; flex: none; border-radius: var(--c-r2); border: 2px solid #FFFFFF; background: linear-gradient(160deg, var(--c-acc2), var(--c-acc3)); color: var(--c-acc-ink); display: flex; align-items: center; justify-content: center">
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15z"></path><path d="M5 19l8-8"></path></svg>
+        </span>
+        <a class="c-col c-f1" href="CGrupo.dc.html" style="gap: 4px; min-height: 46px; justify-content: flex-end; color: #FFFFFF">
+          <span id="g-ju" class="c-d c-h2">Caminhada com a <span style="white-space: nowrap">Jú <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -1px"><path d="M9 6l6 6-6 6"></path></svg></span></span>
+          <span class="c-row c-wrap c-xs" style="gap: 4px 8px">
+            <span class="c-row" role="img" aria-label="Chama da Caminhada: 2 semanas seguidas" style="gap: 3px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="var(--c-fire)"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg><b aria-hidden="true">2 semanas</b></span>
+            <span>· Jú e você</span>
+          </span>
+        </a>
+      </div>
+    </div>
+    <div class="c-col" style="padding: 14px 16px 6px; gap: 12px">
+      <div class="c-col" style="gap: 7px">
+        <div class="c-row c-sb c-sm"><span class="c-mute">Meta da semana</span><span class="c-tn"><b>90</b><span class="c-mute"> de 120 min</span></span></div>
+        <div class="c-bar" role="img" aria-label="90 de 120 minutos somados nesta semana"><i style="width: 75%"></i></div>
+      </div>
+      <a class="c-row" href="CGrupo.dc.html" style="gap: 12px; min-height: 62px; padding-top: 10px; border-top: var(--c-bw) solid var(--c-div)">
+        <div class="c-col c-ctr" style="width: 56px; height: 50px; flex: none; justify-content: center; gap: 2px; border-radius: 14px; background: var(--c-grp-soft); border: var(--c-bw) solid color-mix(in srgb, var(--c-grp) 40%, transparent)"><span class="c-tg" style="font: 700 calc(11px * var(--c-fs))/1 var(--c-font); letter-spacing: 1px">DOM</span><span class="c-num c-tg" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">29</span></div>
+        <div class="c-col c-f1" style="gap: 2px"><span class="c-xs c-mute">Amanhã, 7h</span><span class="c-b c-lg">Encontro TB3</span></div>
+        <span class="c-tag a">fecha a meta</span>
+        <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- 3. convite pendente: a cara que a Corrida da Praça escolheu, quem chamou, o que vale -->
+  <section class="c-card" aria-labelledby="g-praca" style="gap: 12px; border-color: var(--c-acc-line); margin-top: 4px">
+    <div class="c-row c-sb"><span class="c-lbl c-row" style="gap: 8px; color: var(--c-acc-t)"><i class="c-dot a" style="box-shadow: 0 0 0 4px var(--c-acc-soft)"></i>Convite esperando você</span><span class="c-xs c-mute">ontem, 20h</span></div>
+    <div class="c-photo" style="min-height: 116px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; padding: 10px 10px 12px 14px; --c-photo-ov: linear-gradient(180deg, rgba(0,0,0,.3) 0%, rgba(0,0,0,.04) 26%, color-mix(in srgb, var(--c-photo-end) 82%, transparent) 64%, var(--c-photo-end) 100%)">
+      <img src="/fotos/grupo.jpg" alt="Capa da Corrida da Praça: a galera correndo junta na areia" style="object-position: 46% 60%">
+      <div class="c-row" style="justify-content: flex-end"><span class="c-tag ov" role="img" aria-label="Chama da Corrida da Praça: 7 semanas seguidas" style="gap: 5px; letter-spacing: .4px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="var(--c-fire)"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg>7 semanas</span></div>
+      <div class="c-row" style="gap: 12px; align-items: flex-end">
+        <span class="a-livre" role="img" aria-label="Emblema da Corrida da Praça: estrela, amarela" style="--pick: #F2B705; width: 46px; height: 46px; flex: none; border-radius: var(--c-r2); border: 2px solid #FFFFFF; background: linear-gradient(160deg, var(--c-acc2), var(--c-acc3)); color: var(--c-acc-ink); display: flex; align-items: center; justify-content: center">
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6 .6-4.5 4 1.3 6L12 16.3l-5.4 2.9 1.3-6-4.5-4 6-.6z"></path></svg>
+        </span>
+        <div class="c-col c-f1" style="gap: 4px; color: #FFFFFF">
+          <h2 id="g-praca" class="c-d c-h2">Corrida da Praça</h2>
+          <span class="c-xs"><b>14 pessoas</b> · sábados, 6h</span>
+        </div>
+      </div>
+    </div>
+    <div class="c-row" style="gap: 12px">
+      <img class="c-av m" src="/fotos/av9.jpg" alt="Marcos">
+      <div class="c-col c-f1" style="gap: 2px"><span class="c-sm"><b>Marcos</b> te chamou</span><span class="c-xs c-mute">Duda e Bia correm lá</span></div>
+      <div class="c-stk" role="img" aria-label="Duda, Bia, Lucas e mais 10 no grupo"><img class="c-av s" src="/fotos/av5.jpg" alt=""><img class="c-av s" src="/fotos/av2.jpg" alt=""><img class="c-av s" src="/fotos/av10.jpg" alt=""><span class="c-more">+10</span></div>
+    </div>
+    <!-- o próximo treino deles e o que vale (XP de sempre: +100 treino e +50 junto; figurinha só sai no passe) -->
+    <div class="c-row" style="gap: 12px; padding: 10px 12px; border-radius: 14px; background: var(--c-card2)">
+      <div class="c-col c-ctr" style="width: 56px; height: 50px; flex: none; justify-content: center; gap: 2px; border-radius: 14px; background: var(--c-grp-soft); border: var(--c-bw) solid color-mix(in srgb, var(--c-grp) 40%, transparent)"><span class="c-tg" style="font: 700 calc(11px * var(--c-fs))/1 var(--c-font); letter-spacing: 1px">SÁB</span><span class="c-num c-tg" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">5</span></div>
+      <div class="c-col c-f1" style="gap: 2px"><span class="c-xs c-mute">Próximo treino deles</span><span class="c-b">Corrida, 6h</span></div>
+      <span class="c-xptag" role="img" aria-label="Vale 150 XP: 100 do treino e 50 por treinar junto">+150 XP</span>
+    </div>
+    <!-- lado a lado quando cabe; em fonte larga (Neon) ou texto grande, um embaixo do outro -->
+    <div class="c-row c-wrap" style="gap: 10px">
+      <button type="button" class="c-btn" style="flex: 1.35 1 auto; padding: 0 14px; gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Entrar no grupo</button>
+      <button type="button" class="c-btn sec" style="flex: 1 1 auto; padding: 0 14px">Agora não</button>
+    </div>
+  </section>
+
+  <!-- montar a turma -->
+  <div class="c-sec" style="margin-top: 4px"><h2 class="c-st">Montar a turma</h2><span class="c-xs c-mute">casal, dupla ou a galera</span></div>
+  <div class="c-g3" style="margin-top: 4px">
+    <button type="button" class="c-opt col" style="min-height: 84px"><span class="c-add" aria-hidden="true" style="width: 40px; height: 40px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5M18 7v6M15 10h6"></path></svg></span>Criar grupo</button>
+    <button type="button" class="c-opt col" style="min-height: 84px"><span class="c-lico g" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4z"></path><path d="M15 7v2M15 11v2M15 15v2"></path></svg></span>Entrar com convite</button>
+    <button type="button" class="c-opt col" style="min-height: 84px"><span class="c-lico g" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="19" r="2.5"></circle><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"></path></svg></span>Chamar amigo</button>
+  </div>
+  <p class="c-xs c-mute" style="margin-top: -4px">Quem cria escolhe capa, cor e emblema, e todo mundo vê igual. Amigo que você chamou fez o 1º treino? <b class="c-ta">+60 XP</b> pra você e +50 pra ele (até 3 na temporada). Só maiores de 18.</p>
+
+  <!-- desafios ativos de cada grupo (o emblema mostra de qual grupo é) -->
+  <div class="c-sec" style="margin-top: 4px"><h2 class="c-st">Desafios ativos</h2><a class="c-lk" href="CDesafios.dc.html">Ver desafios</a></div>
+  <nav class="c-list" aria-label="Desafios ativos">
+    <a class="c-li" href="CDesafios.dc.html" aria-label="4 treinos na semana, Trio das 6h, cada um até domingo: 3 de 4 feitos">
+      <span class="a-livre" aria-hidden="true" style="--pick: #3D7BFF; width: 40px; height: 40px; flex: none; border-radius: 12px; background: linear-gradient(160deg, var(--c-acc2), var(--c-acc3)); color: var(--c-acc-ink); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M6 18a6 6 0 0 1 12 0M12 6V3M5.6 9.6L3.5 7.5M18.4 9.6l2.1-2.1"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 4px">
+        <span class="c-b">4 treinos na semana</span>
+        <span class="c-xs c-mute">Trio das 6h · até domingo</span>
+        <span class="c-bar" style="display: block; height: 6px; margin-top: 3px"><i style="width: 75%"></i></span>
+      </span>
+      <span class="c-num c-tg" style="font-size: calc(30px * var(--c-dz) * var(--c-fs)); flex: none; width: 76px; text-align: right">3<span style="font-size: .6em; color: var(--c-mute)">/4</span></span>
+    </a>
+    <a class="c-li" href="CDesafios.dc.html" aria-label="600 minutos em novembro, Caminhada com a Jú: 540 de 600 somados">
+      <span class="a-livre" aria-hidden="true" style="--pick: #9B5CF6; width: 40px; height: 40px; flex: none; border-radius: 12px; background: linear-gradient(160deg, var(--c-acc2), var(--c-acc3)); color: var(--c-acc-ink); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15z"></path><path d="M5 19l8-8"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 4px">
+        <span class="c-b">600 min em novembro</span>
+        <span class="c-xs c-mute">Caminhada com a Jú</span>
+        <span class="c-bar" style="display: block; height: 6px; margin-top: 3px"><i style="width: 90%"></i></span>
+      </span>
+      <span class="c-num c-tg" style="font-size: calc(30px * var(--c-dz) * var(--c-fs)); flex: none; width: 76px; text-align: right">540<span style="font-size: .55em; color: var(--c-mute)">/600</span></span>
+    </a>
+  </nav>
+
+  <nav class="c-nav" aria-label="Navegação principal">
+    <a href="CPainel.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path></svg>Início</a>
+    <a class="on" href="CGrupos.dc.html" aria-current="page"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle></svg>Grupos</a>
+    <a class="go" href="CSala.dc.html" aria-label="Treinar"><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg></span>Treinar</a>
+    <a href="CDicas.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 3H9c0-1 0-2-1-3z"></path></svg>Dicas</a>
+    <a href="CPerfil.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg>Perfil</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1756}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+[nota: topo: de qual marco vêm os prêmios, contador "1 de 2" em segmentos (como stories) e fechar (volta pro Passe)]
+ Nível 40 · Kit Reta Final 
+ 1 de 2 
+ {aria-label: Prêmio 1 de 2 do nível 40} 
+ {aria-label: Fechar e voltar pro Passe} {href: CPasse.dc.html} 
+[nota: 1. o pico da tela (o único brilho): o prêmio aberto, arte grande; a medalha espera atrás, no monte]
+[nota: monte: o prêmio 2 (medalha) atrás, à direita; o aberto na frente]
+ {aria-label: Arte do Turbo 24 h: um raio com 24 h e o selo de XP em dobro no treino e no junto. Atrás, a medalha Reta Final esperando} 
+ 24 h 
+ ×2 XP 
+ Turbo 24 h 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} 
+ Chegou no 40 na corrida com Roger e Ana 
+[nota: 2. explicação curta: o que faz, quando vale, o limite]
+ {aria-label: Como funciona o Turbo 24 h} 
+ ×2 
+ Dobra treino e junto por 24 h: +150 vira +300 
+ Ativa quando quiser : fica guardado no Passe 
+ Não soma com o dobro de 12 e 13 dez 
+[nota: 3. a escolha: dois botões do mesmo tamanho (largura toda, um embaixo do outro)]
+ Ativar agora 
+ Guardar pra depois 
+[nota: 4. o próximo do monte: a medalha, pronta pra abrir]
+ {aria-label: Próximo prêmio, 2 de 2: medalha Reta Final, pronta pra abrir} 
+ Medalha 
+ Reta Final 
+ Pronta pra abrir 
+ Abrir o próximo 
+[nota: 5. a minifaixa do 40 (só a faixa grátis e a régua, nada de Premium): o marco já marcado como Ganho]
+ Sua trilha 
+ 190 / 230 XP · faltam 40 pro 41 
+ {aria-label: Ver no Passe. Nível 40 de 50, Reta Final: Turbo 24 h e medalha, ganhos. 190 de 230 XP, faltam 40 pro 41, que dá a figurinha Sol de Dezembro} {href: CPasse.dc.html} 
+[nota: 38]
+ 12 
+ Figurinha 
+ Ganho 
+ 38 
+[nota: 39]
+ Adesivos 
+ Ganho 
+ 39 
+[nota: 40 ★ Reta Final: o marco que acabou de chegar, onde o Yuri está agora]
+ Reta Final 
+ Turbo + medalha 
+ Ganho 
+ {src: /fotos/av4.jpg} 
+ 40 
+[nota: 41: a próxima, faltam 40]
+ 13 
+ Figurinha 
+ faltam 40 XP 
+ 41 
+[nota: 42]
+ {src: /fotos/av4.jpg} 
+ Moldura 
+ faltam 270 XP 
+ 42

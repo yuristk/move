@@ -1,0 +1,994 @@
+{
+ "temporada": {
+  "nome": "Temporada 1 · Largada",
+  "inicio": "2026-10-05",
+  "fim": "2026-12-27",
+  "semanas": 12,
+  "niveis": 50,
+  "encerramento": "2026-12-28 a 2027-01-03 (retirada de prêmios; Aulão de Ano Novo aberto a todos em 3 jan)",
+  "proxima": "Temporada 2 · Verão na Baixada, 2027-01-04 a 2027-03-28",
+  "eventosXpEmDobro": [
+   "2026-11-07/2026-11-08",
+   "2026-12-12/2026-12-13"
+  ],
+  "trilhaExtra": "1 estrela a cada 600 XP depois do nível 50"
+ },
+ "xpPorNivel": [0, 0, 100, 100, 100, 100, 150, 150, 150, 150, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 190, 230, 230, 230, 230, 230, 230, 230, 230, 230, 230],
+ "niveis": [
+  {
+   "nivel": 1,
+   "xpAcumulado": 0,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Fundador T1\" (Álbum da Temporada 1/16)",
+    "tipo": "figurinha",
+    "rotulo": "Fundador"
+   },
+   "premium": {
+    "nome": "Moldura de avatar dourada \"Largada\"",
+    "tipo": "moldura",
+    "rotulo": "Moldura"
+   }
+  },
+  {
+   "nivel": 2,
+   "xpAcumulado": 0,
+   "marco": false,
+   "gratis": {
+    "nome": "Moldura de avatar \"Largada\"",
+    "tipo": "moldura",
+    "rotulo": "Moldura"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 3,
+   "xpAcumulado": 100,
+   "marco": false,
+   "gratis": {
+    "nome": "Adesivos TB3 para WhatsApp (pacote 1)",
+    "tipo": "adesivos",
+    "rotulo": "Adesivos"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"Nova Iguaçu\" (Álbum Ouro 1/10)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 4,
+   "xpAcumulado": 200,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Bora Junto\" (2/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 5,
+   "xpAcumulado": 300,
+   "marco": true,
+   "gratis": {
+    "nome": "Turbo 24 h",
+    "tipo": "turbo",
+    "rotulo": "Turbo"
+   },
+   "premium": {
+    "nome": "Moldura animada \"Chama Dourada\" (aparece na lista do grupo e no QR da sessão)",
+    "tipo": "moldura",
+    "rotulo": "Chama"
+   }
+  },
+  {
+   "nivel": 6,
+   "xpAcumulado": 400,
+   "marco": false,
+   "gratis": {
+    "nome": "Cartão de story \"Largada\"",
+    "tipo": "cartao",
+    "rotulo": "Cartão"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 7,
+   "xpAcumulado": 550,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Pé na Praça\" (3/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"Duque de Caxias\" (2/10)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 8,
+   "xpAcumulado": 700,
+   "marco": false,
+   "gratis": {
+    "nome": "Título \"Bonde da Largada\"",
+    "tipo": "titulo",
+    "rotulo": "Título"
+   },
+   "premium": {
+    "nome": "Título \"Largada de Ouro\"",
+    "tipo": "titulo",
+    "rotulo": "Título"
+   }
+  },
+  {
+   "nivel": 9,
+   "xpAcumulado": 850,
+   "marco": false,
+   "gratis": {
+    "nome": "Paleta \"Sol das 6h\"",
+    "tipo": "paleta",
+    "rotulo": "Paleta"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 10,
+   "xpAcumulado": 1000,
+   "marco": true,
+   "gratis": {
+    "nome": "Tema especial Sóbrio",
+    "tipo": "tema",
+    "rotulo": "Sóbrio"
+   },
+   "premium": {
+    "nome": "Ícone do app \"Dourado\" + paleta \"Ouro Velho\"",
+    "tipo": "icone",
+    "rotulo": "Ícone"
+   }
+  },
+  {
+   "nivel": 11,
+   "xpAcumulado": 1190,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Sol na Nuca\" (4/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 12,
+   "xpAcumulado": 1380,
+   "marco": false,
+   "gratis": {
+    "nome": "Escudo da sequência",
+    "tipo": "escudo",
+    "rotulo": "Escudo"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 13,
+   "xpAcumulado": 1570,
+   "marco": false,
+   "gratis": {
+    "nome": "Adesivos TB3 para WhatsApp (pacote 2)",
+    "tipo": "adesivos",
+    "rotulo": "Adesivos"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"São João de Meriti\" (3/10)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 14,
+   "xpAcumulado": 1760,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Água Gelada\" (5/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 15,
+   "xpAcumulado": 1950,
+   "marco": true,
+   "gratis": {
+    "nome": "Pulseira TB3 preta de silicone",
+    "tipo": "fisico",
+    "rotulo": "Pulseira",
+    "trava": "6 treinos validados fora de casa na temporada"
+   },
+   "premium": {
+    "nome": "Pulseira dourada: a pulseira do nível 15 vem dourada em vez de preta",
+    "tipo": "fisico",
+    "rotulo": "Pulseira",
+    "trava": "6 treinos validados fora de casa na temporada"
+   }
+  },
+  {
+   "nivel": 16,
+   "xpAcumulado": 2140,
+   "marco": false,
+   "gratis": {
+    "nome": "Cartão de story \"Pôr do Sol na Baixada\"",
+    "tipo": "cartao",
+    "rotulo": "Cartão"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 17,
+   "xpAcumulado": 2330,
+   "marco": false,
+   "gratis": {
+    "nome": "Título \"Constante\"",
+    "tipo": "titulo",
+    "rotulo": "Título"
+   },
+   "premium": {
+    "nome": "Adesivos animados TB3 para WhatsApp",
+    "tipo": "adesivos",
+    "rotulo": "Adesivos"
+   }
+  },
+  {
+   "nivel": 18,
+   "xpAcumulado": 2520,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Tênis Gasto\" (6/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"Belford Roxo\" (4/10)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 19,
+   "xpAcumulado": 2710,
+   "marco": false,
+   "gratis": {
+    "nome": "Moldura de avatar \"Chama\"",
+    "tipo": "moldura",
+    "rotulo": "Moldura"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 20,
+   "xpAcumulado": 2900,
+   "marco": true,
+   "gratis": {
+    "nome": "Turbo 24 h",
+    "tipo": "turbo",
+    "rotulo": "Turbo"
+   },
+   "premium": {
+    "nome": "Tema exclusivo Brasa",
+    "tipo": "tema",
+    "rotulo": "Brasa"
+   }
+  },
+  {
+   "nivel": 21,
+   "xpAcumulado": 3090,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Café Depois\" (7/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 22,
+   "xpAcumulado": 3280,
+   "marco": false,
+   "gratis": {
+    "nome": "Paleta \"Maré\"",
+    "tipo": "paleta",
+    "rotulo": "Paleta"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 23,
+   "xpAcumulado": 3470,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Chuva Não Para\" (8/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"Nilópolis\" (5/10)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 24,
+   "xpAcumulado": 3660,
+   "marco": false,
+   "gratis": {
+    "nome": "Adesivos TB3 para WhatsApp (pacote 3)",
+    "tipo": "adesivos",
+    "rotulo": "Adesivos"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 25,
+   "xpAcumulado": 3850,
+   "marco": true,
+   "gratis": {
+    "nome": "Aula aberta em grupo com professor parceiro (natação, corrida ou funcional)",
+    "tipo": "servico",
+    "rotulo": "Aula"
+   },
+   "premium": {
+    "nome": "Boné TB3 (item físico da T1)",
+    "tipo": "fisico",
+    "rotulo": "Boné",
+    "trava": "10 treinos validados fora de casa na temporada"
+   }
+  },
+  {
+   "nivel": 26,
+   "xpAcumulado": 4040,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Fôlego Novo\" (9/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 27,
+   "xpAcumulado": 4230,
+   "marco": false,
+   "gratis": {
+    "nome": "Título \"Chama Firme\"",
+    "tipo": "titulo",
+    "rotulo": "Título"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 28,
+   "xpAcumulado": 4420,
+   "marco": false,
+   "gratis": {
+    "nome": "Escudo da sequência",
+    "tipo": "escudo",
+    "rotulo": "Escudo"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"Mesquita\" (6/10)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 29,
+   "xpAcumulado": 4610,
+   "marco": false,
+   "gratis": {
+    "nome": "Cartão de story \"Temporada\"",
+    "tipo": "cartao",
+    "rotulo": "Cartão"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 30,
+   "xpAcumulado": 4800,
+   "marco": true,
+   "gratis": {
+    "nome": "Tema especial Neon",
+    "tipo": "tema",
+    "rotulo": "Neon"
+   },
+   "premium": {
+    "nome": "Cartão do treino dourado: o story do grupo sai com moldura dourada quando você está na sessão",
+    "tipo": "cartao",
+    "rotulo": "Cartão"
+   }
+  },
+  {
+   "nivel": 31,
+   "xpAcumulado": 4990,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Ladeira Vencida\" (10/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 32,
+   "xpAcumulado": 5180,
+   "marco": false,
+   "gratis": {
+    "nome": "Moldura de avatar \"Onda\"",
+    "tipo": "moldura",
+    "rotulo": "Moldura"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 33,
+   "xpAcumulado": 5370,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Praça Cheia\" (11/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"Queimados\" (7/10)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 34,
+   "xpAcumulado": 5560,
+   "marco": false,
+   "gratis": {
+    "nome": "Ícone do app \"Chama\"",
+    "tipo": "icone",
+    "rotulo": "Ícone"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 35,
+   "xpAcumulado": 5750,
+   "marco": true,
+   "gratis": {
+    "nome": "1 semana grátis na academia parceira",
+    "tipo": "servico",
+    "rotulo": "Academia"
+   },
+   "premium": {
+    "nome": "1 mês grátis na academia parceira (a semana da faixa grátis vira 1 mês)",
+    "tipo": "servico",
+    "rotulo": "Academia"
+   }
+  },
+  {
+   "nivel": 36,
+   "xpAcumulado": 5940,
+   "marco": false,
+   "gratis": {
+    "nome": "Paleta \"Noite na Praça\"",
+    "tipo": "paleta",
+    "rotulo": "Paleta"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 37,
+   "xpAcumulado": 6130,
+   "marco": false,
+   "gratis": {
+    "nome": "Título \"Motor da Largada\"",
+    "tipo": "titulo",
+    "rotulo": "Título"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 38,
+   "xpAcumulado": 6320,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Ninguém Fica pra Trás\" (12/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"Japeri\" (8/10)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 39,
+   "xpAcumulado": 6510,
+   "marco": false,
+   "gratis": {
+    "nome": "Adesivos TB3 para WhatsApp (pacote 4)",
+    "tipo": "adesivos",
+    "rotulo": "Adesivos"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 40,
+   "xpAcumulado": 6700,
+   "marco": true,
+   "gratis": {
+    "nome": "Kit Reta Final: Turbo 24 h + medalha \"Reta Final\"",
+    "tipo": "turbo",
+    "rotulo": "Reta Final"
+   },
+   "premium": {
+    "nome": "Tema exclusivo Noite Dourada",
+    "tipo": "tema",
+    "rotulo": "Noite"
+   }
+  },
+  {
+   "nivel": 41,
+   "xpAcumulado": 6930,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Sol de Dezembro\" (13/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 42,
+   "xpAcumulado": 7160,
+   "marco": false,
+   "gratis": {
+    "nome": "Moldura de avatar \"Medalha\"",
+    "tipo": "moldura",
+    "rotulo": "Moldura"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 43,
+   "xpAcumulado": 7390,
+   "marco": false,
+   "gratis": {
+    "nome": "Cartão de story \"Reta Final\"",
+    "tipo": "cartao",
+    "rotulo": "Cartão"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"Magé\" (9/10)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 44,
+   "xpAcumulado": 7620,
+   "marco": false,
+   "gratis": {
+    "nome": "Paleta \"Fim de Ano\"",
+    "tipo": "paleta",
+    "rotulo": "Paleta"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 45,
+   "xpAcumulado": 7850,
+   "marco": true,
+   "gratis": {
+    "nome": "Figurinha rara \"Largada Inteira\", com brilho (14/16)",
+    "tipo": "figurinha",
+    "rotulo": "Rara"
+   },
+   "premium": {
+    "nome": "Fundador TB3 dourado: título e moldura animada em ouro (a figurinha Fundador do nível 1 é de todo mundo da T1)",
+    "tipo": "moldura",
+    "rotulo": "Fundador"
+   }
+  },
+  {
+   "nivel": 46,
+   "xpAcumulado": 8080,
+   "marco": false,
+   "gratis": {
+    "nome": "Figurinha \"Quase Lá\" (15/16)",
+    "tipo": "figurinha",
+    "rotulo": "Figurinha"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 47,
+   "xpAcumulado": 8310,
+   "marco": false,
+   "gratis": {
+    "nome": "Título \"Inabalável\"",
+    "tipo": "titulo",
+    "rotulo": "Título"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 48,
+   "xpAcumulado": 8540,
+   "marco": false,
+   "gratis": {
+    "nome": "Ícone do app \"Largada\"",
+    "tipo": "icone",
+    "rotulo": "Ícone"
+   },
+   "premium": {
+    "nome": "Figurinha Ouro \"Baixada Inteira\" (10/10, fecha o Álbum Ouro)",
+    "tipo": "figurinha-ouro",
+    "rotulo": "Ouro"
+   }
+  },
+  {
+   "nivel": 49,
+   "xpAcumulado": 8770,
+   "marco": false,
+   "gratis": {
+    "nome": "Cartão de story \"Fechando a T1\"",
+    "tipo": "cartao",
+    "rotulo": "Cartão"
+   },
+   "premium": {
+    "nome": null,
+    "tipo": "vazio"
+   }
+  },
+  {
+   "nivel": 50,
+   "xpAcumulado": 9000,
+   "marco": true,
+   "gratis": {
+    "nome": "Fechei a T1: figurinha \"Fechei a T1\" (16/16, fecha o álbum e libera a moldura \"Álbum completo\"), título \"Fechou a T1\", nome no Mural da Temporada (se quiser), Passe da T2 por R$ 39,90 e direito de comprar a camisa Fecha-Trilha",
+    "tipo": "fechamento",
+    "rotulo": "Fechei"
+   },
+   "premium": {
+    "nome": "Cartão dourado \"Fechei a T1\" + 1 de 3 trilhas Premium rumo à camisa Fecha-Trilha (no Anual, a camisa sai já)",
+    "tipo": "fechamento",
+    "rotulo": "Fechei",
+    "trava": "camisa: 24 treinos validados fora de casa na temporada"
+   }
+  }
+ ],
+ "acoesXP": [
+  {
+   "acao": "Treino validado (caminhada, corrida, academia ou natação)",
+   "xp": 100,
+   "limite": "1 por dia, 6 por semana"
+  },
+  {
+   "acao": "Treinar junto (sessão em grupo por QR ou código)",
+   "xp": 50,
+   "limite": "1 por dia, 6 por semana"
+  },
+  {
+   "acao": "Confirmar presença (\"Eu vou\") em treino marcado do grupo",
+   "xp": 10,
+   "limite": "1 por dia, 3 por semana; perde no mês quem falta 2 vezes sem desmarcar"
+  },
+  {
+   "acao": "Semana fechada (sequência do grupo sobe)",
+   "xp": 40,
+   "limite": "1 por semana"
+  },
+  {
+   "acao": "Desafio semanal do grupo concluído (meta gerada pelo app)",
+   "xp": 80,
+   "limite": "1 por semana"
+  },
+  {
+   "acao": "Encontro TB3 (check-in no QR do encontro)",
+   "xp": 100,
+   "limite": "1 por semana"
+  },
+  {
+   "acao": "Treino surpresa registrado até 23h59 do mesmo dia",
+   "xp": 30,
+   "limite": "1 por semana por grupo, no máximo 2 por semana"
+  },
+  {
+   "acao": "Treino em casa (rotina guiada até o fim)",
+   "xp": 60,
+   "limite": "1 por semana; não conta para meta, mega missão, semana fechada nem travas de prêmio físico"
+  },
+  {
+   "acao": "Grupo inteiro (todos treinaram 2 vezes ou mais na semana)",
+   "xp": 30,
+   "limite": "1 por semana, grupos de 3 ou mais"
+  },
+  {
+   "acao": "Quiz da dica respondido",
+   "xp": 10,
+   "limite": "1 por dia, 3 por semana"
+  },
+  {
+   "acao": "Receita feita (foto do prato)",
+   "xp": 15,
+   "limite": "1 por dia, 2 por semana"
+  },
+  {
+   "acao": "Convite: amigo fez o 1º treino validado",
+   "xp": 60,
+   "limite": "3 por temporada (quem chegou ganha +50)"
+  },
+  {
+   "acao": "Desafio de parceiro (só os que dá para fazer sem pagar)",
+   "xp": 100,
+   "limite": "2 por temporada"
+  },
+  {
+   "acao": "Fôlego guardado: volta depois de semana inteira parado",
+   "xp": 50,
+   "limite": "+50 por treino na volta até gastar o guardado (100 por semana parada, máximo 300)"
+  },
+  {
+   "acao": "Reforço de ritmo: XP da temporada abaixo de 750 x semanas",
+   "xp": 50,
+   "limite": "+50 por treino validado enquanto estiver abaixo da linha; não soma com o fôlego"
+  },
+  {
+   "acao": "Largada: 6 primeiros treinos validados de quem é novo",
+   "xp": 0,
+   "limite": "XP de treino e de junto em dobro; não conta para as travas de prêmio físico"
+  },
+  {
+   "acao": "Conta nova",
+   "xp": 50,
+   "limite": "uma vez"
+  },
+  {
+   "acao": "Reação, comentário, \"Boa!\", ler ou aplicar dica",
+   "xp": 0,
+   "limite": "carinho não é moeda"
+  }
+ ],
+ "missoesExemplo": {
+  "diarias": [
+   {
+    "missao": "Treine com alguém hoje",
+    "xp": 10
+   },
+   {
+    "missao": "Marque o treino de amanhã no grupo",
+    "xp": 10
+   },
+   {
+    "missao": "Responda o quiz da dica",
+    "xp": 10
+   },
+   {
+    "missao": "Dia de descanso: alongamento guiado de 5 min",
+    "xp": 10
+   },
+   {
+    "missao": "Mande um \"Boa!\" para quem treinou hoje",
+    "xp": 10
+   }
+  ],
+  "semanais": [
+   {
+    "missao": "Bata sua meta: N dias (a meta que você escolheu, mínimo 2)",
+    "xp": 80
+   },
+   {
+    "missao": "Treine junto 2 vezes",
+    "xp": 30
+   },
+   {
+    "missao": "Rotativa: vá a 1 encontro TB3",
+    "xp": 20
+   },
+   {
+    "missao": "Rotativa: faça 2 quizzes",
+    "xp": 20
+   },
+   {
+    "missao": "Rotativa: experimente outra modalidade (natação só em piscina da lista TB3 ou aula com professor)",
+    "xp": 20
+   }
+  ],
+  "mega": [
+   {
+    "missao": "Faça 5 treinos",
+    "xp": 150,
+    "abre": "semana 1"
+   },
+   {
+    "missao": "Vá a 1 encontro TB3",
+    "xp": 150,
+    "abre": "semana 3"
+   },
+   {
+    "missao": "Treine junto com 3 pessoas diferentes",
+    "xp": 150,
+    "abre": "semana 5"
+   },
+   {
+    "missao": "Experimente uma modalidade nova",
+    "xp": 150,
+    "abre": "semana 7"
+   },
+   {
+    "missao": "Feche 3 semanas de sequência com o grupo",
+    "xp": 150,
+    "abre": "semana 9"
+   },
+   {
+    "missao": "Chegue a 20 treinos na temporada",
+    "xp": 150,
+    "abre": "semana 11"
+   }
+  ]
+ },
+ "premium": {
+  "precoMensal": 14.9,
+  "precoTemporada": 49.9,
+  "precoAnual": 169.9,
+  "moeda": "BRL",
+  "planos": {
+   "mensal": "Premium Digital: só os prêmios digitais da faixa Premium; renova todo mês, cancela na loja",
+   "temporada": "Passe da Temporada: tudo da faixa Premium (digitais, físicos e serviços), pagamento único, não renova",
+   "anual": "4 Passes da Temporada + camisa Fecha-Trilha já na 1ª trilha fechada; renova com aviso 30 dias antes"
+  },
+  "boasVindas": "Vale Profissional: R$ 30 pagos pela TB3 na 1ª aula com professor parceiro (1 por pessoa, na 1ª compra do Passe ou do Anual)"
+ },
+ "yuri": {
+  "nivelPasse": 39,
+  "xpTemporada": 6620,
+  "gratisGanhos": 39,
+  "premiumBloqueados": 18,
+  "momento": "sábado 28 nov 2026, 6h, antes da corrida das 6h15 (dia 55 de 84, semana 8 de 12)",
+  "xpNoNivel": 110,
+  "xpDoNivel": 190,
+  "faltamParaProximo": 80,
+  "proximoNivel": {
+   "nivel": 40,
+   "gratis": "Kit Reta Final: Turbo 24 h + medalha \"Reta Final\"",
+   "premium": "Tema exclusivo Noite Dourada"
+  },
+  "projecao": "No seu ritmo você fecha a trilha por volta de 21 dez",
+  "guardados": {
+   "turbos": 0,
+   "escudos": 2
+  },
+  "esperandoPorVoce": [
+   "Pulseira TB3 preta: pronta pra retirar (encontro de domingo ou ponto parceiro)",
+   "Aula aberta em grupo: escolher a turma",
+   "1 semana grátis na academia parceira: ativar"
+  ],
+  "missoesProntas": {
+   "xp": 140,
+   "itens": [
+    "Missões do dia de seg, qua e qui (+30)",
+    "Bata sua meta: 3 dias, 3/3 (+80)",
+    "Treine junto 2 vezes, 2/2 (+30)"
+   ]
+  },
+  "listaPremiumBloqueados": [
+   "Moldura de avatar dourada \"Largada\"",
+   "Figurinha Ouro \"Nova Iguaçu\" (Álbum Ouro 1/10)",
+   "Moldura animada \"Chama Dourada\" (aparece na lista do grupo e no QR da sessão)",
+   "Figurinha Ouro \"Duque de Caxias\" (2/10)",
+   "Título \"Largada de Ouro\"",
+   "Ícone do app \"Dourado\" + paleta \"Ouro Velho\"",
+   "Figurinha Ouro \"São João de Meriti\" (3/10)",
+   "Pulseira dourada: a pulseira do nível 15 vem dourada em vez de preta",
+   "Adesivos animados TB3 para WhatsApp",
+   "Figurinha Ouro \"Belford Roxo\" (4/10)",
+   "Tema exclusivo Brasa",
+   "Figurinha Ouro \"Nilópolis\" (5/10)",
+   "Boné TB3 (item físico da T1)",
+   "Figurinha Ouro \"Mesquita\" (6/10)",
+   "Cartão do treino dourado: o story do grupo sai com moldura dourada quando você está na sessão",
+   "Figurinha Ouro \"Queimados\" (7/10)",
+   "1 mês grátis na academia parceira (a semana da faixa grátis vira 1 mês)",
+   "Figurinha Ouro \"Japeri\" (8/10)"
+  ],
+  "patente": "Cria da Praça (XP de vida 6.620; próxima, Brilho do Calçadão, em 7.200)",
+  "depoisDaCorrida": {
+   "xpTemporada": 6890,
+   "nivelPasse": 40,
+   "liberou": "Kit Reta Final: Turbo 24 h + medalha \"Reta Final\"",
+   "faltamParaProximo": 40,
+   "depoisDeResgatar": {
+    "xp": 7040,
+    "nivelPasse": 41,
+    "liberou": "Figurinha \"Sol de Dezembro\" (13/16)",
+    "faltamParaProximo": 120
+   }
+  }
+ }
+}

@@ -1,0 +1,86 @@
+[nota: cabeçalho: voltar pro Início, temporada e o passe]
+ {aria-label: Voltar pro Início} {href: CPainel.dc.html} 
+ Largada · semana 8 de 12 Missões e XP 
+ {href: CPasse.dc.html} Ver passe 
+[nota: 1. o pico da tela: as prontas, o nível do passe e Resgatar tudo]
+ {aria-label: Missões prontas e seu nível no passe} 
+ {aria-label: Nível 39 de 50 no passe} Nível 39 
+ 5 missões prontas 
+ Resgata e chega no 40 
+ Marco Reta Final: Turbo 24 h e medalha 
+ {aria-label: 110 de 190 XP no nível 39. As missões prontas somam 140 e passam pro nível 40} 
+ {aria-label: Nível 40, marco Reta Final} 40 
+ 110 / 190 XP · faltam 80 +140 passa pro 40 
+ {aria-label: Prontas pra resgatar} 
+ +30 
+ 3 do dia 
+ +80 
+ Meta 3 de 3 
+ +30 
+ Junto 2 de 2 
+ Resgatar tudo +140 
+ Esqueceu? Domingo, 23h59, o app resgata sozinho. 
+[nota: 2. missões abertas. Ajuste da tela: a meta da semana]
+ Missões abertas {aria-label: Sua meta é treinar 3 dias por semana. Mudar a meta (vale a partir da próxima segunda)} {href: CConfig.dc.html} Meta: 3 dias · Mudar 
+ {aria-label: Missões abertas} 
+ Treine com alguém hoje +10 Do dia · 0/1 · a corrida das 6h15 conta 
+ Experimente outra modalidade +20 Da semana, rotativa · 0/1 · natação ou aula 
+ Vá a 1 encontro TB3 +150 Mega 2 · 0/1 · domingo, 7h, com Roger e Ana 
+ Experimente uma modalidade nova +150 Mega 4 · 0/1 · a mesma aula fecha as duas 
+[nota: 3. desafios do grupo: tudo do BDesafios]
+ Desafios · 2 ativos 
+ {aria-label: Ver os 5 desafios concluídos} {href: CDesafios.dc.html#aba-concluidos} 5 concluídos 
+ {aria-label: Desafio da semana do Trio das 6h} 
+ {alt: Três pessoas correndo juntas ao amanhecer} {src: /fotos/hero.jpg} 
+ Até domingo 
+ Desafio da semana 
+ 4 treinos na semana 
+ Trio das 6h · cada um faz 4 · vale sozinho 
+ 3 /4 
+ {aria-label: Segunda: treino em grupo} seg 
+ {aria-label: Quarta: treino sozinho} qua 
+ {aria-label: Quinta: treino em grupo} qui 
+ {aria-label: Hoje, sábado: o 4º treino pode ser a corrida das 6h15} hoje? 
+ Fechou o 4º? +80 XP pra cada um e a chama do Trio vira 5 semanas , recorde. 
+ Corrida das 6h15 {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} vão também 
+ {aria-label: Você confirmou a corrida das 6h15 de hoje} Confirmado {aria-label: Mudar presença na corrida das 6h15} {href: CAgenda.dc.html} Mudar 
+ {aria-label: Desafio de quilômetros somados do Trio em novembro} 
+ Km de novembro · Trio até segunda 
+ 112 
+ / 120 km 
+ Faltam 8 km : a corrida de hoje fecha 
+ {aria-label: Quem somou: você 41,8 km, Roger 48 km, Ana 22,2 km. Faltam 8 km} 
+ {src: /fotos/av4.jpg} 41,8 você 
+ {src: /fotos/av8.jpg} 48 Roger 
+ {src: /fotos/ana.jpg} 22,2 Ana 
+ Criar 
+ {aria-label: Criar um desafio pro grupo} 
+ {href: CDesafios.dc.html#criar} Treinos na semana 
+ {href: CDesafios.dc.html#criar} Minutos somados 
+ {href: CDesafios.dc.html#criar} Km somados 
+ {href: CDesafios.dc.html#criar} 30 dias sem faltar 
+[nota: 4. quanto vale cada coisa: tabela, XP em dobro, limites, validação, nível, sem pay-to-win]
+ Quanto vale cada coisa {href: CJogo.dc.html} Modo de jogo 
+ {aria-label: Quanto vale cada coisa em XP e as regras} 
+ +100 
+ treino validado · 1 por dia, 6 por semana Caminhada 25 min e corrida 15 min, com 2 km · academia 30 e natação 20 min na lista TB3 
+ +50 treinar junto 
+ +10 "Eu vou" 
+ +40 semana fechada 
+ +80 desafio semanal 
+ +100 encontro TB3 
+ +60 convite que treina 
+ +30 treino surpresa foto até 23h59 
+ +60 treino em casa 1 por semana 
+ +15 receita feita 
+ +10 quiz da dica 
+ XP em dobro: 12 e 13 dez · treino e junto 
+ Teto de 350 XP por dia. Encontro, desafio, semana fechada e missões ficam fora. 
+ Uns 200 XP por nível do passe. 190 do 11 ao 40, 230 do 41 ao 50; 1 e 2 vêm de presente. 
+ XP igual pra todos. O Premium não ganha XP, turbo, escudo nem missão a mais. 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

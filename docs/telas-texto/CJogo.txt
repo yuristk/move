@@ -1,0 +1,94 @@
+[nota: topo com foto: texto branco sobre a foto escurecida; a foto some no fundo do tema (vale pra todos os temas)]
+ {src: /fotos/selfie.jpg} 
+ {aria-label: Voltar pro Personalizar} {href: CPersonalizar.dc.html} 
+ Modo de jogo 
+ {alt: Foto do Yuri} {src: /fotos/av4.jpg} 
+ Quanto de jogo, Yuri? 
+ Você escolhe o que aparece. Vale na hora. 
+[nota: os três modos: cada um com a prévia do Início (no tema que estiver em uso) e a lista do que aparece]
+ {aria-label: Modo de jogo} 
+[nota: Zen]
+ {aria-label: Zen: só treino e grupo} 
+ {src: /fotos/av4.jpg} 
+ {src: /fotos/ana.jpg} 
+ Zen 
+ Só treino e grupo 
+ Treinos, grupo, desafio e dicas 
+ XP conta por trás, sem aparecer 
+ Prazo dos prêmios físicos congelado 
+ Prêmio guardado? Um aviso só 
+[nota: Leve]
+ {aria-label: Leve: sequência e figurinhas} 
+ {src: /fotos/av4.jpg} 
+ {src: /fotos/hero.jpg} 
+ Leve 
+ Sequência e figurinhas 
+ Sequência do grupo e figurinhas 
+ Do passe, só os prêmios de verdade 
+ Fala em treinos: “faltam uns 3 treinos pra pulseira” 
+ Sem número de XP, nível ou pódio 
+[nota: Completo (padrão, em uso)]
+ {aria-label: Completo, o padrão: XP, passe e pódio de presença. Em uso} 
+ {src: /fotos/av4.jpg} 
+ {src: /fotos/hero.jpg} 
+ {src: /fotos/ana.jpg} 
+ {src: /fotos/av8.jpg} 
+ {src: /fotos/av4.jpg} 
+ Completo Padrão 
+ Em uso 
+ XP e passe: nível 39 de 50 
+ Missões e a trilha inteira 
+ Pódio de presença do mês 
+ Corrida de hoje vale +270 XP 
+[nota: camada de jogo: trocar não apaga nada (o que fica guardado em qualquer modo)]
+ {aria-label: Trocar de modo não apaga nada} 
+ {aria-label: Passe nível 39} 39 
+ Trocar não apaga nada 
+ 6.620 XP · passe no 39 · álbum 12/16 · sequência de 4 semanas : tudo guardado 
+[nota: pódio de presença: aparecer ou não (só no Completo)]
+ Pódio de presença Só no Completo 
+ {aria-label: Pódio de presença} 
+ {aria-label: Quem mais apareceu em novembro: Roger 13 treinos, Ana 12, você 11} 
+ {src: /fotos/ana.jpg} 2º 
+ 12 Ana 
+ {src: /fotos/av8.jpg} 1º 
+ 13 Roger 
+ {src: /fotos/av4.jpg} 3º 
+ 11 Você 
+ Só presença conta 
+ Treinos de novembro. Nunca ritmo, km ou peso. 
+ Aparecer no pódio Fora dele, tudo conta igual 
+ {aria-label: Aparecer no pódio de presença do grupo} 
+[nota: passe: grátis em cima, régua no meio, Premium embaixo; e a opção de esconder as prévias Premium]
+ Passe da temporada {href: CPasse.dc.html} Ver passe 
+ {aria-label: Passe da temporada e prévias Premium} 
+ Nível 39 de 50 · Temporada 1 faltam 80 XP pro 40 
+ {aria-label: Trecho da trilha, níveis 37 a 41. Grátis em cima: 37, título Motor da Largada, ganho; 38, figurinha Ninguém Fica pra Trás, 12 de 16, ganha; 39, adesivos, ganhos, você está aqui; 40, marco Reta Final, Turbo 24 h e medalha, faltam 80 XP; 41, figurinha Sol de Dezembro. Premium embaixo: 38, figurinha Ouro Japeri, alcançado, disponível no Premium; 40, tema Noite Dourada, Premium} 
+ Grátis 
+ 12 
+ 13 
+ 37 
+ 38 
+ {src: /fotos/av4.jpg} 
+ 40 
+ 41 
+ Premium 
+ 8 
+ {src: /fotos/noite.jpg} Aa 
+ No 38: alcançado · disponível no Premium. O XP é igual pra todo mundo. 
+ Ocultar prévias Premium A faixa de baixo do Passe some 
+ {aria-label: Ocultar prévias Premium no passe} 
+[nota: sons e vibração das conquistas (o Yuri desligou o som: a linha leva o selo Personalizado)]
+ Sons e vibração 1 de 2 ligado 
+ {aria-label: Sons e vibração das conquistas} 
+ Som de conquista Personalizado 
+ {aria-label: Ouvir o som de conquista} Ouvir 
+ {aria-label: Som de conquista} 
+ Vibração de conquista Leve, e nunca durante o treino 
+ {aria-label: Vibração de conquista} 
+[nota: mais sobre o jogo; o resto dos ajustes (quem vê, localização, avisos, dados) mora no CConfig]
+ {href: CMissoes.dc.html} Como o XP é contado 
+ {href: CConfig.dc.html} Privacidade e avisos 
+[nota: voltar ao padrão]
+ Voltar ao padrão 
+ Completo, com som e vibração. Treinos e XP não mudam.

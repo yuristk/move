@@ -1,0 +1,52 @@
+[nota: topo: foto da academia escurecida, sempre escura em qualquer tema (texto branco por cima)]
+ {aria-label: Tempo de treino} 
+ {alt: Academia com gente virando pneu ao fundo} {src: /fotos/academia.jpg} 
+ {aria-label: Minimizar, o treino continua rodando} {href: CPainel.dc.html} 
+ Academia ao vivo 
+ Trio das 6h 
+[nota: cronômetro no estilo que o Yuri escolheu (circular), com os campos dele dos lados]
+ Começou 
+ 18h32 
+ {aria-label: Tempo de treino: 42 minutos e 18 segundos, de um treino de 50 minutos} 
+ 42 : 18 
+ Tempo de treino 
+ de 50 min 
+ Faltam 
+ 7:42 
+[nota: ajuste solto: estilo do cronômetro (aplica na hora) e atalho pros campos]
+ {aria-label: Estilo do cronômetro} 
+ Circular 
+ Grande 
+ {href: CTelaTreino.dc.html} Editar campos 
+[nota: meio: rola sozinho se o texto estiver grande; Pausar e Encerrar ficam sempre à vista]
+[nota: combo de presença (modo Completo): quem está aqui e o XP rolando (+150 garantidos: +100 treino, +50 junto)]
+ {aria-label: Combo de presença} 
+ Combo de presença 
+ 2 de 3 do Trio aqui 
+ {aria-label: 150 XP rolando neste treino, garantidos: 100 do treino e 50 por treinar junto} 
+ +150 XP 
+ rolando 
+ +100 treino 
+ +50 junto 
+ garantidos 
+[nota: a corrente do combo: Você e Ana ligados; o Roger tracejado]
+ {alt: Você, Yuri} {src: /fotos/av4.jpg} 
+ Você 
+ Pernas · 42 min 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Ana 
+ Pernas · 42 min 
+[nota: a reação que a Ana mandou agora]
+ {aria-label: Ana mandou Boa! pra você agora} Boa, Yuri! 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger 
+ não veio hoje 
+ Manda um toque pro Roger : ele vê que vocês tão aqui. 
+ {aria-label: Chamar o Roger pro treino} Chamar 
+[nota: reações rápidas pro trio]
+ {aria-label: Reações rápidas pro trio} 
+ {aria-label: Mandar Boa! pro trio} Boa! 
+ {aria-label: Mandar Falta pouco pro trio} Falta pouco 
+ {aria-label: Tirar foto pro cartão do treino} Tirar foto 
+ {aria-label: Pausar o treino} 
+ {href: CResumoTreino.dc.html} Encerrar treino

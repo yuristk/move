@@ -1,0 +1,37 @@
+{
+  "name": "tb3-move-junto",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint",
+    "gen:sql": "tsx scripts/gen-sql.ts",
+    "check:economy": "tsx scripts/check-economy.ts",
+    "gen:passe": "node scripts/gen-passe.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.58.0",
+    "html-to-image": "^1.11.13",
+    "immer": "^10.1.3",
+    "jsqr": "^1.4.0",
+    "leaflet": "^1.9.4",
+    "next": "15.5.4",
+    "qrcode": "^1.5.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.4",
+    "tsx": "^4.20.6",
+    "typescript": "^5"
+  }
+}

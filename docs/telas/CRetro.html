@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Retrospectiva de novembro</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 844px; padding-top: 40px; gap: calc(var(--c-gap) - 2px)">
+
+  <!-- brilho do tema atrás do pôster (some nos temas sem brilho) -->
+  <span aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: radial-gradient(220px 260px at 50% 40%, color-mix(in srgb, var(--c-grp) calc(20% * var(--c-glow)), transparent) 0%, transparent 100%), radial-gradient(170px 120px at 78% 72%, color-mix(in srgb, var(--c-fire) calc(16% * var(--c-glow)), transparent) 0%, transparent 100%)"></span>
+
+  <!-- barras do story: 5 vistos (treinos, dupla, horário, sequência, figurinhas), o resumo tocando -->
+  <div role="img" aria-label="Story 6 de 6: o resumo do seu novembro" style="position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px">
+    <i style="display: block; height: 4px; border-radius: 2px; background: var(--c-text)"></i>
+    <i style="display: block; height: 4px; border-radius: 2px; background: var(--c-text)"></i>
+    <i style="display: block; height: 4px; border-radius: 2px; background: var(--c-text)"></i>
+    <i style="display: block; height: 4px; border-radius: 2px; background: var(--c-text)"></i>
+    <i style="display: block; height: 4px; border-radius: 2px; background: var(--c-text)"></i>
+    <i style="display: block; height: 4px; border-radius: 2px; background: linear-gradient(90deg, var(--c-text) 0 58%, color-mix(in srgb, var(--c-text) 26%, transparent) 58% 100%)"></i>
+  </div>
+
+  <!-- cabeçalho do story: quem, o quê e fechar -->
+  <div class="c-row" style="position: relative; gap: 10px; margin-top: -2px">
+    <img class="c-av me" src="/fotos/av4.jpg" alt="Foto do Yuri">
+    <div class="c-col c-f1" style="gap: 1px">
+      <h1 class="c-bb" style="font-size: calc(15px * var(--c-fs)); line-height: 1.25">Retrospectiva de novembro</h1>
+      <span class="c-xs c-mute">Até dom, 29 nov · com o encontro TB3</span>
+    </div>
+    <a class="c-icobtn sm" href="CPainel.dc.html" aria-label="Fechar a retrospectiva e voltar pro Início" style="background: transparent"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+  </div>
+
+  <!-- o pôster do mês: é o story que sai quando posta (menos o nível do passe) -->
+  <div style="position: relative">
+    <article class="c-card hi ph" role="img" aria-label="Pôster do novembro do Yuri: 12 treinos, 10 em grupo e 2 sozinho, 46,8 km e 1 encontro TB3. Dupla do mês: Ana, 8 treinos juntos. Horário favorito: 6h15, o horário do Trio. Sequência do Trio das 6h: 5 semanas seguidas, a maior da temporada. 4 figurinhas novas no mês: Ladeira Vencida, Praça Cheia, Ninguém Fica pra Trás e Sol de Dezembro; álbum 13 de 16. Subiu de patente no encontro TB3 de domingo: Brilho do Calçadão. Temporada 1 Largada: nível 42 de 50.">
+
+      <!-- foto do Trio ao amanhecer + o número grande do mês -->
+      <div class="c-photo" aria-hidden="true" style="height: 156px; border: 0; border-radius: 0">
+        <img src="/fotos/hero.jpg" alt="" style="object-position: 50% 28%">
+        <div class="c-row c-sb" style="position: absolute; top: 10px; left: 12px; right: 12px">
+          <span class="c-tag ov">Seu novembro</span>
+          <span class="c-row" style="gap: 5px; color: #FFFFFF">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 48 48" fill="none"><path d="M8 40C16 37 19 30 24.5 24S33 14 41 9" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".35"></path><circle cx="12" cy="34" r="6" style="fill: var(--c-grp2)"></circle><circle cx="24.5" cy="24" r="6" style="fill: var(--c-acc2)"></circle><circle cx="37" cy="13.5" r="6.5" fill="#FFFFFF"></circle></svg>
+            <span class="c-d" style="font-size: calc(13px * var(--c-dz)); font-style: italic; letter-spacing: calc(1.3px * var(--c-dz)); white-space: nowrap">TB3 MOVE JUNTO</span>
+          </span>
+        </div>
+        <div class="c-col" style="position: absolute; left: 14px; right: 14px; bottom: 10px; gap: 2px; color: #FFFFFF">
+          <span class="c-xs c-bb" style="letter-spacing: .4px">O novembro do Yuri</span>
+          <div class="c-row" style="gap: 10px; align-items: flex-end">
+            <span class="c-num" style="font-size: calc(76px * var(--c-dz) * var(--c-fs)); line-height: .86; text-shadow: 0 0 calc(28px * var(--c-glow)) color-mix(in srgb, var(--c-grp) 50%, transparent)">12</span>
+            <span class="c-col" style="gap: 3px; padding-bottom: 2px">
+              <span class="c-d c-h2" style="line-height: 1">treinos</span>
+              <span class="c-sm c-b" style="line-height: 1.2">46,8 km · 1 encontro TB3</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="c-col" aria-hidden="true" style="gap: 10px; padding: 10px 12px 12px">
+
+        <!-- os 12 treinos do mês em ordem: grupo e sozinho com as cores do tema -->
+        <div class="c-col" style="gap: 6px">
+          <div class="c-steps" style="gap: 3px"><i class="s"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="s"></i><i></i><i></i></div>
+          <div class="c-legend"><span><i class="c-dot"></i>10 em grupo</span><span><i class="c-dot s"></i>2 sozinho</span></div>
+        </div>
+
+        <!-- quadros do mês: rótulo, dado, legenda -->
+        <div class="c-g2" style="gap: 8px">
+          <div class="c-col" style="gap: 5px; padding: 8px 10px; border-radius: var(--c-r2); background: var(--c-grp-soft)">
+            <span class="c-xs c-b c-tg">Dupla do mês</span>
+            <div class="c-row" style="gap: 8px; min-height: 34px">
+              <img class="c-av g" src="/fotos/ana.jpg" alt="" style="width: 34px; height: 34px">
+              <span class="c-d c-h3">Ana</span>
+            </div>
+            <span class="c-xs">8 treinos juntos</span>
+          </div>
+          <div class="c-col" style="gap: 5px; padding: 8px 10px; border-radius: var(--c-r2); background: var(--c-card2)">
+            <span class="c-xs c-b c-mute">Horário favorito</span>
+            <div class="c-row" style="min-height: 34px"><span class="c-num" style="font-size: calc(32px * var(--c-dz) * var(--c-fs))">6h15</span></div>
+            <span class="c-xs">o horário do Trio</span>
+          </div>
+          <div class="c-col" style="gap: 5px; padding: 8px 10px; border-radius: var(--c-r2); background: var(--c-fire-soft)">
+            <span class="c-xs c-b c-tf">Sequência do Trio</span>
+            <div class="c-row" style="gap: 6px; min-height: 34px; align-items: flex-end">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="fill: var(--c-fire); margin-bottom: 3px"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg>
+              <span class="c-num c-tf" style="font-size: calc(36px * var(--c-dz) * var(--c-fs))">5</span>
+              <span class="c-sm c-b" style="padding-bottom: 2px">semanas</span>
+            </div>
+            <span class="c-xs">a maior da temporada</span>
+          </div>
+          <div class="c-col" style="gap: 5px; padding: 8px 10px; border-radius: var(--c-r2); background: var(--c-card2)">
+            <span class="c-xs c-b c-mute">Figurinhas do mês</span>
+            <div class="c-row" style="gap: 0; min-height: 34px; padding-left: 2px">
+              <span class="c-fig flat" style="width: 32px; height: 32px; border-width: 2.5px; border-radius: 10px; padding: 0; transform: rotate(calc(-8deg * var(--c-tilt)))"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18l6-6 4 4 8-8"></path><path d="M15 8h6v6"></path></svg></span>
+              <span class="c-fig g flat" style="width: 32px; height: 32px; border-width: 2.5px; border-radius: 10px; padding: 0; margin-left: -7px; transform: rotate(calc(5deg * var(--c-tilt)))"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M17 14.5c2.2.2 3.6 1.7 4 4.5"></path></svg></span>
+              <span class="c-fig g flat" style="width: 32px; height: 32px; border-width: 2.5px; border-radius: 10px; padding: 0; margin-left: -7px; transform: rotate(calc(-4deg * var(--c-tilt)))"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="2.6"></circle><circle cx="16" cy="7" r="2.6"></circle><path d="M3 19c.4-3 2.4-5 5-5 1.6 0 3 .8 4 2 1-1.2 2.4-2 4-2 2.6 0 4.6 2 5 5"></path></svg></span>
+              <span class="c-fig flat" style="width: 32px; height: 32px; border-width: 2.5px; border-radius: 10px; padding: 0; margin-left: -7px; transform: rotate(calc(9deg * var(--c-tilt)))"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg></span>
+            </div>
+            <span class="c-xs"><b>+4</b> · álbum 13/16</span>
+          </div>
+        </div>
+
+        <!-- patente nova (só o nome) e onde está no passe da temporada -->
+        <div class="c-row" style="gap: 12px; padding: 10px 12px; border-radius: var(--c-r2); background: var(--c-acc-soft); box-shadow: inset 0 0 0 1px var(--c-acc-line)">
+          <span style="width: 44px; height: 44px; flex: none; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, var(--c-acc2), var(--c-acc3)); color: var(--c-acc-ink); box-shadow: var(--c-bevel)"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3v6c0 4.6-3.2 8.3-7.5 10-4.3-1.7-7.5-5.4-7.5-10v-6z"></path><path d="M8.5 9.5l3.5 2.2 3.5-2.2M8.5 13.5l3.5 2.2 3.5-2.2"></path></svg></span>
+          <div class="c-col c-f1" style="gap: 2px">
+            <span class="c-lbl" style="color: var(--c-acc-t)">Subiu de patente</span>
+            <span class="c-d c-h2">Brilho do Calçadão</span>
+            <span class="c-xs">veio no encontro TB3 de domingo</span>
+          </div>
+        </div>
+        <div class="c-row" style="gap: 10px; margin-top: -2px">
+          <div class="c-lvl sm" style="--s: 32px"><b>42</b></div>
+          <span class="c-sm c-f1"><b>Temporada 1 · Largada</b><span class="c-mute"> · nível 42 de 50</span></span>
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--c-mute)"><path d="M3 3l18 18"></path><path d="M10.6 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a17.6 17.6 0 0 1-3.2 4.2M6.6 6.6C3.9 8.3 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"></path><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg>
+        </div>
+      </div>
+    </article>
+    <!-- toque na esquerda volta pro story anterior -->
+    <button type="button" aria-label="Voltar pro story anterior: figurinhas do mês" style="position: absolute; left: 0; top: 0; bottom: 0; width: 26%; border: 0; padding: 0; background: transparent; cursor: pointer"></button>
+  </div>
+
+  <!-- compartilhar: a única ação cheia -->
+  <div class="c-col c-mta" style="gap: 10px">
+    <button type="button" class="c-btn"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-dasharray="4 2.5"></circle><path d="M12 8.5v7M8.5 12h7"></path></svg>Postar nos stories</button>
+    <div class="c-g2">
+      <a class="c-btn sec sm" href="CGrupo.dc.html" style="padding: 0 10px; gap: 8px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path></svg>Mandar no Trio</a>
+      <button type="button" class="c-btn sec sm" style="padding: 0 10px; gap: 8px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"></path></svg>Salvar imagem</button>
+    </div>
+    <div class="c-row c-sb" style="gap: 8px; margin: -8px 0 -14px">
+      <p class="c-row c-f1 c-xs c-mute" style="gap: 6px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"></path><path d="M10.6 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a17.6 17.6 0 0 1-3.2 4.2M6.6 6.6C3.9 8.3 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"></path><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg>O nível do passe não sai no story</p>
+      <a class="c-lk" href="CCartaoEditor.dc.html">Trocar modelo</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

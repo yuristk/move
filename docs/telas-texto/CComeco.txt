@@ -1,0 +1,87 @@
+[nota: o Início de quem começa do zero: modo de jogo Leve (sequência, figurinhas e passe sem XP), widgets padrão do começo.
+ Cena sem data: a 1ª semana de quem acabou de chegar, na Largada da T1 (6 primeiros treinos validados com XP de treino e de junto em dobro).
+ Caminhada só conta como treino com 25 min ou mais e 2 km ou mais (RECOMPENSAS, validação por modalidade): por isso o plano é de 25 min.
+ Depois da caminhada de segunda: conta nova +50 e treino 100 x 2 = 250 XP (escondido no Leve) = nível 4 do passe: Fundador T1 (1/16), moldura Largada, adesivos e Bora Junto (2/16).]
+[nota: cabeçalho: perfil, rotina de 8 semanas (→ Rotinas), personalizar (paleta) e avisos]
+ {aria-label: Seu perfil} {href: CPerfil.dc.html} {alt: Foto do Yuri} {src: /fotos/av4.jpg} 
+ {aria-label: Sua rotina de caminhada: semana 1 de 8. Ver a rotina} {href: CRotinas.dc.html} 
+ Fala, Yuri · começando do zero 
+ Semana 1 de 8 
+ {aria-label: Personalizar o app: tema, cores e o que aparece no Início} {href: CPersonalizar.dc.html} 
+ {aria-label: Avisos, 1 novo} {href: CNotificacoes.dc.html} 
+ 1 
+ Um passo de cada vez. 
+[nota: 1. Seu plano da semana (grande, com foto): as 3 caminhadas de 25 min, a chama ainda apagada e a próxima figurinha do álbum da T1]
+ {aria-label: Seu plano desta semana} 
+ {alt: Duas pessoas caminhando num parque} {src: /fotos/caminhada.jpg} 
+ Seu plano desta semana 
+ 1 de 3 
+ 25 
+ minutos de caminhada no seu ritmo, 3 vezes na semana 
+ {aria-label: As 3 caminhadas da semana} 
+ Segunda 
+ feita · sozinho 
+ 2 
+ 2ª caminhada 
+ até domingo 
+ 3 
+ 3ª caminhada 
+ até domingo 
+ Uma feita na segunda. Faltam duas até domingo. Não precisa correr. 
+[nota: modo Leve: a chama ainda apagada e a figurinha quase ganha (sem XP na tela). As figurinhas são só as 16 do álbum da T1, na trilha grátis do passe.
+ Pé na Praça é a do nível 7 (550 XP): sozinho, chega na 3ª caminhada (250 + 200 + 200); com o Roger, já na 2ª (250 + 200 + 100 + 10 do "Eu vou")]
+ {aria-label: Figurinha Pé na Praça, 3 de 16 do álbum, ainda não ganha: chega até a 3ª caminhada} 
+ Fecha as 3 e a chama acende 
+ Até lá vem a figurinha Pé na Praça · álbum 3/16 
+[nota: 2. Treinar junto (grande): chamar alguém é o caminho principal; sozinho também vale]
+ {aria-label: Treinar junto} 
+ {src: /fotos/av6.jpg} {src: /fotos/av10.jpg} {src: /fotos/av2.jpg} 
+ Jú, Lucas e Bia também tão no app 
+ {href: CSala.dc.html} Chamar alguém e caminhar 
+ {href: CEntrar.dc.html} Entrar com QR 
+ {href: CSala.dc.html} Caminhar sozinho 
+[nota: modo de jogo indicado: Leve. A dica do Completo é uma linha só. Valor da RECOMPENSAS: treino 100 + junto 50, em dobro na Largada (6 primeiros treinos validados de quem é novo) = +300. Sem o +10 do "Eu vou", que é só de treino marcado do grupo]
+ Modo Leve · no Completo, valia +300 XP {href: CJogo.dc.html} Ver modos 
+[nota: 3. Próximo treino (grande, o cartão em destaque): o convite do Roger, "Eu vou" e "Outro dia" neutros]
+ {aria-label: Convite do Roger pra caminhar} 
+ Convite pra caminhar novo 
+ {alt: Roger, nutricionista} {src: /fotos/av8.jpg} {alt: Você} {src: /fotos/av4.jpg} 
+ Roger te chamou pra caminhar Ele vai no seu ritmo. Conta como sua 2ª caminhada. 
+ Quinta, 19h 
+ Na praça 
+ 25 min 
+ Eu vou 
+ Outro dia 
+[nota: Leve: o prêmio é figurinha do álbum da T1, em texto, sem XP. Indo junto (Largada), a Pé na Praça (nível 7) já vem nesta 2ª caminhada]
+ Indo junto, a Pé na Praça já vem nessa 
+[nota: 4. Dica do dia (grande): cartão invertido, a primeira dica da Ana]
+ {aria-label: Primeira dica da Ana} 
+ {alt: Ana, nutricionista} {src: /fotos/ana.jpg} 
+ Primeira dica · Ana Sem mudar tudo de uma vez 
+ Esta semana, só uma troca: água no lugar do refrigerante no almoço. 
+ {aria-label: Trocar refrigerante por água} 
+ Refrigerante 
+ Água 
+ Orientação geral, não substitui consulta. 
+ {href: CDicas.dc.html} Mais dicas 
+[nota: 5 e 6. Sua semana em minutos e o Passe (pequenos, lado a lado). Leve: passe só com os marcos físicos e de serviço, sem XP ("faltam uns N treinos pra pulseira").
+ T1 "Largada" (5 out a 27 dez): níveis 1 e 2 de presente; com a caminhada de segunda, nível 4 (4 prêmios grátis já ganhos, 2 deles de boas-vindas).
+ Próximo prêmio de verdade da trilha grátis: pulseira TB3 preta, nível 15 (1.950 XP) + 6 treinos validados fora de casa; 1 feito (barra 1/6 = 17%), faltam uns 5.
+ Retirada no encontro TB3 (Roger e Ana anfitriões) ou em ponto parceiro, com documento com foto. Nada de Premium no Início.]
+ {aria-label: Sua semana: 25 de 75 minutos em movimento. Faltam 50 pra fechar. Ver evolução} {href: CEvolucao.dc.html} 
+ Sua semana 
+ 25 min 
+ Faltam 50 de 75 cada uma soma 25 
+ {aria-label: Passe da Temporada Largada, trilha grátis: 4 prêmios já são seus, 2 deles de boas-vindas. Próximo prêmio de verdade: pulseira TB3 preta, faltam uns 5 treinos. Retira no encontro TB3 ou num ponto parceiro, com documento com foto. Ver passe} {href: CPasse.dc.html} 
+ Passe · Largada 
+ Pulseira TB3 faltam uns 5 treinos 
+ 4 prêmios já são seus 
+[nota: atalho de personalização: o mesmo editor do Início]
+ {href: CEditarPainel.dc.html} Personalizar meu início 
+ Muda a ordem e o que aparece. Dá pra desfazer. 
+ {aria-label: Navegação principal} 
+ {href: CComeco.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

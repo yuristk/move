@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Editar Início</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 1779px">
+
+  <!-- barra de edição: Cancelar · título · Salvar (o único botão cheio da dobra) -->
+  <div class="c-editbar">
+    <div class="c-row c-sb" style="gap: 12px">
+      <a class="c-cancel" href="CPainel.dc.html">Cancelar</a>
+      <h1 class="c-d c-h2" style="flex: 1; text-align: center">Editar Início</h1>
+      <a class="c-btn sm" href="CPainel.dc.html" style="padding: 0 18px">Salvar</a>
+    </div>
+    <div class="c-seg" role="tablist" aria-label="Modo da tela">
+      <button type="button" class="on" role="tab" aria-selected="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.5-1.5L19 8a2.1 2.1 0 0 0-3-3L5.5 15.5z"></path></svg>Editar</button>
+      <button type="button" role="tab" aria-selected="false"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>Ver como fica</button>
+    </div>
+  </div>
+
+  <!-- um caminho só pra desfazer: o contador. Sem aviso flutuante no modo edição -->
+  <div class="c-row c-sb" style="margin-top: 2px">
+    <button type="button" class="c-undo" aria-label="Desfazer a última mudança. 2 mudanças até agora"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"></path><path d="M4 9h11a5 5 0 0 1 0 10h-3"></path></svg>Desfazer<b>2</b></button>
+    <button type="button" class="c-lk" style="color: var(--c-text); gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path><path d="M3 3v5h5"></path></svg>Voltar ao padrão</button>
+  </div>
+  <p class="c-row c-sm c-mute" style="margin-top: -6px; gap: 8px; align-items: flex-start"><span class="c-custom dot" role="img" aria-label="Marca de mudança" style="margin-top: 4px"></span>Segure a alça e arraste. O olho esconde sem apagar. A bolinha marca o que você mudou agora.</p>
+
+  <!-- 1º Sequência · grande -->
+  <section class="c-card c-w edit" aria-label="Sequência: 1º, grande, aparece no Início">
+      <div class="c-wbar">
+        <button type="button" class="c-grip" aria-label="Mover Sequência. Arraste ou use as setas"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"></circle><circle cx="15" cy="6" r="1.7"></circle><circle cx="9" cy="12" r="1.7"></circle><circle cx="15" cy="12" r="1.7"></circle><circle cx="9" cy="18" r="1.7"></circle><circle cx="15" cy="18" r="1.7"></circle></svg></button>
+        <b>Sequência<small>1º · foto e os 7 dias</small></b>
+        <div class="c-size" role="radiogroup" aria-label="Tamanho: Sequência"><button type="button" role="radio" aria-checked="false" aria-label="Pequeno, meia largura"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="8" height="12" rx="2" fill="currentColor" stroke="none"></rect><rect x="13.5" y="6.5" width="7" height="11" rx="2" stroke-dasharray="2.2 2"></rect></svg></button><button type="button" role="radio" aria-checked="true" aria-label="Grande, largura toda" class="on"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="currentColor"></rect></svg></button></div>
+        <button type="button" class="c-eye" aria-pressed="true" aria-label="Sequência aparece no Início. Toque pra esconder"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+      </div>
+    <div class="c-wprev" aria-hidden="true">
+      <div class="c-photo" style="height: 76px; border-radius: 12px; --c-photo-ov: linear-gradient(90deg, rgba(5,13,18,.86) 0%, rgba(5,13,18,.7) 55%, rgba(5,13,18,.35) 100%)">
+        <img src="/fotos/hero.jpg" alt="" style="object-position: center 30%">
+        <div class="c-row" style="position: absolute; left: 12px; right: 12px; top: 0; bottom: 0; gap: 10px">
+          <span class="c-num" style="font-size: calc(46px * var(--c-dz)); color: var(--c-fire)">4</span>
+          <span class="c-col"><span class="c-d c-h3" style="color: #FFFFFF">semanas seguidas</span><span class="c-xs" style="color: #FFFFFF">3 de 4 nesta semana</span></span>
+        </div>
+      </div>
+      <div class="c-g7" style="gap: 2px"><div class="c-dayck g" style="width: 26px; height: 26px"></div><div class="c-dayck" style="width: 26px; height: 26px"></div><div class="c-dayck s" style="width: 26px; height: 26px"></div><div class="c-dayck g" style="width: 26px; height: 26px"></div><div class="c-dayck" style="width: 26px; height: 26px"></div><div class="c-dayck hj" style="width: 26px; height: 26px"></div><div class="c-dayck fut" style="width: 26px; height: 26px"></div></div>
+    </div>
+  </section>
+
+  <!-- 2º Treinar junto · grande -->
+  <section class="c-card c-w edit" aria-label="Treinar junto: 2º, grande, aparece no Início">
+      <div class="c-wbar">
+        <button type="button" class="c-grip" aria-label="Mover Treinar junto. Arraste ou use as setas"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"></circle><circle cx="15" cy="6" r="1.7"></circle><circle cx="9" cy="12" r="1.7"></circle><circle cx="15" cy="12" r="1.7"></circle><circle cx="9" cy="18" r="1.7"></circle><circle cx="15" cy="18" r="1.7"></circle></svg></button>
+        <b>Treinar junto<small>2º · treino e atalhos</small></b>
+        <div class="c-size" role="radiogroup" aria-label="Tamanho: Treinar junto"><button type="button" role="radio" aria-checked="false" aria-label="Pequeno, meia largura"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="8" height="12" rx="2" fill="currentColor" stroke="none"></rect><rect x="13.5" y="6.5" width="7" height="11" rx="2" stroke-dasharray="2.2 2"></rect></svg></button><button type="button" role="radio" aria-checked="true" aria-label="Grande, largura toda" class="on"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="currentColor"></rect></svg></button></div>
+        <button type="button" class="c-eye" aria-pressed="true" aria-label="Treinar junto aparece no Início. Toque pra esconder"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+      </div>
+    <div class="c-wprev" aria-hidden="true">
+      <div class="c-row c-sb"><span class="c-d c-h3">Corrida das 6h15</span><span class="c-tag g">em 25 min</span></div>
+      <div class="c-btn sm">Entrar na corrida</div>
+      <div class="c-g2" style="gap: 8px"><div class="c-btn sec sm in" style="height: 38px; font-size: calc(13px * var(--c-fs))">Entrar com QR</div><div class="c-btn sec sm in" style="height: 38px; font-size: calc(13px * var(--c-fs))">Treinar sozinho</div></div>
+    </div>
+  </section>
+
+  <!-- arrastando: a Dica do dia sobe pro 3º. O cartão sobe 12px e vai pra direita, o espaço de soltar aparece inteiro -->
+  <div style="position: relative; height: 168px; flex: none">
+    <div class="c-slot" style="position: absolute; inset: 0; align-items: flex-end; padding-bottom: 14px">
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg>Solte aqui pra virar o 3º
+    </div>
+    <section class="c-card c-w edit lift" aria-label="Dica do dia: sendo arrastada para a 3ª posição" style="position: absolute; left: 0; right: 6px; top: 0">
+      <div class="c-wbar">
+        <button type="button" class="c-grip" aria-label="Soltando Dica do dia na 3ª posição"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"></circle><circle cx="15" cy="6" r="1.7"></circle><circle cx="9" cy="12" r="1.7"></circle><circle cx="15" cy="12" r="1.7"></circle><circle cx="9" cy="18" r="1.7"></circle><circle cx="15" cy="18" r="1.7"></circle></svg></button>
+        <b>Dica do dia<span class="c-custom dot" role="img" aria-label="mudou agora" style="display: inline-block; vertical-align: 1px; margin-left: 6px"></span><small>Era o 6º · subindo</small></b>
+        <div class="c-size" role="radiogroup" aria-label="Tamanho: Dica do dia"><button type="button" role="radio" aria-checked="false" aria-label="Pequeno, meia largura"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="8" height="12" rx="2" fill="currentColor" stroke="none"></rect><rect x="13.5" y="6.5" width="7" height="11" rx="2" stroke-dasharray="2.2 2"></rect></svg></button><button type="button" role="radio" aria-checked="true" aria-label="Grande, largura toda" class="on"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="currentColor"></rect></svg></button></div>
+        
+      </div>
+      <div class="c-wprev" aria-hidden="true">
+        <div class="c-row" style="gap: 12px; padding: 8px 12px; border-radius: 12px; background: var(--c-inv); color: var(--c-inv-text)">
+          <img class="c-av s" src="/fotos/ana.jpg" alt="" style="border-color: var(--c-inv-line)">
+          <span class="c-col c-f1"><span class="c-b">Antes de correr cedo</span><span class="c-xs" style="color: var(--c-inv-mute)">Ana · orientação geral</span></span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- 4º Passe da temporada · grande (era o 3º): "Passe · Nível 39", 110 de 190 XP, faltam 80 pro 40 e só o PRÓXIMO PRÊMIO GRÁTIS (nada de Premium no Início) -->
+  <section class="c-card c-w edit" aria-label="Passe da temporada: 4º, grande, aparece no Início">
+      <div class="c-wbar">
+        <button type="button" class="c-grip" aria-label="Mover Passe da temporada. Arraste ou use as setas"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"></circle><circle cx="15" cy="6" r="1.7"></circle><circle cx="9" cy="12" r="1.7"></circle><circle cx="15" cy="12" r="1.7"></circle><circle cx="9" cy="18" r="1.7"></circle><circle cx="15" cy="18" r="1.7"></circle></svg></button>
+        <b>Passe<small>4º · nível e prêmio</small></b>
+        <div class="c-size" role="radiogroup" aria-label="Tamanho: Passe da temporada"><button type="button" role="radio" aria-checked="false" aria-label="Pequeno, meia largura"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="8" height="12" rx="2" fill="currentColor" stroke="none"></rect><rect x="13.5" y="6.5" width="7" height="11" rx="2" stroke-dasharray="2.2 2"></rect></svg></button><button type="button" role="radio" aria-checked="true" aria-label="Grande, largura toda" class="on"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="currentColor"></rect></svg></button></div>
+        <button type="button" class="c-eye" aria-pressed="true" aria-label="Passe da temporada aparece no Início. Toque pra esconder"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+      </div>
+    <div class="c-wprev" aria-hidden="true">
+      <div class="c-row" style="gap: 12px"><div class="c-lvl sm" style="--s: 36px"><b>39</b></div><span class="c-col c-f1" style="gap: 6px"><span class="c-row c-sb" style="gap: 8px"><span class="c-b">Passe · Nível 39</span><span class="c-xs c-ta c-b">Faltam 80 pro 40</span></span><span class="c-row" style="gap: 8px"><span class="c-xp c-f1" style="height: 10px"><i style="width: 58%"></i><u></u></span><span class="c-xs c-tn"><b>110</b><span class="c-mute"> / 190 XP</span></span></span></span></div>
+      <div class="c-row" style="gap: 10px; padding-top: 8px; border-top: var(--c-bw) solid var(--c-div)">
+        <span class="c-lico a" style="width: 32px; height: 32px"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"></path><path d="M14 7v2M14 12v1M14 16v1"></path></svg></span>
+        <span class="c-col c-f1" style="gap: 0"><span class="c-sm c-b">Nível 40 ★ Reta Final</span><span class="c-xs c-mute">Grátis: Turbo 24&nbsp;h + medalha</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5º e 6º · pequenos lado a lado: a mesma barra, em duas linhas -->
+  <div class="c-wgrid">
+    <section class="c-card c-w edit sm" aria-label="Desafio: 5º, pequeno, aparece no Início" style="padding: 4px 12px 12px; gap: 8px">
+      <div class="c-wbar sm">
+        <button type="button" class="c-grip" aria-label="Mover Desafio. Arraste ou use as setas"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"></circle><circle cx="15" cy="6" r="1.7"></circle><circle cx="9" cy="12" r="1.7"></circle><circle cx="15" cy="12" r="1.7"></circle><circle cx="9" cy="18" r="1.7"></circle><circle cx="15" cy="18" r="1.7"></circle></svg></button>
+        <b>Desafio<small>5º · pequeno</small></b>
+        <div class="c-size" role="radiogroup" aria-label="Tamanho: Desafio"><button type="button" role="radio" aria-checked="true" aria-label="Pequeno, meia largura" class="on"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="8" height="12" rx="2" fill="currentColor" stroke="none"></rect><rect x="13.5" y="6.5" width="7" height="11" rx="2" stroke-dasharray="2.2 2"></rect></svg></button><button type="button" role="radio" aria-checked="false" aria-label="Grande, largura toda"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="currentColor"></rect></svg></button></div>
+        <button type="button" class="c-eye" aria-pressed="true" aria-label="Desafio aparece no Início. Toque pra esconder"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+      </div>
+      <div class="c-wprev" aria-hidden="true" style="gap: 4px">
+        <div class="c-row" style="gap: 6px; align-items: baseline"><span class="c-num c-tg" style="font-size: calc(30px * var(--c-dz))">3<span style="font-size: .6em; color: var(--c-mute)">/4</span></span><span class="c-xs c-mute">treinos</span></div>
+        <div class="c-steps" style="gap: 3px"><i></i><i class="s"></i><i></i><i class="nx"></i></div>
+      </div>
+    </section>
+
+    <section class="c-card c-w edit sm" aria-label="Próximo treino: 6º, pequeno, aparece no Início" style="padding: 4px 12px 12px; gap: 8px">
+      <div class="c-wbar sm">
+        <button type="button" class="c-grip" aria-label="Mover Próximo treino. Arraste ou use as setas"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"></circle><circle cx="15" cy="6" r="1.7"></circle><circle cx="9" cy="12" r="1.7"></circle><circle cx="15" cy="12" r="1.7"></circle><circle cx="9" cy="18" r="1.7"></circle><circle cx="15" cy="18" r="1.7"></circle></svg></button>
+        <b>Próximo treino<small>6º · pequeno</small></b>
+        <div class="c-size" role="radiogroup" aria-label="Tamanho: Próximo treino"><button type="button" role="radio" aria-checked="true" aria-label="Pequeno, meia largura" class="on"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="8" height="12" rx="2" fill="currentColor" stroke="none"></rect><rect x="13.5" y="6.5" width="7" height="11" rx="2" stroke-dasharray="2.2 2"></rect></svg></button><button type="button" role="radio" aria-checked="false" aria-label="Grande, largura toda"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" fill="currentColor"></rect></svg></button></div>
+        <button type="button" class="c-eye" aria-pressed="true" aria-label="Próximo treino aparece no Início. Toque pra esconder"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+      </div>
+      <div class="c-wprev" aria-hidden="true" style="gap: 4px">
+        <span class="c-tag" style="align-self: flex-start; height: 22px">Academia</span>
+        <span class="c-d c-h3">Terça, 18h30</span>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- escondidos: só a barra, olho riscado e onde o conteúdo continua -->
+  <section class="c-card c-w edit off" aria-label="Atividade do grupo: escondida agora">
+    <div class="c-wbar">
+      <button type="button" class="c-grip" aria-label="Mover Atividade do grupo. Arraste ou use as setas"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"></circle><circle cx="15" cy="6" r="1.7"></circle><circle cx="9" cy="12" r="1.7"></circle><circle cx="15" cy="12" r="1.7"></circle><circle cx="9" cy="18" r="1.7"></circle><circle cx="15" cy="18" r="1.7"></circle></svg></button>
+      <b>Atividade do grupo<span class="c-custom dot" role="img" aria-label="mudou agora" style="display: inline-block; vertical-align: 1px; margin-left: 6px"></span><small>Escondido · o pódio e o feed continuam em Grupos</small></b>
+      <button type="button" class="c-eye off" aria-pressed="false" aria-label="Atividade do grupo está escondida. Toque pra mostrar"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.9 8.4 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg></button>
+    </div>
+  </section>
+  <section class="c-card c-w edit off" aria-label="Sua semana: escondida">
+    <div class="c-wbar">
+      <button type="button" class="c-grip" aria-label="Mover Sua semana. Arraste ou use as setas"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.7"></circle><circle cx="15" cy="6" r="1.7"></circle><circle cx="9" cy="12" r="1.7"></circle><circle cx="15" cy="12" r="1.7"></circle><circle cx="9" cy="18" r="1.7"></circle><circle cx="15" cy="18" r="1.7"></circle></svg></button>
+      <b>Sua semana<small>Escondido · seus números estão em Evolução</small></b>
+      <button type="button" class="c-eye off" aria-pressed="false" aria-label="Sua semana está escondida. Toque pra mostrar"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.2 4.1M6.6 6.6C3.9 8.4 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2"></path></svg></button>
+    </div>
+  </section>
+
+  <!-- galeria de widgets (o Passe da temporada já está no Início, no 4º; aqui entram Água, Missões e Passos) -->
+  <div class="c-sec" style="margin-top: 8px"><h2 class="c-st">Galeria de widgets</h2><span class="c-tag">3 pra adicionar</span></div>
+  <div class="c-gal">
+    <div class="c-gi">
+      <div class="c-gprev" aria-hidden="true" style="flex-direction: row; align-items: flex-end; justify-content: flex-start; gap: 6px"><svg width="18" height="24" viewBox="0 0 18 24" fill="none"><path d="M2 2h14l-1.6 19.2a1 1 0 0 1-1 .8H4.6a1 1 0 0 1-1-.8z" stroke="var(--c-text)" stroke-width="1.8" stroke-linejoin="round"></path><path d="M3.2 9h11.6l-1.1 12H4.3z" fill="var(--c-grp)"></path></svg><svg width="18" height="24" viewBox="0 0 18 24" fill="none"><path d="M2 2h14l-1.6 19.2a1 1 0 0 1-1 .8H4.6a1 1 0 0 1-1-.8z" stroke="var(--c-text)" stroke-width="1.8" stroke-linejoin="round"></path><path d="M3.2 9h11.6l-1.1 12H4.3z" fill="var(--c-grp)"></path></svg><svg width="18" height="24" viewBox="0 0 18 24" fill="none"><path d="M2 2h14l-1.6 19.2a1 1 0 0 1-1 .8H4.6a1 1 0 0 1-1-.8z" stroke="var(--c-text)" stroke-width="1.8" stroke-linejoin="round"></path><path d="M3.2 9h11.6l-1.1 12H4.3z" fill="var(--c-grp)"></path></svg><svg width="18" height="24" viewBox="0 0 18 24" fill="none"><path d="M2 2h14l-1.6 19.2a1 1 0 0 1-1 .8H4.6a1 1 0 0 1-1-.8z" stroke="var(--c-text)" stroke-width="1.8" stroke-linejoin="round"></path></svg><svg width="18" height="24" viewBox="0 0 18 24" fill="none"><path d="M2 2h14l-1.6 19.2a1 1 0 0 1-1 .8H4.6a1 1 0 0 1-1-.8z" stroke="var(--c-text)" stroke-width="1.8" stroke-linejoin="round"></path></svg></div>
+      <div class="c-row" style="gap: 8px; align-items: flex-end">
+        <div class="c-col c-f1"><b>Água</b><span>Copos que você marca, sem meta imposta</span></div>
+        <button type="button" class="c-add" aria-label="Adicionar o widget Água"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></button>
+      </div>
+    </div>
+    <div class="c-gi">
+      <div class="c-gprev" aria-hidden="true">
+        <div class="c-row c-sb" style="gap: 6px"><span class="c-xs c-b">5 prontas</span><span class="c-xs c-b" style="color: var(--c-acc-t)">+140</span></div>
+        <div class="c-row" style="gap: 3px"><i class="c-sk a" style="flex: 1; height: 8px"></i><i class="c-sk a" style="flex: 1; height: 8px"></i><i class="c-sk a" style="flex: 1; height: 8px"></i><i class="c-sk a" style="flex: 1; height: 8px"></i><i class="c-sk a" style="flex: 1; height: 8px"></i><i class="c-sk m" style="flex: 1; height: 8px; opacity: .35"></i><i class="c-sk m" style="flex: 1; height: 8px; opacity: .35"></i><i class="c-sk m" style="flex: 1; height: 8px; opacity: .35"></i><i class="c-sk m" style="flex: 1; height: 8px; opacity: .35"></i></div>
+      </div>
+      <div class="c-row" style="gap: 8px; align-items: flex-end">
+        <div class="c-col c-f1"><b>Missões</b><span>As prontas e o Resgatar tudo</span></div>
+        <button type="button" class="c-add" aria-label="Adicionar o widget Missões"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></button>
+      </div>
+    </div>
+    <div class="c-gi lock" style="grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 12px">
+      <div class="c-gprev" aria-hidden="true" style="width: 84px; flex: none; flex-direction: row; align-items: flex-end; gap: 5px"><i class="c-sk m" style="width: 9px; height: 14px"></i><i class="c-sk m" style="width: 9px; height: 26px"></i><i class="c-sk m" style="width: 9px; height: 20px"></i><i class="c-sk m" style="width: 9px; height: 34px"></i><i class="c-sk m" style="width: 9px; height: 22px"></i><i class="c-sk m" style="width: 9px; height: 10px"></i></div>
+      <div class="c-col c-f1" style="gap: 2px">
+        <b>Passos</b>
+        <span>Precisa ligar a Saúde do celular. Só você vê.</span>
+        <a class="c-lk" href="CPermissoes.dc.html" style="margin-bottom: -10px">Ligar a Saúde</a>
+      </div>
+      <span class="c-add" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span>
+    </div>
+  </div>
+  <p class="c-xs c-mute" style="margin-top: -4px">Os outros 8 já estão no seu Início, inclusive os 2 escondidos.</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1779}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

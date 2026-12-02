@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Android: aba de avisos ao vivo</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./wa.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&family=Roboto:wght@400;500;700&family=Roboto+Mono:wght@500&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="wa-scr" style="height: 844px">
+  <div data-bleed="" style="position: absolute; inset: 0"><div class="wa-wall"><img src="/fotos/noite.jpg" alt="Papel de parede" style="object-position: 50% 40%; filter: blur(14px); transform: scale(1.08)"></div></div>
+  <div class="wa-shade">
+    <div style="display: flex; align-items: center; justify-content: space-between; padding: 0 0 0 8px; height: 48px">
+      <span style="font: 500 15px/1 Roboto, sans-serif; color: #DEE3E5">sáb., 28 de novembro</span>
+      <button class="wa-qt" style="width: 48px; height: 48px; background: transparent" aria-label="Configurações"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></button>
+    </div>
+    <div class="wa-qs" style="margin-top: 8px"><button class="wa-qt on" aria-label="Internet, ligado"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h.01"></path><path d="M2 8.82a15 15 0 0 1 20 0"></path><path d="M5 12.86a10 10 0 0 1 14 0"></path><path d="M8.5 16.43a5 5 0 0 1 7 0"></path></svg></button><button class="wa-qt" aria-label="Bluetooth"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7 10 10-5 5V2l5 5L7 17"></path></svg></button><button class="wa-qt" aria-label="Não perturbe"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button><button class="wa-qt" aria-label="Lanterna"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6c0 2-2 2-2 4v10a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V10c0-2-2-2-2-4V2h12z"></path><path d="M6 6h12M12 12v1"></path></svg></button><button class="wa-qt on" aria-label="Localização, ligado"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></button><button class="wa-qt" aria-label="Girar tela"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path><path d="M21 3v5h-5"></path><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path><path d="M8 16H3v5"></path></svg></button></div>
+    <div class="wa-brt" style="margin-top: 12px" role="img" aria-label="Brilho em 64%"><i style="width: 64%"></i><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg></div>
+    <p style="font: 500 13px/1 Roboto, sans-serif; color: #BFC8CA; margin: 22px 8px 10px">Ao vivo</p>
+    <div class="wa-nt " style="" role="group" aria-label="Atualização ao vivo da corrida">
+      <div class="wa-nth"><span class="wa-nti"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6.5" r="3"></circle><circle cx="6" cy="16.5" r="3"></circle><circle cx="18" cy="16.5" r="3"></circle><path d="M9.5 15.5h5M10.4 9.2 7.7 13.9M13.6 9.2l2.7 4.7"></path></svg></span><span>TB3 Move Junto · Corrida em grupo · 21:12</span></div>
+      <p class="wa-ntt">3,42 km com o Trio das 6h</p>
+      <p class="wa-ntx">6:12/km · +150 XP rolando<br>Roger a 120 m · Ana a 40 m</p>
+      <div class="wa-prg" role="img" aria-label="3,42 de 5 km">
+        <div class="wa-pbar">
+          <div class="wa-pseg"><i class="on"></i><i class="on"></i><i class="on"></i><i><b style="width: 42%"></b></i><i></i></div>
+          <i class="wa-ppt" style="left: 20%"></i><i class="wa-ppt" style="left: 40%"></i><i class="wa-ppt" style="left: 60%"></i><i class="wa-ppt" style="left: 80%"></i>
+          <span class="wa-ptk" style="left: 68.4%"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14.5" cy="4.2" r="2"></circle><path d="m7 21 3.6-5.2 3.4 2.7V22"></path><path d="M5 11.5 8.5 8l4.5.8 2.6 3.7 3.4.5"></path><path d="M13 8.8 10.6 15.8"></path></svg></span>
+        </div>
+        <span class="wa-pe"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15s1-1 4-1 5 2 8 2 3-1 3-1V3s-1 1-3 1-5-2-8-2-4 1-4 1z"></path><path d="M5 22v-7"></path></svg></span>
+      </div>
+      <div class="wa-nta"><button><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16" rx="1"></rect><rect x="14" y="4" width="4" height="16" rx="1"></rect></svg>Pausar</button><button>Mandar salve</button><button>Encerrar</button></div>
+    </div>
+    <p style="font: 500 13px/1 Roboto, sans-serif; color: #BFC8CA; margin: 20px 8px 10px">Conversas</p>
+    <div class="wa-nt " role="group" aria-label="Mensagem da Ana no Trio das 6h" style="flex-direction: row; gap: 12px; align-items: center; ">
+      <img src="/fotos/ana.jpg" alt="Ana" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex: none">
+      <div style="display: flex; flex-direction: column; gap: 4px; min-width: 0">
+        <div class="wa-nth"><span>TB3 Move Junto · Trio das 6h · agora</span></div>
+        <p class="wa-ntx"><b style="color: #DEE3E5; font-weight: 500">Ana:</b> Bora, Yuri! Hoje a sequência vira 5</p>
+      </div>
+    </div>
+    <div style="display: flex; justify-content: space-between; margin-top: 14px; padding: 0 2px">
+      <button style="height: 48px; border: 0; border-radius: 24px; padding: 0 18px; background: #2A3436; color: #DEE3E5; font: 500 14px/1 Roboto, sans-serif; cursor: pointer">Gerenciar</button>
+      <button style="height: 48px; border: 0; border-radius: 24px; padding: 0 18px; background: #2A3436; color: #DEE3E5; font: 500 14px/1 Roboto, sans-serif; cursor: pointer">Limpar tudo</button>
+    </div>
+    <div style="position: absolute; left: 0; right: 0; bottom: 14px; height: 20px; display: flex; align-items: center; justify-content: center"><i style="width: 36px; height: 4px; border-radius: 2px; background: #5B6668; display: block"></i></div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

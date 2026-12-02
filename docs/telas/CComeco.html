@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Começando do zero</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<!-- o Início de quem começa do zero: modo de jogo Leve (sequência, figurinhas e passe sem XP), widgets padrão do começo.
+     Cena sem data: a 1ª semana de quem acabou de chegar, na Largada da T1 (6 primeiros treinos validados com XP de treino e de junto em dobro).
+     Caminhada só conta como treino com 25 min ou mais e 2 km ou mais (RECOMPENSAS, validação por modalidade): por isso o plano é de 25 min.
+     Depois da caminhada de segunda: conta nova +50 e treino 100 x 2 = 250 XP (escondido no Leve) = nível 4 do passe: Fundador T1 (1/16), moldura Largada, adesivos e Bora Junto (2/16). -->
+<div class="c t-petroleo a-laranja" style="height: 1800px; padding-top: 34px">
+
+  <!-- cabeçalho: perfil, rotina de 8 semanas (→ Rotinas), personalizar (paleta) e avisos -->
+  <div class="c-row" style="gap: 10px">
+    <a href="CPerfil.dc.html" aria-label="Seu perfil" style="flex: none; display: flex; border-radius: 50%"><img class="c-av me" src="/fotos/av4.jpg" alt="Foto do Yuri" style="width: 52px; height: 52px"></a>
+    <a class="c-col c-f1" href="CRotinas.dc.html" aria-label="Sua rotina de caminhada: semana 1 de 8. Ver a rotina" style="gap: 3px; min-height: 48px; justify-content: center">
+      <span class="c-mute c-xs">Fala, Yuri · começando do zero</span>
+      <span class="c-b">Semana 1 de 8</span>
+      <span class="c-row" aria-hidden="true" style="gap: 3px; margin-top: 2px"><i style="flex: 1; height: 5px; border-radius: 3px; background: var(--c-text)"></i><i style="flex: 1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--c-text) 22%, transparent)"></i><i style="flex: 1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--c-text) 22%, transparent)"></i><i style="flex: 1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--c-text) 22%, transparent)"></i><i style="flex: 1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--c-text) 22%, transparent)"></i><i style="flex: 1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--c-text) 22%, transparent)"></i><i style="flex: 1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--c-text) 22%, transparent)"></i><i style="flex: 1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--c-text) 22%, transparent)"></i></span>
+    </a>
+    <a class="c-icobtn sm" href="CPersonalizar.dc.html" aria-label="Personalizar o app: tema, cores e o que aparece no Início" style="background: transparent">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.9 1.8-1.9 0-.5-.2-.9-.5-1.3-.3-.3-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8H16a5 5 0 0 0 5-5c0-3.9-4-6.7-9-6.7z"></path><circle cx="7.5" cy="11.5" r="1.1" fill="currentColor"></circle><circle cx="10.5" cy="7.5" r="1.1" fill="currentColor"></circle><circle cx="15" cy="7.8" r="1.1" fill="currentColor"></circle></svg>
+    </a>
+    <a class="c-icobtn" href="CNotificacoes.dc.html" aria-label="Avisos, 1 novo">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"></path></svg>
+      <span class="c-ping">1</span>
+    </a>
+  </div>
+
+  <h1 class="c-d c-x" style="line-height: .98; margin-top: 2px">Um passo<br><span class="c-ta">de cada vez.</span></h1>
+
+  <!-- 1. Seu plano da semana (grande, com foto): as 3 caminhadas de 25 min, a chama ainda apagada e a próxima figurinha do álbum da T1 -->
+  <section class="c-card ph c-w" aria-label="Seu plano desta semana">
+    <div class="c-photo" style="height: calc(150px * var(--c-fs)); border: 0; border-radius: 0">
+      <img src="/fotos/caminhada.jpg" alt="Duas pessoas caminhando num parque" style="object-position: 70% 40%">
+      <div class="c-row c-sb" style="position: absolute; top: 12px; left: 14px; right: 14px">
+        <span class="c-tag ov">Seu plano desta semana</span>
+        <span class="c-tag ov">1 de 3</span>
+      </div>
+      <div class="c-row" style="position: absolute; left: 16px; right: 16px; bottom: 8px; gap: 10px; align-items: flex-end">
+        <span class="c-num" style="font-size: calc(84px * var(--c-dz) * var(--c-fs)); line-height: .86; color: #FFFFFF; text-shadow: 0 2px 14px rgba(0,0,0,.45)">25</span>
+        <span class="c-col c-f1" style="padding-bottom: 6px; gap: 2px"><span class="c-d c-h2" style="color: #FFFFFF">minutos de caminhada</span><span class="c-xs" style="color: #FFFFFF">no seu ritmo, 3 vezes na semana</span></span>
+      </div>
+    </div>
+    <div class="c-col" style="padding: 14px 16px 16px; gap: 12px">
+      <ol class="c-g3" aria-label="As 3 caminhadas da semana" style="margin: 0; padding: 0; list-style: none">
+        <li class="c-col c-ctr" style="gap: 6px; padding: 10px 4px 9px; border-radius: var(--c-r2); border: var(--c-bw) solid var(--c-solo); background: var(--c-solo-soft)">
+          <span class="c-dayck s" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>
+          <span class="c-sm c-b">Segunda</span>
+          <span class="c-xs c-b c-ts">feita · sozinho</span>
+        </li>
+        <li class="c-col c-ctr" style="gap: 6px; padding: 10px 4px 9px; border-radius: var(--c-r2); border: var(--c-bw) solid var(--c-line2); background: var(--c-ctl)">
+          <span class="c-dayck c-num" aria-hidden="true" style="border-style: dashed; color: var(--c-text); font-size: calc(18px * var(--c-dz) * var(--c-fs))">2</span>
+          <span class="c-sm c-b">2ª caminhada</span>
+          <span class="c-xs c-mute">até domingo</span>
+        </li>
+        <li class="c-col c-ctr" style="gap: 6px; padding: 10px 4px 9px; border-radius: var(--c-r2); border: var(--c-bw) solid var(--c-line2); background: var(--c-ctl)">
+          <span class="c-dayck c-num" aria-hidden="true" style="border-style: dashed; color: var(--c-text); font-size: calc(18px * var(--c-dz) * var(--c-fs))">3</span>
+          <span class="c-sm c-b">3ª caminhada</span>
+          <span class="c-xs c-mute">até domingo</span>
+        </li>
+      </ol>
+      <p class="c-mute" style="line-height: 1.45">Uma feita na segunda. Faltam duas até domingo. <b style="color: var(--c-text)">Não precisa correr.</b></p>
+      <!-- modo Leve: a chama ainda apagada e a figurinha quase ganha (sem XP na tela). As figurinhas são só as 16 do álbum da T1, na trilha grátis do passe.
+           Pé na Praça é a do nível 7 (550 XP): sozinho, chega na 3ª caminhada (250 + 200 + 200); com o Roger, já na 2ª (250 + 200 + 100 + 10 do "Eu vou") -->
+      <div class="c-row" style="gap: 14px; padding: 10px 12px; border-radius: 14px; background: var(--c-card2)">
+        <div class="c-fig sm soon" role="img" aria-label="Figurinha Pé na Praça, 3 de 16 do álbum, ainda não ganha: chega até a 3ª caminhada"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h20v-1.5c0-1.4-1-2.3-3-2.8l-4.5-1.2L11.5 7 8.5 8.6 7.6 11H4a2 2 0 0 0-2 2z"></path><path d="M10 10.2l2 .9M9.2 12.2l2 .9M2 20h20"></path></svg><span class="c-pin"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span></div>
+        <div class="c-col c-f1" style="gap: 3px">
+          <span class="c-row c-b" style="gap: 6px; align-items: flex-start"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--c-mute)" stroke-width="2" stroke-linejoin="round" style="margin-top: 2px"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg><span>Fecha as 3 e a chama acende</span></span>
+          <span class="c-xs c-mute">Até lá vem a figurinha <b style="color: var(--c-text)">Pé na Praça</b> · álbum 3/16</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Treinar junto (grande): chamar alguém é o caminho principal; sozinho também vale -->
+  <section class="c-card c-w" aria-label="Treinar junto">
+    <div class="c-row" style="gap: 10px">
+      <span class="c-stk" aria-hidden="true"><img class="c-av s" src="/fotos/av6.jpg" alt=""><img class="c-av s" src="/fotos/av10.jpg" alt=""><img class="c-av s" src="/fotos/av2.jpg" alt=""></span>
+      <span class="c-xs c-mute c-f1"><b style="color: var(--c-text)">Jú, Lucas e Bia</b> também tão no app</span>
+    </div>
+    <a class="c-btn xl" href="CSala.dc.html" style="margin-top: -2px; height: auto; min-height: var(--c-bxl); padding: 8px 16px; white-space: normal; text-align: center; font-size: calc(23px * var(--c-dz) * var(--c-fs))"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M17 14.5c2.2.2 3.6 1.7 4 4.5"></path></svg>Chamar alguém e caminhar</a>
+    <div class="c-g2">
+      <a class="c-btn sec sm" href="CEntrar.dc.html" style="height: auto; min-height: 44px; padding: 6px 8px; gap: 6px; white-space: normal; text-align: center; line-height: 1.1; font-size: calc(16px * var(--c-dz) * var(--c-fs))"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"></path><path d="M14 14h2v2h-2zM20 14v2M14 20h2M18 18h2v2"></path></svg>Entrar com QR</a>
+      <a class="c-btn sec sm" href="CSala.dc.html" style="height: auto; min-height: 44px; padding: 6px 8px; gap: 6px; white-space: normal; text-align: center; line-height: 1.1; font-size: calc(16px * var(--c-dz) * var(--c-fs))"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--c-solo-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg>Caminhar sozinho</a>
+    </div>
+    <!-- modo de jogo indicado: Leve. A dica do Completo é uma linha só. Valor da RECOMPENSAS: treino 100 + junto 50, em dobro na Largada (6 primeiros treinos validados de quem é novo) = +300. Sem o +10 do "Eu vou", que é só de treino marcado do grupo -->
+    <div class="c-row c-sb" style="margin: -8px 0 -12px; gap: 8px"><span class="c-xs c-mute"><b style="color: var(--c-text)">Modo Leve</b> · no Completo, valia <b style="color: var(--c-text)">+300 XP</b></span><a class="c-lk" href="CJogo.dc.html">Ver modos</a></div>
+  </section>
+
+  <!-- 3. Próximo treino (grande, o cartão em destaque): o convite do Roger, "Eu vou" e "Outro dia" neutros -->
+  <section class="c-card hi c-w" aria-label="Convite do Roger pra caminhar">
+    <div class="c-wh"><span class="c-lbl">Convite pra caminhar</span><span class="c-tag sel">novo</span></div>
+    <div class="c-row" style="gap: 14px">
+      <div class="c-stk"><img class="c-av l g" src="/fotos/av8.jpg" alt="Roger, nutricionista"><img class="c-av l me" src="/fotos/av4.jpg" alt="Você"></div>
+      <div class="c-col c-f1" style="gap: 3px"><h2 class="c-d c-h2">Roger te chamou pra caminhar</h2><span class="c-mute c-sm">Ele vai no seu ritmo. Conta como sua 2ª caminhada.</span></div>
+    </div>
+    <div class="c-row c-wrap" style="gap: 6px">
+      <span class="c-tag" style="height: 32px; padding: 0 12px; gap: 6px; font-size: calc(13px * var(--c-fs))"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M4 10h16M9 3v4M15 3v4"></path></svg>Quinta, 19h</span>
+      <span class="c-tag" style="height: 32px; padding: 0 12px; gap: 6px; font-size: calc(13px * var(--c-fs))"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Na praça</span>
+      <span class="c-tag" style="height: 32px; padding: 0 12px; gap: 6px; font-size: calc(13px * var(--c-fs))"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M10 2h4"></path></svg>25 min</span>
+    </div>
+    <div class="c-g2">
+      <button type="button" class="c-btn sec" aria-pressed="false">Eu vou</button>
+      <button type="button" class="c-btn sec" aria-pressed="false">Outro dia</button>
+    </div>
+    <!-- Leve: o prêmio é figurinha do álbum da T1, em texto, sem XP. Indo junto (Largada), a Pé na Praça (nível 7) já vem nesta 2ª caminhada -->
+    <div class="c-row" style="gap: 12px; margin-top: -2px">
+      <div class="c-fig sm soon" aria-hidden="true" style="width: 40px; height: 40px; border-radius: 12px; border-width: 2px; padding: 2px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h20v-1.5c0-1.4-1-2.3-3-2.8l-4.5-1.2L11.5 7 8.5 8.6 7.6 11H4a2 2 0 0 0-2 2z"></path><path d="M10 10.2l2 .9M9.2 12.2l2 .9M2 20h20"></path></svg></div>
+      <span class="c-xs c-mute c-f1">Indo junto, a <b style="color: var(--c-text)">Pé na Praça</b> já vem nessa</span>
+    </div>
+  </section>
+
+  <!-- 4. Dica do dia (grande): cartão invertido, a primeira dica da Ana -->
+  <section class="c-card inv c-w" aria-label="Primeira dica da Ana" style="overflow: hidden">
+    <svg aria-hidden="true" width="76" height="76" viewBox="0 0 24 24" fill="var(--c-inv-mute)" style="position: absolute; right: 12px; top: 10px; opacity: .12"><path d="M4 17c0-5 2-8 6-10l1 2c-2 1-3 3-3 4h3v6H4zM13 17c0-5 2-8 6-10l1 2c-2 1-3 3-3 4h3v6h-7z"></path></svg>
+    <div class="c-row" style="gap: 12px">
+      <img class="c-av m" src="/fotos/ana.jpg" alt="Ana, nutricionista" style="border-color: var(--c-inv-line)">
+      <div class="c-col c-f1"><span class="c-lbl">Primeira dica · Ana</span><span class="c-d c-h3">Sem mudar tudo de uma vez</span></div>
+    </div>
+    <p class="c-b c-lg" style="line-height: 1.4">Esta semana, só uma troca: água no lugar do refrigerante no almoço.</p>
+    <div class="c-row" style="gap: 8px" role="img" aria-label="Trocar refrigerante por água">
+      <span class="c-row c-sm c-b" style="gap: 6px; height: 36px; padding: 0 12px; border-radius: 18px; background: color-mix(in srgb, var(--c-inv-text) 8%, transparent); color: var(--c-inv-mute); text-decoration: line-through"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10l-1.5 14h-7zM12 7l2-4h3"></path></svg>Refrigerante</span>
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--c-inv-sel)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      <span class="c-row c-sm c-b" style="gap: 6px; height: 36px; padding: 0 14px; border-radius: 18px; background: var(--c-inv-grp); color: var(--c-inv)"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"></path></svg>Água</span>
+    </div>
+    <div class="c-row c-sb" style="margin-bottom: -12px">
+      <span class="c-mute c-xs">Orientação geral, não substitui consulta.</span>
+      <a class="c-lk" href="CDicas.dc.html">Mais dicas</a>
+    </div>
+  </section>
+
+  <!-- 5 e 6. Sua semana em minutos e o Passe (pequenos, lado a lado). Leve: passe só com os marcos físicos e de serviço, sem XP ("faltam uns N treinos pra pulseira").
+       T1 "Largada" (5 out a 27 dez): níveis 1 e 2 de presente; com a caminhada de segunda, nível 4 (4 prêmios grátis já ganhos, 2 deles de boas-vindas).
+       Próximo prêmio de verdade da trilha grátis: pulseira TB3 preta, nível 15 (1.950 XP) + 6 treinos validados fora de casa; 1 feito (barra 1/6 = 17%), faltam uns 5.
+       Retirada no encontro TB3 (Roger e Ana anfitriões) ou em ponto parceiro, com documento com foto. Nada de Premium no Início. -->
+  <div class="c-wgrid">
+    <a class="c-card c-w sm" href="CEvolucao.dc.html" aria-label="Sua semana: 25 de 75 minutos em movimento. Faltam 50 pra fechar. Ver evolução" style="gap: 8px">
+      <div class="c-wh"><span class="c-lbl">Sua semana</span></div>
+      <div style="position: relative; width: 76px; height: 76px; flex: none" aria-hidden="true">
+        <svg width="76" height="76" viewBox="0 0 96 96" style="display: block; transform: rotate(-90deg)">
+          <circle cx="48" cy="48" r="40" fill="none" stroke="var(--c-card2)" stroke-width="11"></circle>
+          <circle cx="48" cy="48" r="40" fill="none" stroke="var(--c-solo)" stroke-width="11" stroke-linecap="round" stroke-dasharray="83.8 251.3"></circle>
+        </svg>
+        <div class="c-col c-ctr" style="position: absolute; inset: 0; gap: 0"><span class="c-num" style="font-size: calc(30px * var(--c-dz) * var(--c-fs))">25</span><span class="c-xs c-mute">min</span></div>
+      </div>
+      <span class="c-col c-mta" style="gap: 1px"><span class="c-sm c-b">Faltam 50 de 75</span><span class="c-xs c-mute">cada uma soma 25</span></span>
+    </a>
+    <a class="c-card c-w sm" href="CPasse.dc.html" aria-label="Passe da Temporada Largada, trilha grátis: 4 prêmios já são seus, 2 deles de boas-vindas. Próximo prêmio de verdade: pulseira TB3 preta, faltam uns 5 treinos. Retira no encontro TB3 ou num ponto parceiro, com documento com foto. Ver passe" style="gap: 8px">
+      <div class="c-wh"><span class="c-lbl">Passe · Largada</span></div>
+      <span class="c-lico a" aria-hidden="true" style="width: 40px; height: 40px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="9" ry="5.5"></ellipse><path d="M5 10.5c1.8 1.4 4.3 2.2 7 2.2s5.2-.8 7-2.2"></path><path d="M10.5 15.2v2.3M13.5 15.2v2.3"></path></svg></span>
+      <span class="c-col" style="gap: 1px"><span class="c-sm c-b">Pulseira TB3</span><span class="c-xs c-mute">faltam uns 5 treinos</span></span>
+      <div class="c-bar a" aria-hidden="true" style="height: 6px"><i style="width: 17%"></i></div>
+      <span class="c-xs c-mute c-mta"><b style="color: var(--c-text)">4 prêmios</b> já são seus</span>
+    </a>
+  </div>
+
+  <!-- atalho de personalização: o mesmo editor do Início -->
+  <div class="c-col c-ctr" style="gap: 0; margin-top: -4px">
+    <a class="c-lk" href="CEditarPainel.dc.html" style="gap: 8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="4" rx="1.5"></rect><rect x="13" y="10" width="7" height="10" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect></svg>Personalizar meu início</a>
+    <span class="c-xs c-mute" style="margin-top: -8px">Muda a ordem e o que aparece. Dá pra desfazer.</span>
+  </div>
+
+  <nav class="c-nav" aria-label="Navegação principal">
+    <a class="on" href="CComeco.dc.html" aria-current="page"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"></path></svg>Início</a>
+    <a href="CGrupos.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle></svg>Grupos</a>
+    <a class="go" href="CSala.dc.html" aria-label="Treinar"><span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="5" r="2"></circle><path d="M6 12l4-3 3 3 3 1M10 9l-1 6 4 2 1 4M9 15l-4 3"></path></svg></span>Treinar</a>
+    <a href="CDicas.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 3H9c0-1 0-2-1-3z"></path></svg>Dicas</a>
+    <a href="CPerfil.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg>Perfil</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

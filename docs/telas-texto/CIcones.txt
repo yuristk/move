@@ -1,0 +1,80 @@
+{aria-label: Voltar pra Na tela do celular} {href: CWidgets.dc.html} 
+ Na tela do celular Ícone do app 
+ 5 de 7 são seus 
+ Muda na hora, dá pra desfazer e só você vê. Todos já vêm no app: trocar não gasta dado. 
+[nota: prévia: a tela inicial em miniatura, com o papel de parede e o ícone em uso]
+ {aria-label: Prévia na tela inicial} 
+ {aria-label: Prévia da tela inicial do iPhone com papel de parede de corrida ao amanhecer: o ícone Chama do TB3 com 2 avisos, o widget do passe e outros apps} 
+ {src: /fotos/hero.jpg} 
+[nota: widget do passe (segue o tema do app)]
+[nota: o TB3, com o ícone em uso e 2 avisos]
+ 2 
+ TB3 
+ Na sua tela 
+ Chama 
+ Ganho no nível 34 
+ Do passe da Temporada 1 Largada. É seu pra sempre. 
+ Como o celular mostra 
+ {aria-label: Ver na prévia} 
+ {aria-label: Ver na prévia: claro, o jeito normal} 
+ Claro
+ {aria-label: Ver na prévia: escuro, quando o iPhone está com a tela inicial escura} 
+ Escuro
+ {aria-label: Ver na prévia: tingido, um tom só na cor que você escolheu no iPhone} 
+ Tingido
+ {aria-label: Ver na prévia: temático, no Android, segue a cor do seu papel de parede} 
+ Temático
+ iPhone: escuro e tingido. Android: temático. O celular troca sozinho. 
+[nota: todos os ícones: uma escolha só (grátis + trilha do passe)]
+ {aria-label: Ícone do app} 
+ Grátis pra todo mundo, sempre 
+ {aria-label: Ícone Petróleo, o padrão, grátis} 
+ Petróleo o padrão 
+ {aria-label: Ícone Grafite, do tema Simply, grátis} 
+ Grafite Simply 
+ {aria-label: Ícone Energia, do tema Simply, grátis} 
+ Energia Simply 
+ {aria-label: Ícone Preto e branco, alto contraste, grátis} 
+ Preto e branco alto contraste 
+ Da trilha do passe {href: CPasse.dc.html} Ver o Passe 
+ {aria-label: Ícones da trilha do passe, Temporada 1 Largada} 
+[nota: faixa grátis em cima]
+ Faixa grátis 
+ Quem chega no nível leva. Você está no 39. 
+ {aria-label: Ícone Chama, ganho no nível 34 da faixa grátis do passe. Em uso} 
+ Chama 
+ Em uso 
+ {aria-label: Ícone Largada, sai no nível 48 da faixa grátis do passe. Faltam 1.920 XP. Toque pra ver como fica} 
+ Largada 
+ faltam 1.920 XP 
+[nota: régua no meio]
+ {aria-label: Trilha do passe: você está no nível 39 de 50. Chama no 34, já é seu. Largada no 48, na faixa grátis. Dourado no 10, na faixa Premium} 
+ níveis 11 a 33 
+ 10 
+ 34 
+ {src: /fotos/av4.jpg} 
+ Você · 39 
+ 48 
+ 50 
+[nota: faixa Premium embaixo]
+ {aria-label: Ícone Dourado, da faixa Premium, nível 10. Alcançado, disponível no Premium. Toque pra ver como fica} 
+ Dourado 
+ Alcançado 
+ disponível no Premium 
+ Faixa Premium 
+ Nível 10: ícone Dourado com a paleta Ouro Velho. Toque nele pra ver como fica na sua tela. 
+ Ícone se ganha treinando, sem sorteio. No seu ritmo, você fecha a trilha por volta de 21 dez. 
+[nota: o que aparece no ícone (avisos e atalhos)]
+ No ícone 
+ {aria-label: O que aparece no ícone} 
+ 2 
+ Número de avisos Convites, sessão aberta e desafio do grupo. Propaganda, nunca. 
+ {aria-label: Número de avisos no ícone} 
+ Atalhos ao segurar Treinar agora, Entrar com QR e Passe · nível 39 
+ {aria-label: Atalhos ao segurar o ícone} 
+[nota: voltar ao padrão]
+ Voltar ao Petróleo, o padrão 
+ Os ícones que você ganhou ficam guardados. 
+[nota: aviso do ajuste solto: some em 6 s]
+ Ícone Chama aplicado 
+ Desfazer

@@ -1,0 +1,1481 @@
+{
+ "versao": 1,
+ "descricao": "Receitas canônicas de fidelidade: para cada desenho de tela do app (docs/telas/C*.html), a rota e o estado exato que o desenho mostra. scripts/comparar.cjs --receita usa uma entrada; scripts/fidelidade.cjs roda todas nos 8 temas (ou só no tema próprio) e grava docs/relatorios/fidelidade.json e FIDELIDADE.md.",
+ "como": {
+  "ordem": "Contexto novo do navegador (localStorage vazio = seed) → /demo → persona → momento → premium → tema/paleta (claroEscuro escuro) → preparo (dentro de window.__tb3.update(d => { ... })) → preparoPagina (JS da página) → espera gravar no localStorage → abre a rota → fontes → acoes → mouse em (0,0) (menos com mouseFica) → captura da janela 390 × altura.",
+  "preparo": "Corpo de função com o rascunho d do estado (immer), executado por window.__tb3.update(new Function(\"d\", preparo)) antes de abrir a rota.",
+  "preparoPagina": "Opcional: JS da página antes de abrir a rota (ex.: sessionStorage).",
+  "acoes": "Passos depois de abrir a rota: {clicar: seletor do Playwright (css, text=, role=..., \">> nth=-1\"), opcional?}, {esperar: ms}, {avaliar: js da página}, {tecla}, {focar}, {rolar}, {recarregar}, {ir: rota}, {pw: js do Node com p = página}.",
+  "temas": "\"todos\" = as 8 combinações de temas[]; ou a lista das combinações tema/paleta próprias do desenho.",
+  "altura": "A do $preview do desenho (a janela da captura).",
+  "aceitas": "Diferenças conhecidas e aceitas (ou pendentes de decisão), com o motivo. Não abatem a %: servem para ler o relatório."
+ },
+ "limite": 0.3,
+ "temas": [
+  "petroleo/laranja",
+  "simply/grafite",
+  "simply/energia",
+  "pb/puro",
+  "sobrio/laranja",
+  "neon/limao",
+  "brasa/rosa",
+  "dourada/ouro"
+ ],
+ "telas": [
+  {
+   "id": "CBoas",
+   "tela": "CBoas",
+   "pacote": "entrada",
+   "rota": "/boas-vindas",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1560,
+   "estado": "Sábado 5h50, Yuri (seed).",
+   "origem": "revisão entrada: comparar.cjs puro, 0,0% nos 8.",
+   "aceitas": []
+  },
+  {
+   "id": "CCadastro",
+   "tela": "CCadastro",
+   "pacote": "entrada",
+   "rota": "/cadastro",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Passo 2 de 3 com o Yuri do seed (o desenho é uma pessoa nova genérica: inicial Y, sem foto, nível 2).",
+   "origem": "revisão entrada: comparar.cjs puro com o Yuri (menor diferença; com a persona iniciante dá 5,4% só de dados do Léo).",
+   "aceitas": [
+    {
+     "diferenca": "foto, Academia marcada e nível 39",
+     "motivo": "dados do Yuri no seed (foto av4, faz academia, nível 39); o desenho mostra uma pessoa nova (Y, nível 2). O nascimento já é o do desenho (14/03/1996)."
+    },
+    {
+     "diferenca": "paletas no Simply, PB, Dourada e Energia",
+     "motivo": "o app lista as paletas do tema em uso pelo catálogo; o desenho fixo mostra as 5 do Petróleo."
+    },
+    {
+     "diferenca": "Sóbrio, Neon, Brasa e Dourada: 4ª opção \"tema em uso\" (~69 px)",
+     "motivo": "o tema em uso não é grátis e entra como 4ª opção marcada (decisão do dono pendente)."
+    }
+   ]
+  },
+  {
+   "id": "CPermissoes",
+   "tela": "CPermissoes",
+   "pacote": "entrada",
+   "rota": "/permissoes",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1704,
+   "estado": "Sábado 5h50, Yuri (seed).",
+   "origem": "revisão entrada: comparar.cjs puro, 0,2%.",
+   "aceitas": [
+    {
+     "diferenca": "\"Você tá no nível 39\" no lugar de \"Níveis 1 e 2 já são seus\"",
+     "motivo": "o Yuri está no nível 39 (dado do estado)."
+    }
+   ]
+  },
+  {
+   "id": "CComeco",
+   "tela": "CComeco",
+   "pacote": "entrada",
+   "rota": "/comeco",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "iniciante",
+   "premium": false,
+   "preparo": "",
+   "acoes": [
+    {
+     "ir": "/treinar/ao-vivo?sozinho=1&mod=caminhada",
+     "depois": 1500
+    },
+    {
+     "clicar": "role=button[name=/^Finalizar$/]"
+    },
+    {
+     "esperar": 600
+    },
+    {
+     "clicar": "role=button[name=/Demonstração: completar/]",
+     "opcional": true
+    },
+    {
+     "esperar": 1500
+    },
+    {
+     "ir": "/comeco"
+    }
+   ],
+   "altura": 1800,
+   "estado": "Persona iniciante (Léo, modo Leve) depois da caminhada de segunda feita pelo app (Finalizar + \"Demonstração: completar\").",
+   "origem": "revisão entrada: rev-entrada/cmp-caminhada.cjs (--persona iniciante --caminhada), 0,6%.",
+   "aceitas": [
+    {
+     "diferenca": "foto e nome do Léo",
+     "motivo": "o desenho usa a foto e o nome do Yuri; o /comeco mostra a pessoa atual (persona iniciante = Léo)."
+    },
+    {
+     "diferenca": "5 avisos novos, 39 min (desenho 25)",
+     "motivo": "dados da caminhada de demonstração e dos avisos do seed do Léo."
+    },
+    {
+     "diferenca": "\"faltam uns 6 treinos\" (desenho 5)",
+     "motivo": "o app usa a mesma conta do Início (maior entre o XP que falta e a trava de 6 treinos fora de casa)."
+    }
+   ]
+  },
+  {
+   "id": "CPainel",
+   "tela": "CPainel",
+   "pacote": "inicio",
+   "rota": "/",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Sábado 5h50, antes da corrida, Yuri, modo Completo.",
+   "origem": "revisão inicio: comparar.cjs puro, 0,0–0,1%.",
+   "aceitas": [
+    {
+     "diferenca": "círculo do Treinar 1–2 px mais alto no Neon e no PB",
+     "motivo": "BottomNav comum (src/components)."
+    }
+   ]
+  },
+  {
+   "id": "CPainelClaro",
+   "tela": "CPainelClaro",
+   "pacote": "inicio",
+   "rota": "/",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "d.settings.modoJogo = 'leve'; d.settings.dicaPersonalizarVista = true; d.settings.barra = ['grupos', 'agenda', 'perfil']; d.settings.inicio = [{id:'treinarJunto',tamanho:'G',visivel:true},{id:'sequencia',tamanho:'P',visivel:true},{id:'desafio',tamanho:'P',visivel:true},{id:'proximo',tamanho:'G',visivel:true},{id:'dica',tamanho:'G',visivel:true},{id:'atividade',tamanho:'G',visivel:true},{id:'semana',tamanho:'G',visivel:false},{id:'passe',tamanho:'G',visivel:false}]; const sp = d.sessionParticipants.find((p) => p.sessionId === 's-trio-1201' && p.personId === d.meId); if (sp) sp.rsvp = 'vou'",
+   "acoes": [],
+   "altura": 1346,
+   "estado": "O mesmo Início em modo Leve: layout do desenho (Treinar junto G, Sequência P, Desafio P, Próximo, Dica, Atividade; Semana e Passe escondidos), barra com Agenda, \"Eu vou\" na terça e balão de primeira vez já visto.",
+   "origem": "revisão inicio: rev-inicio/prep-claro.js, 0,7–1,1%.",
+   "aceitas": [
+    {
+     "diferenca": "barra de baixo 1 a 2 px mais alta",
+     "motivo": "o conteúdo do desenho passa ~2 px dos 1346 px da moldura e empurra a barra estática; no app a barra é grudada no fim da tela."
+    }
+   ]
+  },
+  {
+   "id": "CPainelNeon",
+   "tela": "CPainelNeon",
+   "pacote": "inicio",
+   "rota": "/",
+   "temas": [
+    "neon/limao"
+   ],
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "O Início (CPainel) no tema próprio do desenho (neon/limao).",
+   "origem": "revisão inicio: comparar.cjs puro no tema do desenho, 0,01–0,10%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPainelSimply",
+   "tela": "CPainelSimply",
+   "pacote": "inicio",
+   "rota": "/",
+   "temas": [
+    "simply/grafite"
+   ],
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "O Início (CPainel) no tema próprio do desenho (simply/grafite).",
+   "origem": "revisão inicio: comparar.cjs puro no tema do desenho, 0,01–0,10%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPainelEnergia",
+   "tela": "CPainelEnergia",
+   "pacote": "inicio",
+   "rota": "/",
+   "temas": [
+    "simply/energia"
+   ],
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "O Início (CPainel) no tema próprio do desenho (simply/energia).",
+   "origem": "revisão inicio: comparar.cjs puro no tema do desenho, 0,01–0,10%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPainelPB",
+   "tela": "CPainelPB",
+   "pacote": "inicio",
+   "rota": "/",
+   "temas": [
+    "pb/puro"
+   ],
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "O Início (CPainel) no tema próprio do desenho (pb/puro).",
+   "origem": "revisão inicio: comparar.cjs puro no tema do desenho, 0,01–0,10%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPainelSobrio",
+   "tela": "CPainelSobrio",
+   "pacote": "inicio",
+   "rota": "/",
+   "temas": [
+    "sobrio/laranja"
+   ],
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "O Início (CPainel) no tema próprio do desenho (sobrio/laranja).",
+   "origem": "revisão inicio: comparar.cjs puro no tema do desenho, 0,01–0,10%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPainelBrasa",
+   "tela": "CPainelBrasa",
+   "pacote": "inicio",
+   "rota": "/",
+   "temas": [
+    "brasa/rosa"
+   ],
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "O Início (CPainel) no tema próprio do desenho (brasa/rosa).",
+   "origem": "revisão inicio: comparar.cjs puro no tema do desenho, 0,01–0,10%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPainelDourada",
+   "tela": "CPainelDourada",
+   "pacote": "inicio",
+   "rota": "/",
+   "temas": [
+    "dourada/ouro"
+   ],
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "O Início (CPainel) no tema próprio do desenho (dourada/ouro).",
+   "origem": "revisão inicio: comparar.cjs puro no tema do desenho, 0,01–0,10%.",
+   "aceitas": []
+  },
+  {
+   "id": "CEditarPainel",
+   "tela": "CEditarPainel",
+   "pacote": "inicio",
+   "rota": "/personalizar/inicio",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [
+    {
+     "pw": "await p.getByRole('button', { name: 'Atividade do grupo aparece no Início. Toque pra esconder' }).click()\nconst grip = p.getByRole('button', { name: 'Mover Dica do dia. Arraste ou use as setas' })\nawait grip.focus(); await p.keyboard.press('ArrowUp'); await p.waitForTimeout(200)\nawait p.evaluate(() => { document.activeElement && document.activeElement.blur() })\nconst g = await grip.boundingBox()\nconst card = await p.locator('section[data-id=\"dica\"]').boundingBox()\nconst offX = g.x + g.width / 2 - card.x, offY = g.y + g.height / 2 - card.y\nawait p.mouse.move(g.x + g.width / 2, g.y + g.height / 2); await p.mouse.down()\nconst passe = await p.locator('section[data-id=\"passe\"]').boundingBox()\nfor (let i = 1; i <= 10; i++) await p.mouse.move(g.x + g.width / 2, g.y + g.height / 2 + (passe.y + 10 - card.y) * i / 10)\nawait p.waitForTimeout(200)\nconst slot = await p.locator('.c-slot').boundingBox()\nawait p.mouse.move(slot.x + offX, slot.y + offY, { steps: 4 }); await p.waitForTimeout(300)"
+    }
+   ],
+   "mouseFica": true,
+   "altura": 1779,
+   "estado": "Modo edição com 2 mudanças (Atividade escondida, Dica subiu um lugar) e a Dica sendo arrastada pro 3º lugar (mouse ainda apertado).",
+   "origem": "revisão inicio: rev-inicio/acoes-editar.cjs, 0,04% (PB 0,33%).",
+   "aceitas": [
+    {
+     "diferenca": "1 copo de água (desenho 3)",
+     "motivo": "seed às 05h50."
+    },
+    {
+     "diferenca": "subpixel do cartão girado no arrasto; PB 1 px de altura de fonte",
+     "motivo": "arredondamento do transform."
+    }
+   ]
+  },
+  {
+   "id": "CEvolucao",
+   "tela": "CEvolucao",
+   "pacote": "social",
+   "rota": "/evolucao",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Sábado 5h50, Yuri.",
+   "origem": "revisão social: comparar.cjs puro, 0,1%.",
+   "aceitas": [
+    {
+     "diferenca": "Academia \"3 sessões de 57 min · 1 sessão a menos\" (desenho \"5 sessões de 50 min\")",
+     "motivo": "seed: 5 sessões não cabem nos 41,8 km (registrado no DADOS.md)."
+    }
+   ]
+  },
+  {
+   "id": "CFeed",
+   "tela": "CFeed",
+   "pacote": "social",
+   "rota": "/atividades",
+   "temas": "todos",
+   "momento": "depois",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "d.settings.feed.filtro = 'grupos'",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Depois da corrida (6h50), filtro \"Meus grupos\" escolhido.",
+   "origem": "revisão social: scratchpad/cmp.cjs --momento depois --eval \"d.settings.feed.filtro='grupos'\". Com os posts cortados para os 4 do desenho dava 0,8%.",
+   "aceitas": [
+    {
+     "diferenca": "mais posts na semana (Jú, Marcos, Trio de quinta, Caminhada com a Jú)",
+     "motivo": "o seed tem mais posts que os 4 escolhidos para o desenho; cortá-los seria mudar os dados, não o estado."
+    },
+    {
+     "diferenca": "traçado da rota e \"17 treinos somados\" (desenho 14)",
+     "motivo": "rota real do treino e a corrida de hoje já conta no momento depois."
+    }
+   ]
+  },
+  {
+   "id": "CNotificacoes",
+   "tela": "CNotificacoes",
+   "pacote": "social",
+   "rota": "/avisos",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "d.clock = '2026-11-28T06:04:00-03:00'; d.settings.notificacoes.reacoes = false",
+   "acoes": [
+    {
+     "clicar": "button[aria-label=\"Ajustar avisos de reação\"]"
+    },
+    {
+     "esperar": 400
+    }
+   ],
+   "altura": 1800,
+   "estado": "Sábado 6h04 (o treino surpresa já chegou), avisos de reação silenciados e o ajuste das reações aberto.",
+   "origem": "revisão social: scratchpad/cmp.cjs --eval \"d.clock=06:04; reacoes=false\" --click \"Ajustar avisos de reação\" (0,5% em neon).",
+   "aceitas": [
+    {
+     "diferenca": "\"4 novos\" (desenho 3), Marcos no convite (desenho Roger)",
+     "motivo": "seed: o convite da Corrida da Praça vem não lido; convite de grupo do Marcos (registrado no DADOS.md)."
+    },
+    {
+     "diferenca": "\"há 16 min\", \"há 54 min\", aviso a mais \"Nível 38\" e a seção \"Antes\"",
+     "motivo": "horários e avisos reais do seed."
+    }
+   ]
+  },
+  {
+   "id": "CPerfil",
+   "tela": "CPerfil",
+   "pacote": "perfil",
+   "rota": "/perfil",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1750,
+   "estado": "Sábado 5h50, Yuri.",
+   "origem": "revisão perfil: comparar.cjs puro, 0,2–0,7%.",
+   "aceitas": [
+    {
+     "diferenca": "quarta 25: academia 50 min (desenho \"Corrida 3,4 km\")",
+     "motivo": "seed (BRIEF/DADOS: quarta sozinho na academia, como o CPainel)."
+    },
+    {
+     "diferenca": "cor da figurinha #07 Café Depois fora do Petróleo",
+     "motivo": "catálogo f07 = acc; o desenho usa fogo (decisão pendente)."
+    },
+    {
+     "diferenca": "DemoLink no fim",
+     "motivo": "pedido do dono."
+    }
+   ]
+  },
+  {
+   "id": "CVitrine",
+   "tela": "CVitrine",
+   "pacote": "perfil",
+   "rota": "/perfil/vitrine",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "const y = d.people.find((p) => p.id === d.meId); y.moldura = null; y.titulo = null; y.figurinhasDestaque = ['f01', 'f11']",
+   "acoes": [
+    {
+     "clicar": "role=radio[name=/^Moldura Chama, ganha/]"
+    },
+    {
+     "clicar": "role=radio[name=/^Bonde da Largada, ganho/]"
+    },
+    {
+     "clicar": "[aria-label^=\"Ver as outras\"]"
+    },
+    {
+     "clicar": "[aria-label^=\"Café Depois, figurinha 7\"]"
+    },
+    {
+     "clicar": "[aria-label=\"Mostrar menos figurinhas\"]",
+     "opcional": true
+    },
+    {
+     "avaliar": "document.querySelectorAll('*').forEach((e) => { if (e.scrollLeft) e.scrollLeft = 0 })"
+    },
+    {
+     "rolar": 0
+    }
+   ],
+   "altura": 1700,
+   "estado": "No meio de uma edição com 3 mudanças (\"Desfazer 3\"): moldura Chama, título Bonde da Largada e a 3ª figurinha Café Depois. A vitrine salva antes era Simples, sem título e 2 figurinhas.",
+   "origem": "leitura do desenho (nota: \"As 3 mudanças: moldura Chama, título Bonde da Largada e a 3ª figurinha\"); a revisão perfil mediu o editor sem mudanças (0,1–0,8%).",
+   "aceitas": [
+    {
+     "diferenca": "ordem das figurinhas fora do destaque (#12, #10, #9, #8 contra #12, #03, #02, #04)",
+     "motivo": "o app lista as que sobram por número; o desenho escolheu outras."
+    },
+    {
+     "diferenca": "cor da #07",
+     "motivo": "catálogo f07 (mesma questão do CPerfil)."
+    }
+   ]
+  },
+  {
+   "id": "CConfig",
+   "tela": "CConfig",
+   "pacote": "perfil",
+   "rota": "/config",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1850,
+   "estado": "Sábado 5h50, Yuri.",
+   "origem": "revisão perfil: comparar.cjs puro, 0,5–2,2% (Dourada 15,1%).",
+   "aceitas": [
+    {
+     "diferenca": "\"Dicas novas\" e \"Resumo\" invertidos",
+     "motivo": "seed viewer.ts: dicas ligado, resumo desligado; o desenho mostra o contrário (pendente no seed)."
+    },
+    {
+     "diferenca": "linha do tema com o nome real (\"Noite Dourada · Ouro Velho · Completo\") quebrando em 2 linhas",
+     "motivo": "o desenho é fixo em \"Petróleo · Clássico · Completo\"; quebra empurra tudo (pendente: caber numa linha)."
+    }
+   ]
+  },
+  {
+   "id": "CPersonalizar",
+   "tela": "CPersonalizar",
+   "pacote": "perfil",
+   "rota": "/personalizar",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Sábado 5h50, Yuri.",
+   "origem": "revisão perfil: comparar.cjs puro, 0,5% Petróleo, 1,3–15,3% nos outros.",
+   "aceitas": [
+    {
+     "diferenca": "marca, paletas e prévia no tema em uso",
+     "motivo": "o desenho é fixo no Petróleo com as 6 paletas dele; o app mostra o tema de verdade (2 paletas no Simply, 1 no PB)."
+    },
+    {
+     "diferenca": "descrição do tema quebrando em 2 linhas (Energia, Dourada)",
+     "motivo": "texto real do tema (pendente: caber numa linha)."
+    },
+    {
+     "diferenca": "selo Personalizado na Vitrine e Dicas na 4ª aba",
+     "motivo": "seed: vitrine personalizada, Início de fábrica, barra com Dicas."
+    }
+   ]
+  },
+  {
+   "id": "CTemas",
+   "tela": "CTemas",
+   "pacote": "personalizacao",
+   "rota": "/personalizar/temas?previa=neon",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Galeria com a prévia do Neon aberta (?previa=neon).",
+   "origem": "revisão personalizacao: comparar.cjs com ?previa=neon, 0,0% Petróleo.",
+   "aceitas": [
+    {
+     "diferenca": "\"✓ Em uso\", \"X em uso\" e as paletas fora do Petróleo",
+     "motivo": "o comparador põe o tema testado em uso; no desenho quem está em uso é o Petróleo."
+    }
+   ]
+  },
+  {
+   "id": "CTemaCores",
+   "tela": "CTemaCores",
+   "pacote": "personalizacao",
+   "rota": "/personalizar/cores",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [
+    {
+     "clicar": "[aria-label^=\"Sua cor:\"]"
+    },
+    {
+     "esperar": 400
+    }
+   ],
+   "altura": 1700,
+   "estado": "Depois de tocar em \"Sua cor\" (cor livre #1E2A78 com o aviso de contraste).",
+   "origem": "revisão personalizacao: rev/runall.sh (--js clicar em \"Sua cor:\"), 0,0% Petróleo.",
+   "aceitas": [
+    {
+     "diferenca": "Simply, PB (16–21%) e Dourada (7,6%)",
+     "motivo": "cada tema tem as próprias paletas; no Simply e no PB o #1E2A78 já é legível e o aviso \"Ajustamos o tom\" não aparece."
+    },
+    {
+     "diferenca": "\"em 25 min\" (desenho \"em 15 min\")",
+     "motivo": "relógio do seed às 05h50."
+    }
+   ]
+  },
+  {
+   "id": "CIcones",
+   "tela": "CIcones",
+   "pacote": "personalizacao",
+   "rota": "/personalizar/icone",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [
+    {
+     "clicar": "[aria-label^=\"Ícone Chama\"]"
+    },
+    {
+     "esperar": 400
+    }
+   ],
+   "altura": 1600,
+   "estado": "Depois de tocar no ícone Chama.",
+   "origem": "revisão personalizacao: --js clicar em \"Ícone Chama\", 0,1–0,8%.",
+   "aceitas": [
+    {
+     "diferenca": "número do ícone 3 (desenho 2)",
+     "motivo": "avisosNaoLidos do seed é 3."
+    },
+    {
+     "diferenca": "fundo de cartão no widget da miniatura no Simply, Sóbrio e PB",
+     "motivo": "o próprio desenho anota que o fundo transparente nesses temas era defeito."
+    }
+   ]
+  },
+  {
+   "id": "CWidgets",
+   "tela": "CWidgets",
+   "pacote": "personalizacao",
+   "rota": "/personalizar/widgets",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [
+    {
+     "clicar": "[aria-label^=\"Ícone Escuro\"]"
+    },
+    {
+     "esperar": 400
+    }
+   ],
+   "altura": 1800,
+   "estado": "Depois de tocar no ícone Escuro.",
+   "origem": "revisão personalizacao: --js clicar em \"Ícone Escuro\", 0,4–0,5%.",
+   "aceitas": [
+    {
+     "diferenca": "widget Saúde \"Ligue a Saúde do celular\" (desenho 8 min e 940 passos)",
+     "motivo": "seed: settings.privacidade.saudeCelular desligado."
+    }
+   ]
+  },
+  {
+   "id": "CJogo",
+   "tela": "CJogo",
+   "pacote": "personalizacao",
+   "rota": "/personalizar/jogo",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1700,
+   "estado": "Sábado 5h50, modo Completo.",
+   "origem": "revisão personalizacao: comparar.cjs puro, 0,1%.",
+   "aceitas": [
+    {
+     "diferenca": "\"falta só 1 treino pra Reta final\" (desenho \"faltam uns 3 treinos pra pulseira\")",
+     "motivo": "próximo prêmio grátis de verdade; a pulseira já foi ganha no 15."
+    }
+   ]
+  },
+  {
+   "id": "CSala",
+   "tela": "CSala",
+   "pacote": "treinar-ao-vivo",
+   "rota": "/treinar",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "const s = d.sessions.find((x) => x.id === 's-trio-1128'); if (s) s.criadorId = d.meId; const r = d.sessionParticipants.find((x) => x.sessionId === 's-trio-1128' && x.personId === 'roger'); if (r) { r.status = null; r.statusTipo = null }",
+   "acoes": [
+    {
+     "esperar": 9000
+    }
+   ],
+   "altura": 1772,
+   "estado": "Sala do Trio das 6h aberta pelo Yuri (\"você abriu\"), Roger já sem o status escrito (\"pronto\"); espera ~9 s para a Ana, que estava \"tô indo\", entrar (\"Ana entrou agora\", \"3 na sala · trio completo\").",
+   "origem": "leitura do desenho + construtor treinar-ao-vivo (cmp_aovivo.cjs --seg 0 --js \"esperar 9000\"). No seed quem abriu a sala é o Roger.",
+   "aceitas": [
+    {
+     "diferenca": "QR",
+     "motivo": "gerado de verdade (o do desenho é ilustrativo)."
+    }
+   ]
+  },
+  {
+   "id": "CEntrar",
+   "tela": "CEntrar",
+   "pacote": "treinar-ao-vivo",
+   "rota": "/treinar/entrar",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "d.clock = '2026-11-28T06:11:00-03:00'",
+   "acoes": [],
+   "altura": 1360,
+   "estado": "Sábado 6h11 (\"Corrida das 6h15 em 4 min\"), Roger na praça e Ana \"tô indo\".",
+   "origem": "leitura do desenho (\"em 4 min\"); o construtor mediu às 5h50 (3,5%, \"em 25 min\").",
+   "aceitas": [
+    {
+     "diferenca": "\"Sem câmera\" no lugar de \"Câmera aberta\" lendo o QR",
+     "motivo": "o navegador da medição não tem câmera; o desenho mostra a câmera lendo o QR do Roger."
+    },
+    {
+     "diferenca": "\"Na sala: Roger\" (desenho \"Roger e Ana\"), Marcos \"rolando há 29 min\" (desenho 8) e +150 (desenho +270)",
+     "motivo": "seed: Ana ainda não entrou, a caminhada do Marcos começou 5h42; economia real da caminhada."
+    },
+    {
+     "diferenca": "\"4 dados\" (desenho 5)",
+     "motivo": "settings.telaTreino do seed: 4 dados, como o CPersonalizar e o CAoVivo (o CEntrar conta o XP rolando como dado)."
+    }
+   ]
+  },
+  {
+   "id": "CAoVivo",
+   "tela": "CAoVivo",
+   "pacote": "treinar-ao-vivo",
+   "rota": "/treinar/ao-vivo",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [
+    {
+     "pw": "await p.addInitScript(() => { try { if (sessionStorage.getItem('__fid_seg')) return; sessionStorage.setItem('__fid_seg', '1'); const k = 'tb3:ao-vivo:v1'; const c = JSON.parse(localStorage.getItem(k)); if (c) { c.ultimoTick -= 1178 * 1000; localStorage.setItem(k, JSON.stringify(c)) } } catch (e) {} })\nawait p.reload({ waitUntil: 'networkidle' })\nawait p.evaluate(() => document.fonts.ready)\nawait p.waitForTimeout(2500)"
+    }
+   ],
+   "altura": 844,
+   "estado": "Corrida do Trio rodando há 19:44 (o relógio da corrida avança 1178 s antes de recarregar; com os ~6 s da preparação dá 19:44).",
+   "origem": "construtor treinar-ao-vivo: scratchpad/cmp_aovivo.cjs (--seg 1184). A revisão do pacote ainda pode mudar a tela.",
+   "aceitas": [
+    {
+     "diferenca": "mapa (tiles do OpenStreetMap e rota real), posição dos avatares e segundos",
+     "motivo": "mapa real e simulação por tempo; o desenho é ilustrativo."
+    }
+   ]
+  },
+  {
+   "id": "CResumoTreino",
+   "tela": "CResumoTreino",
+   "pacote": "treinar-depois",
+   "rota": "/treinar/resumo",
+   "temas": "todos",
+   "momento": "depois",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [
+    {
+     "clicar": "button:text-is(\"Moderado\")"
+    },
+    {
+     "avaliar": "document.activeElement && document.activeElement.blur()"
+    },
+    {
+     "rolar": 0
+    }
+   ],
+   "altura": 1800,
+   "estado": "Depois da corrida (6h50), esforço \"Moderado\" marcado como no desenho.",
+   "origem": "revisão treinar-depois: tools/cmp.cjs --momento depois --eval (clicar \"Moderado\", blur, rolar ao topo), 0,8% Petróleo.",
+   "aceitas": [
+    {
+     "diferenca": "traçado do mapa",
+     "motivo": "rota real do treino (volta lat/lng projetada); o desenho tem rota estilizada."
+    }
+   ]
+  },
+  {
+   "id": "CConquista",
+   "tela": "CConquista",
+   "pacote": "treinar-depois",
+   "rota": "/conquista",
+   "temas": "todos",
+   "momento": "depois",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 844,
+   "estado": "Depois da corrida (6h50).",
+   "origem": "revisão treinar-depois: comparar.cjs --momento depois, 0,01–0,06%.",
+   "aceitas": []
+  },
+  {
+   "id": "CCartao",
+   "tela": "CCartao",
+   "pacote": "treinar-depois",
+   "rota": "/treinar/cartao",
+   "temas": "todos",
+   "momento": "depois",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1380,
+   "estado": "Depois da corrida (6h50).",
+   "origem": "revisão treinar-depois: comparar.cjs --momento depois, 0,2–0,4%.",
+   "aceitas": [
+    {
+     "diferenca": "mini-rota no cartão",
+     "motivo": "vem da rota de verdade."
+    }
+   ]
+  },
+  {
+   "id": "CCartaoEditor",
+   "tela": "CCartaoEditor",
+   "pacote": "treinar-depois",
+   "rota": "/treinar/cartao/editar",
+   "temas": "todos",
+   "momento": "depois",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [
+    {
+     "clicar": "[aria-label^=\"Ritmo:\"]"
+    },
+    {
+     "clicar": "[aria-label^=\"Adesivo Tamo\"] >> nth=-1"
+    },
+    {
+     "rolar": 0
+    }
+   ],
+   "altura": 1600,
+   "estado": "Depois da corrida, com as 2 mudanças do desenho: ritmo escondido e adesivo \"Tamo junto\" colado (\"Desfazer 2\").",
+   "origem": "revisão treinar-depois: tools/cmp.cjs --eval (clicar \"Ritmo:\" e o último \"Adesivo Tamo\"), 2,3–2,8%.",
+   "aceitas": [
+    {
+     "diferenca": "etiquetas, linha de baixo e medalha do cartão",
+     "motivo": "os desenhos CCartao e CCartaoEditor divergem no cartão; o app usa um cartão só, o do CCartao (decisão do dono)."
+    }
+   ]
+  },
+  {
+   "id": "CRetro",
+   "tela": "CRetro",
+   "pacote": "treinar-depois",
+   "rota": "/retrospectiva?story=6",
+   "temas": "todos",
+   "momento": "domingo",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 844,
+   "estado": "Domingo depois do encontro, story 6 (o resumo do mês) tocando.",
+   "origem": "revisão treinar-depois: tools/cmp.cjs --momento domingo com ?story=6, 0,06–0,5%.",
+   "aceitas": [
+    {
+     "diferenca": "pôster 2 px mais alto no PB e no Sóbrio",
+     "motivo": "os 6 stories têm a mesma altura mínima (548 px) para não pular."
+    }
+   ]
+  },
+  {
+   "id": "CAcademia",
+   "tela": "CAcademia",
+   "pacote": "treinar-outros",
+   "rota": "/treinar/academia?sessao=s-trio-1201",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "d.clock = '2026-12-01T18:32:00-03:00'",
+   "acoes": [
+    {
+     "esperar": 1200
+    },
+    {
+     "avaliar": "for (let i = 0; i < 100000; i++) clearInterval(i); const k = 'tb3:treino-academia:v1'; const t = JSON.parse(localStorage.getItem(k)); t.feitos = ['voz-1', 'voz-2', 'voz-3', 'voz-4']; t.extraSeg = 2538 - (Date.now() - t.inicioReal) / 1000 - 4.5; localStorage.setItem(k, JSON.stringify(t)); location.reload()"
+    },
+    {
+     "esperar": 2500
+    }
+   ],
+   "altura": 844,
+   "estado": "Academia do Trio de terça (s-trio-1201) às 18h32, cronômetro em 42:18 e os avisos de voz já dados.",
+   "origem": "revisão treinar-outros: app-shots/treinar-outros/tools/acad.sh (tocmp.cjs --prep/--post), 0,1–0,9%.",
+   "aceitas": [
+    {
+     "diferenca": "segundos do cronômetro e o balão \"Boa, Yuri!\" (dura 8 s)",
+     "motivo": "cronômetro ao vivo."
+    }
+   ]
+  },
+  {
+   "id": "CNatacao",
+   "tela": "CNatacao",
+   "pacote": "treinar-outros",
+   "rota": "/treinar/natacao?sessao=s-nat-teste",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "d.clock = '2026-11-28T19:04:00-03:00'; if (!d.sessions.some((s) => s.id === 's-nat-teste')) { d.sessions.push({id:'s-nat-teste',grupoId:'caminhada-ju',criadorId:'ju',modalidade:'natacao',titulo:'Natação das 19h',tipo:'treino',inicio:'2026-11-28T19:04:00-03:00',duracaoMin:40,placeId:'raia-mansa',localTexto:'Clube Raia Mansa',metaKm:null,codigo:'123456',status:'ao-vivo',abertaEm:'2026-11-28T19:04:00-03:00',encerradaEm:null,responsavel:null,repetir:'nao',quemVe:'grupo',vozAviso:'ana',semana:8}); d.sessionParticipants.push({id:'sp-nt-ju',sessionId:'s-nat-teste',personId:'ju',rsvp:'vou',rsvpEm:d.clock,xpEuVou:false,presente:true,entrouEm:'2026-11-28T19:04:00-03:00',status:null,statusTipo:null}); d.sessionParticipants.push({id:'sp-nt-yuri',sessionId:'s-nat-teste',personId:'yuri',rsvp:'vou',rsvpEm:d.clock,xpEuVou:false,presente:true,entrouEm:'2026-11-28T19:04:00-03:00',status:null,statusTipo:null}) }",
+   "acoes": [
+    {
+     "esperar": 1200
+    },
+    {
+     "avaliar": "for (let i = 0; i < 100000; i++) clearInterval(i); const k = 'tb3:treino-natacao:v1'; const t = JSON.parse(localStorage.getItem(k)); t.voltas = 11; t.checkin = { em: '2026-11-28T19:02:00-03:00', placeId: 'raia-mansa' }; t.feitos = ['valida']; t.extraSeg = 996 - (Date.now() - t.inicioReal) / 1000 - 4.5; localStorage.setItem(k, JSON.stringify(t)); location.reload()"
+    },
+    {
+     "esperar": 2500
+    }
+   ],
+   "altura": 844,
+   "estado": "Natação da Caminhada com a Jú às 19h04 (sessão de teste criada no preparo: o seed não tem), check-in na Raia Mansa, 11 voltas, 16:36.",
+   "origem": "revisão treinar-outros: app-shots/treinar-outros/tools/nat.sh, 0,5%.",
+   "aceitas": [
+    {
+     "diferenca": "segundos e ritmo médio 6:02/100 m (desenho 3:20)",
+     "motivo": "o app calcula do tempo e metros; o número do desenho não fecha com ele mesmo."
+    },
+    {
+     "diferenca": "sessão de natação criada no preparo",
+     "motivo": "seed sem a sessão de natação da Caminhada com a Jú (pendente no seed)."
+    }
+   ]
+  },
+  {
+   "id": "CSurpresa",
+   "tela": "CSurpresa",
+   "pacote": "treinar-outros",
+   "rota": "/treinar/surpresa",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "d.clock = '2026-11-28T06:04:00-03:00'",
+   "preparoPagina": "sessionStorage.setItem('tb3:surpresa-rascunho:v1', JSON.stringify({ surpriseId: 'sur-trio-s8', meId: 'yuri', foto: '/fotos/movimento.jpg', selfie: null, em: '2026-11-28T06:04:00-03:00', trocado: false }))",
+   "acoes": [],
+   "altura": 844,
+   "estado": "Sábado 6h04, treino surpresa aberto, com a foto já tirada (rascunho no sessionStorage).",
+   "origem": "revisão treinar-outros: tools/sur.sh, 0,0%.",
+   "aceitas": []
+  },
+  {
+   "id": "CTelaTreino",
+   "tela": "CTelaTreino",
+   "pacote": "treinar-outros",
+   "rota": "/personalizar/tela-treino",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "d.settings.telaTreino.dados = ['distancia', 'tempo', 'ritmoAgora', 'quem', 'xp']",
+   "acoes": [
+    {
+     "clicar": "button[aria-label^=\"Ritmo médio:\"]"
+    },
+    {
+     "esperar": 400
+    }
+   ],
+   "altura": 1700,
+   "estado": "Editando a tela da corrida: 5 dados com \"XP rolando\" e \"Ritmo médio\" recém-colocado (6 dados, \"Desfazer 1\").",
+   "origem": "revisão treinar-outros: tools/tt.sh, 1,0–1,2%.",
+   "aceitas": [
+    {
+     "diferenca": "números da prévia (20:13 e 6:19 contra 19:44 e 6:10; 3.200 passos)",
+     "motivo": "tirados das 3 últimas corridas do Yuri."
+    },
+    {
+     "diferenca": "seta ao lado de \"Corrida e caminhada\" e o cartão \"Tela sempre acesa\"",
+     "motivo": "troca a tela editada / pedido do dono."
+    }
+   ]
+  },
+  {
+   "id": "CGrupos",
+   "tela": "CGrupos",
+   "pacote": "grupos",
+   "rota": "/grupos",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1756,
+   "estado": "Sábado 5h50, Yuri.",
+   "origem": "revisão grupos: comparar.cjs puro, 0,0% (Neon e Dourada 1,0%).",
+   "aceitas": [
+    {
+     "diferenca": "Neon e Dourada 1,0%: barra de baixo",
+     "motivo": "fonte larga deixa a página mais alta que os 1756 px do desenho; no desenho a barra é empurrada, no app é sticky."
+    }
+   ]
+  },
+  {
+   "id": "CGrupo",
+   "tela": "CGrupo",
+   "pacote": "grupos",
+   "rota": "/grupos/trio",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "const sp = d.sessionParticipants.find((x) => x.sessionId === 's-trio-1201' && x.personId === d.meId); if (sp) sp.rsvp = 'vou'",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Página do Trio das 6h com a academia de terça confirmada (\"Confirmado\" + \"Mudar\").",
+   "origem": "revisão grupos: rev-grupos/cmp-dados.cjs --js (terça confirmada). A revisão também tirava a corrida de quinta (s-trio-1203) para dar 0,0–0,8%: aqui ela fica, porque é dado do seed.",
+   "aceitas": [
+    {
+     "diferenca": "chama vazada do \"Boa!\" no recado da Ana",
+     "motivo": "mantida de propósito para dar Boa num recado sem reações."
+    },
+    {
+     "diferenca": "barra de baixo alguns px fora no PB e no Simply",
+     "motivo": "moldura fixa: o conteúdo do desenho passa da altura e empurra a barra estática; no app a barra é grudada no fim da tela (não é a barra comum)."
+    }
+   ]
+  },
+  {
+   "id": "CDesafios",
+   "tela": "CDesafios",
+   "pacote": "grupos",
+   "rota": "/desafios",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Sábado 5h50.",
+   "origem": "revisão grupos: comparar.cjs puro, 0,0%.",
+   "aceitas": []
+  },
+  {
+   "id": "CAgenda",
+   "tela": "CAgenda",
+   "pacote": "grupos",
+   "rota": "/agenda",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Sábado 5h50.",
+   "origem": "revisão grupos: comparar.cjs puro, 0,0–0,1%.",
+   "aceitas": [
+    {
+     "diferenca": "botão de calendário do mês e setinha do seletor de grupo",
+     "motivo": "pedido do dono (/agenda/mes) e escolha do grupo."
+    }
+   ]
+  },
+  {
+   "id": "CDicas",
+   "tela": "CDicas",
+   "pacote": "conteudo",
+   "rota": "/dicas",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Sábado 5h50.",
+   "origem": "revisão conteudo: comparar.cjs puro, 0,0% (Dourada 0,5%).",
+   "aceitas": [
+    {
+     "diferenca": "Dourada 0,5%: barra de baixo",
+     "motivo": "conteúdo do desenho passa 9 px dos 1800 e a barra estática é empurrada; no app é sticky."
+    }
+   ]
+  },
+  {
+   "id": "CDica",
+   "tela": "CDica",
+   "pacote": "conteudo",
+   "rota": "/dicas/proteina-no-prato",
+   "temas": "todos",
+   "momento": "depois",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Depois da corrida (a carta 07 abre às 6h50).",
+   "origem": "revisão conteudo: comparar.cjs --momento depois, 2,8–3,1%.",
+   "aceitas": [
+    {
+     "diferenca": "cartão \"Leva pro seu dia\" (Vou aplicar e Salvar) empurra o fim da tela",
+     "motivo": "pedido do dono (\"aplicar no hábito\")."
+    }
+   ]
+  },
+  {
+   "id": "CReceita",
+   "tela": "CReceita",
+   "pacote": "conteudo",
+   "rota": "/receitas/omelete-de-forno",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1700,
+   "estado": "Sábado 5h50.",
+   "origem": "revisão conteudo: comparar.cjs puro, 0,3%.",
+   "aceitas": []
+  },
+  {
+   "id": "CRotinas",
+   "tela": "CRotinas",
+   "pacote": "conteudo",
+   "rota": "/rotinas",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Sábado 5h50.",
+   "origem": "revisão conteudo: comparar.cjs puro, 0,0% (Dourada 0,5%).",
+   "aceitas": [
+    {
+     "diferenca": "Dourada 0,5%: barra de baixo",
+     "motivo": "moldura fixa de 1800 px do desenho."
+    }
+   ]
+  },
+  {
+   "id": "CProfissionais",
+   "tela": "CProfissionais",
+   "pacote": "conteudo",
+   "rota": "/profissionais",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1700,
+   "estado": "Sábado 5h50.",
+   "origem": "revisão conteudo: comparar.cjs puro, 2,2–2,9%.",
+   "aceitas": [
+    {
+     "diferenca": "Fábio, Renata e Luciana antes de \"Como a gente confere\"",
+     "motivo": "o seed tem 6 profissionais; o desenho mostra 3."
+    }
+   ]
+  },
+  {
+   "id": "CProfissional",
+   "tela": "CProfissional",
+   "pacote": "conteudo",
+   "rota": "/profissionais/carla",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1700,
+   "estado": "Página da Carla.",
+   "origem": "revisão conteudo: comparar.cjs puro, 0,4% (PB 0,7%).",
+   "aceitas": [
+    {
+     "diferenca": "QR",
+     "motivo": "gerado de verdade; no desenho é ilustrativo."
+    }
+   ]
+  },
+  {
+   "id": "CPasse",
+   "tela": "CPasse",
+   "pacote": "passe",
+   "rota": "/passe",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1500,
+   "estado": "Sábado 5h50, nível 39, modo Completo.",
+   "origem": "revisão passe: comparar.cjs puro, 0,0%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPasseLeve",
+   "tela": "CPasseLeve",
+   "pacote": "passe",
+   "rota": "/passe",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "d.settings.modoJogo = 'leve'",
+   "acoes": [],
+   "altura": 1400,
+   "estado": "O Passe no modo Leve.",
+   "origem": "revisão passe: rv/cmp.cjs --modo leve, 0,1%.",
+   "aceitas": [
+    {
+     "diferenca": "4ª aba da barra: Dicas (desenho Agenda)",
+     "motivo": "settings.barra do seed."
+    }
+   ]
+  },
+  {
+   "id": "CPasseNivel",
+   "tela": "CPasseNivel",
+   "pacote": "passe",
+   "rota": "/passe/nivel/40",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 844,
+   "estado": "Folha do nível 40 (Reta Final).",
+   "origem": "revisão passe: comparar.cjs puro, 0,0%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPasseLista",
+   "tela": "CPasseLista",
+   "pacote": "passe",
+   "rota": "/passe/lista",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1700,
+   "estado": "Lista em blocos de 10.",
+   "origem": "revisão passe: comparar.cjs puro, 0,0%.",
+   "aceitas": []
+  },
+  {
+   "id": "CMissoes",
+   "tela": "CMissoes",
+   "pacote": "passe",
+   "rota": "/passe/missoes",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1800,
+   "estado": "Missões prontas (+140).",
+   "origem": "revisão passe: comparar.cjs puro, 0,0% (PB 0,1%).",
+   "aceitas": []
+  },
+  {
+   "id": "CPasseAbrir",
+   "tela": "CPasseAbrir",
+   "pacote": "premium",
+   "rota": "/passe/abrir",
+   "temas": "todos",
+   "momento": "depois",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 844,
+   "estado": "Depois da corrida: prêmios prontos pra abrir.",
+   "origem": "revisão premium: comparar.cjs --momento depois, 0,0%.",
+   "aceitas": []
+  },
+  {
+   "id": "CResgate",
+   "tela": "CResgate",
+   "pacote": "premium",
+   "rota": "/passe/resgate?premio=g15",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [
+    {
+     "clicar": "role=button[name=\"Escolher turma\"]"
+    },
+    {
+     "esperar": 500
+    },
+    {
+     "clicar": "role=radio[name=/Carla/]"
+    },
+    {
+     "clicar": "role=button[name=\"Confirmar turma\"]"
+    },
+    {
+     "esperar": 600
+    },
+    {
+     "ir": "/passe/resgate?premio=g15"
+    }
+   ],
+   "altura": 1660,
+   "estado": "Ingresso da pulseira (g15) depois de escolher a turma da Carla para a aula aberta (g25).",
+   "origem": "revisão premium: tools/comparar2.cjs --flow flow-turma.cjs, 0,9% (PB 1,2%).",
+   "aceitas": [
+    {
+     "diferenca": "QR",
+     "motivo": "codifica o cupom real; o do desenho é decorativo."
+    },
+    {
+     "diferenca": "ordem dos pontos \"6/6 treinos fora de casa\"",
+     "motivo": "ordem real dos 6 primeiros treinos fora de casa."
+    }
+   ]
+  },
+  {
+   "id": "CPasseFim",
+   "tela": "CPasseFim",
+   "pacote": "premium",
+   "rota": "/passe/fim",
+   "temas": "todos",
+   "momento": "fim",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1500,
+   "estado": "Fim da temporada (28 dez).",
+   "origem": "revisão premium: comparar.cjs --momento fim, 0,0%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPremium",
+   "tela": "CPremium",
+   "pacote": "premium",
+   "rota": "/premium",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1600,
+   "estado": "Sem Premium.",
+   "origem": "revisão premium: comparar.cjs puro, 0,0%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPremiumConfirmar",
+   "tela": "CPremiumConfirmar",
+   "pacote": "premium",
+   "rota": "/premium/confirmar?plano=passe",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": false,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1200,
+   "estado": "Plano Passe da Temporada escolhido.",
+   "origem": "revisão premium: comparar.cjs ?plano=passe, 0,0%.",
+   "aceitas": []
+  },
+  {
+   "id": "CPremiumLiberado",
+   "tela": "CPremiumLiberado",
+   "pacote": "premium",
+   "rota": "/premium/liberado",
+   "temas": "todos",
+   "momento": "antes",
+   "persona": "yuri",
+   "premium": true,
+   "preparo": "",
+   "acoes": [],
+   "altura": 1400,
+   "estado": "Logo depois da compra simulada do Premium.",
+   "origem": "revisão premium: comparar.cjs --premium, 0,0% (PB 0,1%).",
+   "aceitas": []
+  }
+ ],
+ "semRota": [
+  {
+   "tela": "CPasseTrilha",
+   "pacote": "passe",
+   "altura": 886,
+   "largura": 7564,
+   "motivo": "Quadro largo (7564 × 886) de apresentação da trilha inteira da Temporada 1, desenrolada do nível 1 ao 50. Não é uma tela de celular: no app a trilha é a faixa horizontal que rola no /passe (CPasse) e a lista em /passe/lista (CPasseLista). Não existe rota /passe/trilha (a revisão do perfil sugeriu criar uma visão da trilha desenrolada ligada do Passe/lista). Se for criada, mapear aqui com largura 7564."
+  }
+ ],
+ "naoComparaveis": [
+  {
+   "tela": "WiPhoneInicio",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WiPhoneBloqueio",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WiPhoneEditar",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WiPhoneIlha",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WiPhoneStandBy",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WAndroidInicio",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WAndroidBloqueio",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WAndroidYou",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WAndroidAoVivo",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WAndroidAoVivoInicio",
+   "motivo": "Widget do sistema do celular (tela de início, bloqueio, Ilha Dinâmica, StandBy, Material You ou notificação ao vivo), fora do app web: não tem rota para comparar.",
+   "ondeNoApp": "/personalizar/widgets mostra o catálogo com as imagens (public/widgets/telas e public/widgets/modelos, tiradas de docs/widgets-png) e as instruções de como adicionar; /personalizar/widgets/catalogo mostra o catálogo inteiro."
+  },
+  {
+   "tela": "WCatalogoIOS",
+   "motivo": "Prancha grande com o catálogo de widgets do sistema (iPhone ou Android), fora do app web.",
+   "ondeNoApp": "/personalizar/widgets/catalogo (imagens em public/widgets/modelos)."
+  },
+  {
+   "tela": "WCatalogoAndroid",
+   "motivo": "Prancha grande com o catálogo de widgets do sistema (iPhone ou Android), fora do app web.",
+   "ondeNoApp": "/personalizar/widgets/catalogo (imagens em public/widgets/modelos)."
+  }
+ ]
+}

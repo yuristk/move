@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Entrar na sessão</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 1360px; padding-top: 40px">
+
+  <!-- cabeçalho de tela interna: voltar, título e o atalho inverso do CSala (abrir a sua sala) -->
+  <div class="c-hd" style="align-items: flex-end">
+    <a class="c-bk" href="CPainel.dc.html" aria-label="Voltar pro Início"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <div class="c-col c-f1" style="gap: 2px"><span class="c-lbl">Treinar junto</span><h1 class="c-d c-h1" style="font-size: calc(32px * var(--c-dz) * var(--c-fs))">Entrar na sessão</h1></div>
+    <a class="c-icobtn" href="CSala.dc.html" aria-label="Abrir sua própria sala e mostrar seu QR">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"></path><path d="M14 14h2v2h-2zM20 14v2M14 20h2M18 18h2v2"></path></svg>
+    </a>
+  </div>
+
+  <!-- câmera lendo o QR: foto escurecida (sem blur), moldura branca e linha de leitura na cor do grupo -->
+  <section class="c-photo" aria-label="Câmera lendo o QR code" style="height: 296px; --c-photo-ov: radial-gradient(75% 62% at 50% 44%, rgba(0, 0, 0, .42) 0%, rgba(0, 0, 0, .62) 55%, rgba(0, 0, 0, .9) 100%)">
+    <img src="/fotos/rua.jpg" alt="" style="object-position: 50% 40%; transform: scale(1.06)">
+
+    <span class="c-tag ov" style="position: absolute; top: 14px; left: 14px; gap: 7px"><i class="c-dot live" style="width: 8px; height: 8px"></i>Câmera aberta</span>
+    <button type="button" aria-label="Ligar lanterna" aria-pressed="false" style="position: absolute; top: 4px; right: 4px; width: 48px; height: 48px; padding: 0; border: 0; background: transparent; color: var(--c-on-photo); display: flex; align-items: center; justify-content: center; cursor: pointer"><span style="width: 38px; height: 38px; border-radius: 50%; background: rgba(0, 0, 0, .55); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .3); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v4l-2 4v10H9V11L7 7z"></path><path d="M7 7h10M12 14v2"></path></svg></span></button>
+
+    <!-- o QR que a câmera está vendo: a tela do celular do Roger, com a foto dele no meio -->
+    <div aria-hidden="true" style="position: absolute; left: 50%; top: 40px; width: 180px; height: 180px; margin-left: -90px">
+      <div style="position: absolute; left: 24px; top: 24px; width: 132px; height: 132px; border-radius: 16px; background: var(--c-on-photo); padding: 10px; transform: rotate(-5deg); box-shadow: 0 12px 30px rgba(0, 0, 0, .55)">
+        <svg width="112" height="112" viewBox="0 0 29 29" shape-rendering="crispEdges" style="display: block">
+          <path fill="#000000" d="M11 0h2v1h-2zM15 0h1v1h-1zM19 0h1v1h-1zM10 1h1v1h-1zM12 1h1v1h-1zM14 1h2v1h-2zM9 2h3v1h-3zM14 2h3v1h-3zM18 2h2v1h-2zM10 3h1v1h-1zM13 3h3v1h-3zM17 3h2v1h-2zM20 3h1v1h-1zM8 4h2v1h-2zM12 4h1v1h-1zM16 4h2v1h-2zM19 4h2v1h-2zM10 5h1v1h-1zM13 5h4v1h-4zM18 5h2v1h-2zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM8 7h3v1h-3zM13 7h1v1h-1zM16 7h5v1h-5zM2 8h2v1h-2zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h4v1h-4zM19 8h4v1h-4zM24 8h1v1h-1zM2 9h2v1h-2zM8 9h5v1h-5zM16 9h1v1h-1zM18 9h2v1h-2zM22 9h1v1h-1zM24 9h1v1h-1zM28 9h1v1h-1zM0 10h3v1h-3zM4 10h4v1h-4zM9 10h1v1h-1zM11 10h1v1h-1zM14 10h2v1h-2zM17 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h2v1h-2zM0 11h1v1h-1zM2 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM20 11h1v1h-1zM23 11h2v1h-2zM28 11h1v1h-1zM0 12h1v1h-1zM3 12h1v1h-1zM5 12h3v1h-3zM9 12h2v1h-2zM18 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM25 12h4v1h-4zM0 13h1v1h-1zM2 13h1v1h-1zM7 13h1v1h-1zM10 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM25 13h4v1h-4zM0 14h3v1h-3zM4 14h3v1h-3zM19 14h1v1h-1zM21 14h5v1h-5zM27 14h2v1h-2zM1 15h3v1h-3zM8 15h3v1h-3zM18 15h1v1h-1zM20 15h2v1h-2zM24 15h2v1h-2zM0 16h1v1h-1zM2 16h1v1h-1zM5 16h2v1h-2zM10 16h1v1h-1zM18 16h1v1h-1zM23 16h3v1h-3zM2 17h1v1h-1zM9 17h1v1h-1zM18 17h1v1h-1zM21 17h1v1h-1zM25 17h1v1h-1zM0 18h1v1h-1zM3 18h1v1h-1zM6 18h1v1h-1zM8 18h2v1h-2zM11 18h1v1h-1zM13 18h2v1h-2zM18 18h1v1h-1zM22 18h2v1h-2zM4 19h2v1h-2zM8 19h1v1h-1zM10 19h2v1h-2zM16 19h1v1h-1zM18 19h6v1h-6zM26 19h1v1h-1zM1 20h2v1h-2zM5 20h6v1h-6zM13 20h2v1h-2zM17 20h10v1h-10zM8 21h1v1h-1zM11 21h3v1h-3zM19 21h2v1h-2zM24 21h2v1h-2zM27 21h2v1h-2zM8 22h2v1h-2zM14 22h2v1h-2zM17 22h1v1h-1zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h1v1h-1zM26 22h2v1h-2zM9 23h2v1h-2zM12 23h2v1h-2zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM17 24h1v1h-1zM20 24h7v1h-7zM28 24h1v1h-1zM8 25h1v1h-1zM11 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM17 25h1v1h-1zM19 25h1v1h-1zM24 25h2v1h-2zM27 25h1v1h-1zM8 26h2v1h-2zM15 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM9 27h4v1h-4zM14 27h1v1h-1zM16 27h2v1h-2zM19 27h4v1h-4zM24 27h2v1h-2zM27 27h1v1h-1zM10 28h1v1h-1zM12 28h5v1h-5zM18 28h1v1h-1zM20 28h1v1h-1zM23 28h1v1h-1zM25 28h1v1h-1zM27 28h1v1h-1z"></path>
+          <g shape-rendering="geometricPrecision" fill="#000000">
+            <rect x="0.5" y="0.5" width="6" height="6" rx="1.6" fill="none" stroke="#000000" stroke-width="1"></rect>
+            <rect x="22.5" y="0.5" width="6" height="6" rx="1.6" fill="none" stroke="#000000" stroke-width="1"></rect>
+            <rect x="0.5" y="22.5" width="6" height="6" rx="1.6" fill="none" stroke="#000000" stroke-width="1"></rect>
+            <rect x="2" y="2" width="3" height="3" rx="0.8"></rect>
+            <rect x="24" y="2" width="3" height="3" rx="0.8"></rect>
+            <rect x="2" y="24" width="3" height="3" rx="0.8"></rect>
+          </g>
+        </svg>
+        <img class="c-av" src="/fotos/av8.jpg" alt="" style="position: absolute; left: 50%; top: 50%; width: 34px; height: 34px; margin: -17px 0 0 -17px; border: 3px solid var(--c-on-photo); box-shadow: 0 0 0 2px var(--c-grp)">
+      </div>
+      <svg width="180" height="180" viewBox="0 0 180 180" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; inset: 0"><path d="M3 42V19A16 16 0 0 1 19 3h23M138 3h23a16 16 0 0 1 16 16v23M177 138v23a16 16 0 0 1-16 16h-23M42 177H19A16 16 0 0 1 3 161v-23"></path></svg>
+      <div style="position: absolute; left: 14px; right: 14px; top: 62px; height: 46px; background: linear-gradient(180deg, color-mix(in srgb, var(--c-grp) 0%, transparent), color-mix(in srgb, var(--c-grp) 30%, transparent))"></div>
+      <div style="position: absolute; left: 10px; right: 10px; top: 107px; height: 3px; border-radius: 2px; background: var(--c-grp); box-shadow: 0 0 calc(12px * var(--c-glow)) calc(2px * var(--c-glow)) color-mix(in srgb, var(--c-grp) 80%, transparent)"></div>
+    </div>
+
+    <p class="c-cap c-b" style="position: absolute; text-align: center; padding: 0 12px 16px; font-size: calc(15px * var(--c-fs)); text-shadow: 0 1px 8px rgba(0, 0, 0, .8)">Aponta pro QR code de quem abriu a sessão</p>
+  </section>
+
+  <!-- ou o código de 6 números (o botão só acende com os 6) -->
+  <div class="c-col" style="gap: 10px">
+    <div class="c-row" style="gap: 12px"><span class="c-hr c-f1"></span><label class="c-lbl" for="cod">Ou digita o código de 6 números</label><span class="c-hr c-f1"></span></div>
+    <div class="c-row" style="gap: 8px">
+      <input class="c-in c-f1" id="cod" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="000 000" aria-describedby="cod-ajuda" style="height: var(--c-bh); text-align: center; letter-spacing: 6px; font-family: var(--c-dfont); font-weight: var(--c-dw); font-size: calc(28px * var(--c-dz) * var(--c-fs))">
+      <button type="button" class="c-btn" disabled style="padding: 0 18px">Entrar<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+    </div>
+    <p class="c-xs c-mute" id="cod-ajuda" style="text-align: center">O código vem junto do convite no WhatsApp</p>
+  </div>
+
+  <!-- amigos com sessão aberta: lugar marcado da sessão, nunca distância nem GPS -->
+  <div class="c-sec" style="margin-top: 4px"><h2 class="c-st">Sessões dos amigos</h2><span class="c-row c-xs c-b c-tl" style="gap: 6px; flex: none; white-space: nowrap"><i class="c-dot live"></i>2 abertas agora</span></div>
+
+  <!-- a corrida do Trio (cartão em destaque, o único botão cheio da tela) -->
+  <section class="c-card hi" aria-label="Corrida das 6h15 do Trio das 6h, sala aberta pelo Roger">
+    <div class="c-col" style="gap: 4px">
+      <span class="c-lbl">Trio das 6h · Roger abriu a sala</span>
+      <div class="c-row" style="gap: 8px"><h3 class="c-d c-h2">Corrida das 6h15</h3><span class="c-tag g">em 4 min</span></div>
+      <div class="c-row c-sb"><span class="c-mute c-sm">Praça do Pacificador · 5 km</span><span class="c-xptag">+270 XP</span></div>
+    </div>
+    <div class="c-row" style="gap: 10px; margin-top: -4px">
+      <div class="c-row" style="gap: 4px" role="group" aria-label="Na sala: Roger já chegou na praça, Ana está a caminho">
+        <span style="position: relative; display: flex"><img class="c-av s g" src="/fotos/av8.jpg" alt="Roger"><i class="c-st-dot"></i></span>
+        <span style="position: relative; display: flex"><img class="c-av s g" src="/fotos/ana.jpg" alt="Ana"><i class="c-st-dot go"></i></span>
+      </div>
+      <div class="c-col c-f1" style="gap: 1px">
+        <span class="c-xs c-b">Na sala: Roger e Ana</span>
+        <span class="c-xs c-mute">Roger: <b class="c-tl">“cheguei na praça”</b> · Ana: “tô indo”</span>
+      </div>
+    </div>
+    <a class="c-btn xl" href="CAoVivo.dc.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20c.5-3.5 3-5 6-5s5.5 1.5 6 5"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M17 14.5c2.2.2 3.6 1.7 4 4.5"></path></svg>Entrar na corrida</a>
+
+    <!-- camada de jogo (modo Completo): de onde vêm os +270 e o que eles fazem no passe da temporada ("Nível" só existe no passe) -->
+    <div class="c-col" style="gap: 10px; margin: 2px calc(var(--c-pad) * -1) 0; padding: 12px var(--c-pad) 0; border-top: var(--c-bw) solid var(--c-div)">
+      <p class="c-xs c-mute c-row c-wrap" style="gap: 2px 12px"><span style="white-space: nowrap"><b class="c-ta">+100</b> treino</span><span style="white-space: nowrap"><b class="c-ta">+50</b> junto</span><span style="white-space: nowrap"><b class="c-ta">+80</b> desafio</span><span style="white-space: nowrap"><b class="c-ta">+40</b> sequência</span></p>
+      <div class="c-row" style="gap: 12px">
+        <div class="c-lvl sm" role="img" aria-label="Passe da temporada: nível 39 de 50"><b>39</b></div>
+        <div class="c-col c-f1" style="gap: 6px">
+          <div class="c-row c-sb" style="gap: 8px; align-items: baseline"><span class="c-sm c-b">Passe · Nível 39</span><span class="c-xs c-tn"><b>110</b><span class="c-mute"> / 190 XP</span></span></div>
+          <div class="c-row" style="gap: 6px">
+            <div class="c-xp c-f1" role="img" aria-label="110 de 190 XP no nível 39 do passe. Essa corrida soma 270 e passa pro nível 40"><i style="width: 58%"></i><u></u></div>
+            <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--c-acc-t)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+            <div class="c-lvl sm" aria-hidden="true" style="--s: 30px; opacity: .55"><b>40</b></div>
+          </div>
+        </div>
+      </div>
+      <p class="c-sm c-mute">Entra e chega no <b class="c-ta">nível 40 · Reta Final</b></p>
+    </div>
+    <a class="c-row" href="CPasse.dc.html" aria-label="Prêmio grátis do nível 40, Reta Final: Turbo 24 h e medalha Reta Final. Ver o passe da temporada" style="gap: 12px; min-height: 56px; margin: -4px calc(var(--c-pad) * -1) calc(var(--c-pad) * -1); padding: 6px var(--c-pad); border-top: var(--c-bw) solid var(--c-div)">
+      <span class="c-lico a" style="width: 36px; height: 36px"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.4l-5.3 2.7 1-5.8-4.2-4.1 5.9-.9z"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 1px"><span class="c-sm c-b">No 40: Turbo 24 h + medalha</span><span class="c-xs c-mute">Prêmio grátis do passe · Ver o passe</span></span>
+      <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+    </a>
+  </section>
+
+  <!-- a caminhada do Marcos, já rolando: valor em texto, botão secundário -->
+  <section class="c-card" aria-label="Caminhada do Marcos, rolando agora" style="flex-direction: row; align-items: center; gap: 14px; padding: 12px 12px 12px 14px">
+    <div style="position: relative; flex: none">
+      <img class="c-av l" src="/fotos/av9.jpg" alt="Marcos">
+      <span class="c-stk" style="position: absolute; right: -12px; bottom: -6px"><img class="c-av xs" src="/fotos/av6.jpg" alt="Jú, na sala" style="box-shadow: 0 0 0 2px var(--c-card)"><img class="c-av xs" src="/fotos/av10.jpg" alt="Lucas, na sala" style="box-shadow: 0 0 0 2px var(--c-card)"></span>
+    </div>
+    <div class="c-col c-f1" style="gap: 3px">
+      <span class="c-lbl">Marcos abriu</span>
+      <span class="c-d c-h3">Caminhada</span>
+      <span class="c-row c-xs c-b c-tl" style="gap: 5px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="2.5" fill="currentColor"></circle><path d="M7.5 7.5a6.5 6.5 0 0 0 0 9M16.5 7.5a6.5 6.5 0 0 1 0 9M4.5 4.5a10.5 10.5 0 0 0 0 15M19.5 4.5a10.5 10.5 0 0 1 0 15"></path></svg>Rolando há 8 min</span>
+      <span class="c-xs c-mute">Vila Olímpica · 3 na sala</span>
+    </div>
+    <div class="c-col c-ctr" style="gap: 4px; flex: none">
+      <a class="c-btn sec sm" href="CAoVivo.dc.html" aria-label="Entrar na caminhada do Marcos, vale 270 XP hoje">Entrar</a>
+      <span class="c-xs c-mute" style="white-space: nowrap">vale <b class="c-ta">+270 XP</b></span>
+    </div>
+  </section>
+
+  <p class="c-xs c-mute c-row" style="gap: 6px; align-items: flex-start; padding: 0 4px; margin-top: -4px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin-top: 1px"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span>Aqui aparece só o lugar marcado. Localização ao vivo só pra quem tá na sala.</span></p>
+
+  <!-- chegou atrasado -->
+  <div class="c-row" style="gap: 12px; padding: 12px 14px; border-radius: var(--c-r2); background: var(--c-card2)">
+    <span class="c-lico" style="width: 38px; height: 38px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2M9 2h6"></path></svg></span>
+    <p class="c-sm c-mute c-f1" style="line-height: 1.4"><b style="color: var(--c-text)">Chegou atrasado?</b> Dá pra entrar com a sessão já rolando. Seu treino conta a partir de quando você entra, e o <b class="c-ta">+50</b> junto vale se você ficar 70% do treino com o grupo.</p>
+  </div>
+
+  <!-- ponto de personalização desta tela: o que a SUA tela mostra no treino (só você vê) -->
+  <div class="c-list">
+    <a class="c-li" href="CTelaTreino.dc.html">
+      <span class="c-lico"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"></rect><path d="M9.5 7.5h5M9.5 11h5M9.5 14.5h2.5"></path></svg></span>
+      <span class="c-col c-f1" style="gap: 2px"><span class="c-row c-wrap" style="gap: 4px 8px"><span class="c-b">Dados na tela</span><span class="c-custom">Personalizado</span></span><span class="c-xs c-mute">5 dados, mapa e voz da Ana · só você vê</span></span>
+      <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+    </a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1360}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

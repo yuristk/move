@@ -1,0 +1,2363 @@
+{
+ "geradoEm": "2026-12-02T11:22:51.824Z",
+ "duracaoMin": 32.52,
+ "paginas": 3299,
+ "rotasDistintas": 246,
+ "estados": {
+  "yuri/antes/completo/petroleo": {
+   "paginas": 242,
+   "comErro": 0,
+   "msMedio": 1902
+  },
+  "yuri/depois/completo/petroleo": {
+   "paginas": 242,
+   "comErro": 0,
+   "msMedio": 1796
+  },
+  "yuri/domingo/completo/petroleo": {
+   "paginas": 242,
+   "comErro": 0,
+   "msMedio": 1905
+  },
+  "yuri/fim/completo/petroleo": {
+   "paginas": 242,
+   "comErro": 0,
+   "msMedio": 1909
+  },
+  "iniciante/completo/petroleo": {
+   "paginas": 201,
+   "comErro": 0,
+   "msMedio": 1665
+  },
+  "yuri/antes/leve/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1631
+  },
+  "yuri/antes/zen/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1657
+  },
+  "yuri/depois/leve/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1858
+  },
+  "yuri/depois/zen/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1818
+  },
+  "yuri/domingo/leve/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1751
+  },
+  "yuri/fim/zen/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1823
+  },
+  "yuri/antes/completo/premium/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1601
+  },
+  "yuri/depois/completo/premium/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1637
+  },
+  "yuri/fim/completo/premium/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1600
+  },
+  "iniciante/leve/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1554
+  },
+  "iniciante/zen/petroleo": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1524
+  },
+  "yuri/antes/completo/simply": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1578
+  },
+  "yuri/antes/completo/simply/energia": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1597
+  },
+  "yuri/antes/completo/pb": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1572
+  },
+  "yuri/antes/completo/sobrio": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1632
+  },
+  "yuri/antes/completo/neon": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1611
+  },
+  "yuri/antes/completo/brasa": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1646
+  },
+  "yuri/antes/completo/dourada": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1573
+  },
+  "yuri/antes/completo/petroleo/txt-xg/compacto": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1591
+  },
+  "yuri/depois/completo/neon/txt-xg/compacto": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1649
+  },
+  "yuri/antes/completo/pb/txt-xg/compacto": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1516
+  },
+  "yuri/antes/completo/dourada/txt-xg/compacto": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1520
+  },
+  "iniciante/completo/simply/txt-xg/compacto": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1446
+  },
+  "yuri/antes/completo/petroleo/livre#1E2A78": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1667
+  },
+  "yuri/antes/completo/simply/livre#F5E663": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1644
+  },
+  "yuri/depois/completo/brasa/livre#F5E663": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1562
+  },
+  "yuri/antes/completo/sobrio/livre#1E2A78": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 1621
+  },
+  "yuri/antes/completo/petroleo [dev]": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 2275
+  },
+  "yuri/depois/completo/petroleo [dev]": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 2395
+  },
+  "iniciante/completo/petroleo [dev]": {
+   "paginas": 71,
+   "comErro": 0,
+   "msMedio": 2288
+  }
+ },
+ "problemas": [
+  {
+   "tipo": "corte",
+   "detalhe": "cortado pelo contêiner (139…394 visível 139…371) div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1): section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov \"CAMINHADA · 8 SEM · 15 A 40 MIN\"",
+   "pacotes": [
+    "conteudo"
+   ],
+   "rotas": [
+    "/rotinas",
+    "/rotinas?rotina=caminhada-aos-5km",
+    "/rotinas?rotina=dos-5-aos-10",
+    "/rotinas?rotina=natacao-do-zero",
+    "/rotinas?rotina=caminhada-do-zero",
+    "/rotinas?rotina=academia-primeiro-mes",
+    "/rotinas?rotina=em-casa-sem-equipamento"
+   ],
+   "nRotas": 7,
+   "combos": [
+    "iniciante/completo/petroleo",
+    "iniciante/leve/petroleo",
+    "iniciante/zen/petroleo",
+    "iniciante/completo/simply/txt-xg/compacto",
+    "iniciante/completo/petroleo [dev]"
+   ],
+   "nCombos": 5,
+   "ocorrencias": 15
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "texto cortado na largura (56>50): div.c-scope.tela-module__DmkFWW__mini > div:nth-of-type(2) > span.c-col:nth-of-type(2) > span.c-num \"20:13\"",
+   "pacotes": [
+    "treinar-outros"
+   ],
+   "rotas": [
+    "/personalizar/tela-treino"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/neon",
+    "yuri/depois/completo/neon/txt-xg/compacto"
+   ],
+   "nCombos": 2,
+   "ocorrencias": 2
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "cortado pelo contêiner (27…124 visível 27…119) div.c.app-root > main.c-screen.c-pb > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1): main.c-screen.c-pb > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > span.c-tag.ov \"AO VIVO\"",
+   "pacotes": [
+    "social"
+   ],
+   "rotas": [
+    "/avisos"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo/txt-xg/compacto",
+    "yuri/antes/completo/pb/txt-xg/compacto",
+    "yuri/antes/completo/dourada/txt-xg/compacto"
+   ],
+   "nCombos": 3,
+   "ocorrencias": 3
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "cortado pelo contêiner (149…256 visível 149…247) section.c-card.hi:nth-of-type(1) > ul.c-g3 > li.c-col:nth-of-type(5) > span:nth-of-type(1): ul.c-g3 > li.c-col:nth-of-type(5) > span:nth-of-type(1) > span.c-tag.ov:nth-of-type(2) \"ÁLBUM 8/10\"",
+   "pacotes": [
+    "premium"
+   ],
+   "rotas": [
+    "/premium"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo/txt-xg/compacto",
+    "yuri/antes/completo/pb/txt-xg/compacto",
+    "yuri/antes/completo/dourada/txt-xg/compacto"
+   ],
+   "nCombos": 3,
+   "ocorrencias": 3
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "cortado pelo contêiner (261…368 visível 261…359) section.c-card.hi:nth-of-type(1) > ul.c-g3 > li.c-col:nth-of-type(6) > span:nth-of-type(1): ul.c-g3 > li.c-col:nth-of-type(6) > span:nth-of-type(1) > span.c-tag.ov:nth-of-type(2) \"ÁLBUM 8/10\"",
+   "pacotes": [
+    "premium"
+   ],
+   "rotas": [
+    "/premium"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/depois/completo/neon/txt-xg/compacto",
+    "yuri/antes/completo/pb/txt-xg/compacto"
+   ],
+   "nCombos": 2,
+   "ocorrencias": 2
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "cortado pelo contêiner (47…112 visível 47…108) div.c.app-root > main.c-screen.c-pb > section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1): main.c-screen.c-pb > section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1) > span.c-num:nth-of-type(1) \"5,0 km\"",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/resumo"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/neon",
+    "yuri/depois/completo/neon/txt-xg/compacto"
+   ],
+   "nCombos": 2,
+   "ocorrencias": 2
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "cortado pelo contêiner (84…112 visível 84…108) div.c.app-root > main.c-screen.c-pb > section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1): section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1) > span.c-num:nth-of-type(1) > span \"km\"",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/resumo"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/neon",
+    "yuri/depois/completo/neon/txt-xg/compacto"
+   ],
+   "nCombos": 2,
+   "ocorrencias": 2
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "sai da tela (262…393px): main.c-screen.c-pb > div.c-row.c-sb:nth-of-type(3) > div.c-col:nth-of-type(3) > span.c-num:nth-of-type(1) \"6:12/km\"",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/resumo"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/depois/completo/neon/txt-xg/compacto"
+   ],
+   "nCombos": 1,
+   "ocorrencias": 1
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "sai da tela (357…393px): div.c-row.c-sb:nth-of-type(3) > div.c-col:nth-of-type(3) > span.c-num:nth-of-type(1) > span \"/km\"",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/resumo"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/depois/completo/neon/txt-xg/compacto"
+   ],
+   "nCombos": 1,
+   "ocorrencias": 1
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "sai da tela (262…393px): main.c-screen.c-pb > div.c-row.c-sb:nth-of-type(3) > div.c-col:nth-of-type(3) > span.c-xs.c-mute:nth-of-type(2) \"Ritmo médio\"",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/resumo"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/depois/completo/neon/txt-xg/compacto"
+   ],
+   "nCombos": 1,
+   "ocorrencias": 1
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "sai da tela (286…439px): div.c.app-root > main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g \"Trio das 6h · 3 de 3\"",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/resumo"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/depois/completo/neon/txt-xg/compacto",
+    "yuri/antes/completo/pb/txt-xg/compacto",
+    "yuri/antes/completo/dourada/txt-xg/compacto"
+   ],
+   "nCombos": 3,
+   "ocorrencias": 3
+  },
+  {
+   "tipo": "corte",
+   "detalhe": "sai da tela (296…429px): main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g > span \"Trio das 6h · 3 de 3\"",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/resumo"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/depois/completo/neon/txt-xg/compacto",
+    "yuri/antes/completo/pb/txt-xg/compacto",
+    "yuri/antes/completo/dourada/txt-xg/compacto"
+   ],
+   "nCombos": 3,
+   "ocorrencias": 3
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"TRIO DAS 6H\" 109×33)",
+   "pacotes": [
+    "grupos"
+   ],
+   "rotas": [
+    "/agenda",
+    "/agenda?grupo=trio",
+    "/agenda?grupo=caminhada-ju",
+    "/agenda?grupo=corrida-praca",
+    "/agenda?grupo=vila-caminha",
+    "/agenda?grupo=corre-meriti",
+    "/agenda?grupo=raia-das-7",
+    "/agenda?grupo=ferro-cedo",
+    "/agenda?sessao=s-trio-1128",
+    "/agenda?sessao=s-trio-1201",
+    "/agenda?sessao=s-trio-1203",
+    "/agenda?sessao=s-praca-1205",
+    "/agenda?sessao=s-trio-1205"
+   ],
+   "nRotas": 13,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 119
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "8 alvos de toque < 44 px (ex.: \"Petróleo\" 30×44; \"Simply\" 30×44; \"Preto e branco\" 30×44; \"Sóbrio\" 30×44)",
+   "pacotes": [
+    "personalizacao"
+   ],
+   "rotas": [
+    "/personalizar/temas/previa",
+    "/personalizar/temas/previa?tema=petroleo",
+    "/personalizar/temas/previa?tema=simply",
+    "/personalizar/temas/previa?tema=sobrio",
+    "/personalizar/temas/previa?tema=pb",
+    "/personalizar/temas/previa?tema=neon",
+    "/personalizar/temas/previa?tema=brasa",
+    "/personalizar/temas/previa?tema=dourada"
+   ],
+   "nRotas": 8,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 70
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "2 alvos de toque < 44 px (ex.: \"CORRIDA · 8 SEM · 3X\" 175×26; \"Thiago Moura\" 81×15)",
+   "pacotes": [
+    "conteudo"
+   ],
+   "rotas": [
+    "/rotinas",
+    "/rotinas?rotina=caminhada-aos-5km",
+    "/rotinas?rotina=dos-5-aos-10",
+    "/rotinas?rotina=natacao-do-zero",
+    "/rotinas?rotina=caminhada-do-zero",
+    "/rotinas?rotina=academia-primeiro-mes",
+    "/rotinas?rotina=em-casa-sem-equipamento"
+   ],
+   "nRotas": 7,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 95
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"Corrida e caminhada\" 133×17)",
+   "pacotes": [
+    "treinar-outros"
+   ],
+   "rotas": [
+    "/personalizar/tela-treino",
+    "/personalizar/tela-treino?mod=corrida",
+    "/personalizar/tela-treino?mod=caminhada",
+    "/personalizar/tela-treino?mod=bike",
+    "/personalizar/tela-treino?mod=academia",
+    "/personalizar/tela-treino?mod=natacao"
+   ],
+   "nRotas": 6,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 60
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "4 alvos de toque < 44 px (ex.: \"OpenStreetMap\" 75×12; \"Leaflet\" 32×12; \"Ao vivo · 3 juntos\" 142×30; \"Só o grupo vê\" 120×30)",
+   "pacotes": [
+    "treinar-ao-vivo"
+   ],
+   "rotas": [
+    "/treinar/ao-vivo",
+    "/treinar/ao-vivo?sozinho=1",
+    "/treinar/ao-vivo?sessao=s-trio-1128",
+    "/treinar/ao-vivo?sessao=s-trio-1203",
+    "/treinar/ao-vivo?sessao=s-praca-1205",
+    "/treinar/ao-vivo?sessao=s-trio-1205"
+   ],
+   "nRotas": 6,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 54
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "31 alvos de toque < 44 px (ex.: \"1\" 43×46; \"2\" 43×46; \"3\" 43×46; \"4\" 43×46)",
+   "pacotes": [
+    "grupos"
+   ],
+   "rotas": [
+    "/agenda/mes"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 35
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"Terça, 18h30\" 138×25)",
+   "pacotes": [
+    "inicio"
+   ],
+   "rotas": [
+    "/"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/antes/completo/premium/petroleo",
+    "yuri/depois/completo/premium/petroleo",
+    "yuri/fim/completo/premium/petroleo"
+   ],
+   "nCombos": 26,
+   "ocorrencias": 26
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"Roger Tô ouvindo! Terça eu compenso.\" 320×34)",
+   "pacotes": [
+    "social"
+   ],
+   "rotas": [
+    "/atividades"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 30,
+   "ocorrencias": 30
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"Pular\" 32×44)",
+   "pacotes": [
+    "entrada"
+   ],
+   "rotas": [
+    "/cadastro"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 35
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "2 alvos de toque < 44 px (ex.: \"Mudar\" 41×44; \"Editar\" 37×44)",
+   "pacotes": [
+    "perfil"
+   ],
+   "rotas": [
+    "/config"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 30,
+   "ocorrencias": 30
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"Ir pro treino\" 67×15)",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/conquista"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo",
+    "yuri/depois/completo/premium/petroleo",
+    "yuri/fim/completo/premium/petroleo",
+    "yuri/antes/completo/simply",
+    "yuri/antes/completo/simply/energia",
+    "yuri/antes/completo/pb"
+   ],
+   "nCombos": 24,
+   "ocorrencias": 24
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"1 convite\" 56×16)",
+   "pacotes": [
+    "grupos"
+   ],
+   "rotas": [
+    "/grupos"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 35
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "7 alvos de toque < 44 px (ex.: \"Nível 37, grátis: Título \"Motor da Largada\", ganho\" 50×42; \"12\" 50×42; \"Nível 39, grátis: Adesivos TB3 para WhatsApp (pacote 4), gan\" 50×42; \"Nível 40, grátis: Kit Reta Final: Turbo 24 h + medalha \"Reta\" 50×42)",
+   "pacotes": [
+    "personalizacao"
+   ],
+   "rotas": [
+    "/personalizar/jogo"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/antes/completo/premium/petroleo",
+    "yuri/depois/completo/premium/petroleo",
+    "yuri/fim/completo/premium/petroleo",
+    "iniciante/leve/petroleo"
+   ],
+   "nCombos": 31,
+   "ocorrencias": 31
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"4 modelos\" 60×17)",
+   "pacotes": [
+    "personalizacao"
+   ],
+   "rotas": [
+    "/personalizar/widgets"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 35
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "4 alvos de toque < 44 px (ex.: \"Ovos 6 unidades\" 320×36; \"Tomate picado 1 e meio\" 320×36; \"Cebola picada 1 pequena\" 320×36; \"Sal, pimenta e cheiro-verde a gosto\" 320×36)",
+   "pacotes": [
+    "conteudo"
+   ],
+   "rotas": [
+    "/receitas/omelete-de-forno"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 35
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "3 alvos de toque < 44 px (ex.: \"Banana congelada 2 unidades\" 320×36; \"Morango ou frutas vermelhas 1 xícara\" 320×36; \"Aveia 2 colheres\" 320×36)",
+   "pacotes": [
+    "conteudo"
+   ],
+   "rotas": [
+    "/receitas/acai-caseiro"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 35,
+   "ocorrencias": 35
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "5 alvos de toque < 44 px (ex.: \"Ovos cozidos 2 unidades\" 320×36; \"Folhas 1 punhado\" 320×36; \"Tomate-cereja 6 unidades\" 320×36; \"Pepino em rodelas ½ unidade\" 320×36)",
+   "pacotes": [
+    "conteudo"
+   ],
+   "rotas": [
+    "/receitas/bowl-ovos"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo"
+   ],
+   "nCombos": 5,
+   "ocorrencias": 5
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "4 alvos de toque < 44 px (ex.: \"Ovo 1 unidade\" 320×36; \"Goma de tapioca 2 colheres\" 320×36; \"Folhas e tomate 1 punhado\" 320×36; \"Queijo branco 1 fatia\" 320×36)",
+   "pacotes": [
+    "conteudo"
+   ],
+   "rotas": [
+    "/receitas/crepioca"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo"
+   ],
+   "nCombos": 5,
+   "ocorrencias": 5
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "4 alvos de toque < 44 px (ex.: \"Grão-de-bico cozido 1 xícara\" 320×36; \"Arroz 1 xícara\" 320×36; \"Legumes picados 2 xícaras\" 320×36; \"Folhas 1 punhado\" 320×36)",
+   "pacotes": [
+    "conteudo"
+   ],
+   "rotas": [
+    "/receitas/bowl-graos"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo"
+   ],
+   "nCombos": 5,
+   "ocorrencias": 5
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "3 alvos de toque < 44 px (ex.: \"Ovos 2 unidades\" 320×36; \"Salada 1 prato\" 320×36; \"Pão integral 1 fatia\" 320×36)",
+   "pacotes": [
+    "conteudo"
+   ],
+   "rotas": [
+    "/receitas/omelete-salada"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo"
+   ],
+   "nCombos": 5,
+   "ocorrencias": 5
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "3 alvos de toque < 44 px (ex.: \"Frutas congeladas 1 xícara\" 320×36; \"Iogurte natural 1 pote\" 320×36; \"Aveia 1 colher\" 320×36)",
+   "pacotes": [
+    "conteudo"
+   ],
+   "rotas": [
+    "/receitas/smoothie-bowl"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo"
+   ],
+   "nCombos": 5,
+   "ocorrencias": 5
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "2 alvos de toque < 44 px (ex.: \"Ana e você\" 79×28; \"Mandar boa pro recado de Ana\" 28×28)",
+   "pacotes": [
+    "grupos"
+   ],
+   "rotas": [
+    "/grupos/trio"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo",
+    "yuri/depois/completo/premium/petroleo"
+   ],
+   "nCombos": 30,
+   "ocorrencias": 30
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "2 alvos de toque < 44 px (ex.: \"ver na agenda\" 89×16; \"Mandar boa pro recado de Jú\" 28×28)",
+   "pacotes": [
+    "grupos"
+   ],
+   "rotas": [
+    "/grupos/caminhada-ju"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo",
+    "yuri/depois/completo/premium/petroleo"
+   ],
+   "nCombos": 30,
+   "ocorrencias": 30
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"Ir pro treino\" 67×15)",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/cartao"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo",
+    "yuri/depois/completo/premium/petroleo",
+    "yuri/fim/completo/premium/petroleo",
+    "yuri/antes/completo/simply",
+    "yuri/antes/completo/simply/energia",
+    "yuri/antes/completo/pb"
+   ],
+   "nCombos": 24,
+   "ocorrencias": 24
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"Ir pro treino\" 67×15)",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/cartao/editar"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo",
+    "yuri/depois/completo/premium/petroleo",
+    "yuri/fim/completo/premium/petroleo",
+    "yuri/antes/completo/simply",
+    "yuri/antes/completo/simply/energia",
+    "yuri/antes/completo/pb"
+   ],
+   "nCombos": 24,
+   "ocorrencias": 24
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "2 alvos de toque < 44 px (ex.: \"Fazer check-in por QR\" 150×41; \"Fecha a mega Experimente uma modalidade nova\" 219×36)",
+   "pacotes": [
+    "treinar-outros"
+   ],
+   "rotas": [
+    "/treinar/natacao"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "iniciante/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo"
+   ],
+   "nCombos": 30,
+   "ocorrencias": 30
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "2 alvos de toque < 44 px (ex.: \"Trio das 6h · 3 de 3\" 126×26; \"Ir pro treino\" 67×15)",
+   "pacotes": [
+    "treinar-depois"
+   ],
+   "rotas": [
+    "/treinar/resumo"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/antes/completo/petroleo",
+    "yuri/depois/completo/petroleo",
+    "yuri/domingo/completo/petroleo",
+    "yuri/fim/completo/petroleo",
+    "yuri/antes/leve/petroleo",
+    "yuri/antes/zen/petroleo",
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/domingo/leve/petroleo",
+    "yuri/fim/zen/petroleo",
+    "yuri/antes/completo/premium/petroleo",
+    "yuri/depois/completo/premium/petroleo"
+   ],
+   "nCombos": 30,
+   "ocorrencias": 30
+  },
+  {
+   "tipo": "toque",
+   "detalhe": "1 alvos de toque < 44 px (ex.: \"Trio das 6h · aviso das 6h02\" 194×26)",
+   "pacotes": [
+    "treinar-outros"
+   ],
+   "rotas": [
+    "/treinar/surpresa"
+   ],
+   "nRotas": 1,
+   "combos": [
+    "yuri/depois/leve/petroleo",
+    "yuri/depois/zen/petroleo",
+    "yuri/depois/completo/neon/txt-xg/compacto",
+    "yuri/depois/completo/brasa/livre#F5E663"
+   ],
+   "nCombos": 4,
+   "ocorrencias": 4
+  }
+ ],
+ "paginasComProblema": [
+  {
+   "rota": "/rotinas",
+   "status": 200,
+   "urlFinal": "/rotinas",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1710,
+   "url": "/rotinas",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    }
+   ],
+   "toquesN": 2,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=caminhada-aos-5km",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=caminhada-aos-5km",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1529,
+   "url": "/rotinas?rotina=caminhada-aos-5km",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 33,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=dos-5-aos-10",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=dos-5-aos-10",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1652,
+   "url": "/rotinas?rotina=dos-5-aos-10",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 33,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=natacao-do-zero",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=natacao-do-zero",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1732,
+   "url": "/rotinas?rotina=natacao-do-zero",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 33,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=caminhada-do-zero",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=caminhada-do-zero",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1693,
+   "url": "/rotinas?rotina=caminhada-do-zero",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 33,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=academia-primeiro-mes",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=academia-primeiro-mes",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1735,
+   "url": "/rotinas?rotina=academia-primeiro-mes",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 33,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=em-casa-sem-equipamento",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=em-casa-sem-equipamento",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1636,
+   "url": "/rotinas?rotina=em-casa-sem-equipamento",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 33,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas",
+   "status": 200,
+   "urlFinal": "/rotinas",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1728,
+   "url": "/rotinas",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    }
+   ],
+   "toquesN": 2,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/leve/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=caminhada-aos-5km",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=caminhada-aos-5km",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1302,
+   "url": "/rotinas?rotina=caminhada-aos-5km",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 33,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/leve/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas",
+   "status": 200,
+   "urlFinal": "/rotinas",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1480,
+   "url": "/rotinas",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    }
+   ],
+   "toquesN": 2,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/zen/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=caminhada-aos-5km",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=caminhada-aos-5km",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1407,
+   "url": "/rotinas?rotina=caminhada-aos-5km",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 33,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/zen/petroleo",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/personalizar/tela-treino",
+   "status": 200,
+   "urlFinal": "/personalizar/tela-treino",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1438,
+   "url": "/personalizar/tela-treino",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "div.c-scope.tela-module__DmkFWW__mini > div:nth-of-type(2) > span.c-col:nth-of-type(2) > span.c-num",
+     "texto": "20:13",
+     "tipo": "texto cortado na largura (56>50)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "div.c-editbar.tela-module__DmkFWW__topo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > div.c-col.c-ctr > button.c-xs.c-mute",
+     "texto": "Corrida e caminhada",
+     "w": 133,
+     "h": 17
+    }
+   ],
+   "toquesN": 1,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/neon",
+   "pacote": "treinar-outros"
+  },
+  {
+   "rota": "/avisos",
+   "status": 200,
+   "urlFinal": "/avisos",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1466,
+   "url": "/avisos",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "main.c-screen.c-pb > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > span.c-tag.ov",
+     "texto": "AO VIVO",
+     "por": "div.c.app-root > main.c-screen.c-pb > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (27…124 visível 27…119)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [],
+   "toquesN": 0,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/petroleo/txt-xg/compacto",
+   "pacote": "social"
+  },
+  {
+   "rota": "/premium",
+   "status": 200,
+   "urlFinal": "/premium",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1712,
+   "url": "/premium",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "ul.c-g3 > li.c-col:nth-of-type(5) > span:nth-of-type(1) > span.c-tag.ov:nth-of-type(2)",
+     "texto": "ÁLBUM 8/10",
+     "por": "section.c-card.hi:nth-of-type(1) > ul.c-g3 > li.c-col:nth-of-type(5) > span:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (149…256 visível 149…247)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [],
+   "toquesN": 0,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/petroleo/txt-xg/compacto",
+   "pacote": "premium"
+  },
+  {
+   "rota": "/personalizar/tela-treino",
+   "status": 200,
+   "urlFinal": "/personalizar/tela-treino",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1535,
+   "url": "/personalizar/tela-treino",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "div.c-scope.tela-module__DmkFWW__mini > div:nth-of-type(2) > span.c-col:nth-of-type(2) > span.c-num",
+     "texto": "20:13",
+     "tipo": "texto cortado na largura (56>50)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "div.c-editbar.tela-module__DmkFWW__topo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > div.c-col.c-ctr > button.c-xs.c-mute",
+     "texto": "Corrida e caminhada",
+     "w": 138,
+     "h": 41
+    }
+   ],
+   "toquesN": 1,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/depois/completo/neon/txt-xg/compacto",
+   "pacote": "treinar-outros"
+  },
+  {
+   "rota": "/premium",
+   "status": 200,
+   "urlFinal": "/premium",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1750,
+   "url": "/premium",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "ul.c-g3 > li.c-col:nth-of-type(6) > span:nth-of-type(1) > span.c-tag.ov:nth-of-type(2)",
+     "texto": "ÁLBUM 8/10",
+     "por": "section.c-card.hi:nth-of-type(1) > ul.c-g3 > li.c-col:nth-of-type(6) > span:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (261…368 visível 261…359)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [],
+   "toquesN": 0,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/depois/completo/neon/txt-xg/compacto",
+   "pacote": "premium"
+  },
+  {
+   "rota": "/avisos",
+   "status": 200,
+   "urlFinal": "/avisos",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1705,
+   "url": "/avisos",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "main.c-screen.c-pb > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > span.c-tag.ov",
+     "texto": "AO VIVO",
+     "por": "div.c.app-root > main.c-screen.c-pb > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (28…125 visível 28…120)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [],
+   "toquesN": 0,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/pb/txt-xg/compacto",
+   "pacote": "social"
+  },
+  {
+   "rota": "/premium",
+   "status": 200,
+   "urlFinal": "/premium",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1504,
+   "url": "/premium",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "ul.c-g3 > li.c-col:nth-of-type(5) > span:nth-of-type(1) > span.c-tag.ov:nth-of-type(2)",
+     "texto": "ÁLBUM 8/10",
+     "por": "section.c-card.hi:nth-of-type(1) > ul.c-g3 > li.c-col:nth-of-type(5) > span:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (150…257 visível 150…247)"
+    },
+    {
+     "sel": "ul.c-g3 > li.c-col:nth-of-type(6) > span:nth-of-type(1) > span.c-tag.ov:nth-of-type(2)",
+     "texto": "NÍVEL 1 E 5",
+     "por": "section.c-card.hi:nth-of-type(1) > ul.c-g3 > li.c-col:nth-of-type(6) > span:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (262…360 visível 262…358)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [],
+   "toquesN": 0,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/pb/txt-xg/compacto",
+   "pacote": "premium"
+  },
+  {
+   "rota": "/avisos",
+   "status": 200,
+   "urlFinal": "/avisos",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1667,
+   "url": "/avisos",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "main.c-screen.c-pb > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > span.c-tag.ov",
+     "texto": "AO VIVO",
+     "por": "div.c.app-root > main.c-screen.c-pb > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (27…124 visível 27…119)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [],
+   "toquesN": 0,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/dourada/txt-xg/compacto",
+   "pacote": "social"
+  },
+  {
+   "rota": "/premium",
+   "status": 200,
+   "urlFinal": "/premium",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1445,
+   "url": "/premium",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "ul.c-g3 > li.c-col:nth-of-type(5) > span:nth-of-type(1) > span.c-tag.ov:nth-of-type(2)",
+     "texto": "ÁLBUM 8/10",
+     "por": "section.c-card.hi:nth-of-type(1) > ul.c-g3 > li.c-col:nth-of-type(5) > span:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (149…256 visível 149…247)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [],
+   "toquesN": 0,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/dourada/txt-xg/compacto",
+   "pacote": "premium"
+  },
+  {
+   "rota": "/rotinas",
+   "status": 200,
+   "urlFinal": "/rotinas",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1318,
+   "url": "/rotinas",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (156…457 visível 156…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 301,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 89,
+     "h": 19
+    }
+   ],
+   "toquesN": 2,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/simply/txt-xg/compacto",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=caminhada-aos-5km",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=caminhada-aos-5km",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1382,
+   "url": "/rotinas?rotina=caminhada-aos-5km",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (156…457 visível 156…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 301,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 89,
+     "h": 19
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 42,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/simply/txt-xg/compacto",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/treinar/resumo",
+   "status": 200,
+   "urlFinal": "/treinar/resumo",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1448,
+   "url": "/treinar/resumo",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "main.c-screen.c-pb > section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1) > span.c-num:nth-of-type(1)",
+     "texto": "5,0 km",
+     "por": "div.c.app-root > main.c-screen.c-pb > section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (47…112 visível 47…108)"
+    },
+    {
+     "sel": "section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1) > span.c-num:nth-of-type(1) > span",
+     "texto": "km",
+     "por": "div.c.app-root > main.c-screen.c-pb > section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (84…112 visível 84…108)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "div.c.app-root > main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g",
+     "texto": "Trio das 6h · 3 de 3",
+     "w": 126,
+     "h": 26
+    },
+    {
+     "sel": "main.c-screen.c-pb > p.c-row.c-xs > span > a.c-tsel.c-b",
+     "texto": "Ir pro treino",
+     "w": 67,
+     "h": 15
+    }
+   ],
+   "toquesN": 2,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/neon",
+   "pacote": "treinar-depois"
+  },
+  {
+   "rota": "/treinar/resumo",
+   "status": 200,
+   "urlFinal": "/treinar/resumo",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1553,
+   "url": "/treinar/resumo",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [
+    {
+     "sel": "main.c-screen.c-pb > div.c-row.c-sb:nth-of-type(3) > div.c-col:nth-of-type(3) > span.c-num:nth-of-type(1)",
+     "texto": "6:12/km",
+     "esq": 262,
+     "dir": 393
+    },
+    {
+     "sel": "div.c-row.c-sb:nth-of-type(3) > div.c-col:nth-of-type(3) > span.c-num:nth-of-type(1) > span",
+     "texto": "/km",
+     "esq": 357,
+     "dir": 393
+    },
+    {
+     "sel": "main.c-screen.c-pb > div.c-row.c-sb:nth-of-type(3) > div.c-col:nth-of-type(3) > span.c-xs.c-mute:nth-of-type(2)",
+     "texto": "Ritmo médio",
+     "esq": 262,
+     "dir": 393
+    },
+    {
+     "sel": "div.c.app-root > main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g",
+     "texto": "Trio das 6h · 3 de 3",
+     "esq": 286,
+     "dir": 439
+    },
+    {
+     "sel": "main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g > span",
+     "texto": "Trio das 6h · 3 de 3",
+     "esq": 296,
+     "dir": 429
+    }
+   ],
+   "cortes": [
+    {
+     "sel": "main.c-screen.c-pb > section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1) > span.c-num:nth-of-type(1)",
+     "texto": "5,0 km",
+     "por": "div.c.app-root > main.c-screen.c-pb > section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (43…108 visível 43…104)"
+    },
+    {
+     "sel": "section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1) > span.c-num:nth-of-type(1) > span",
+     "texto": "km",
+     "por": "div.c.app-root > main.c-screen.c-pb > section.c-card:nth-of-type(4) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (80…108 visível 80…104)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "div.c.app-root > main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g",
+     "texto": "Trio das 6h · 3 de 3",
+     "w": 152,
+     "h": 26
+    }
+   ],
+   "toquesN": 1,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/depois/completo/neon/txt-xg/compacto",
+   "pacote": "treinar-depois"
+  },
+  {
+   "rota": "/treinar/resumo",
+   "status": 200,
+   "urlFinal": "/treinar/resumo",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1500,
+   "url": "/treinar/resumo",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [
+    {
+     "sel": "div.c.app-root > main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g",
+     "texto": "Trio das 6h · 3 de 3",
+     "esq": 251,
+     "dir": 403
+    },
+    {
+     "sel": "main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g > span",
+     "texto": "Trio das 6h · 3 de 3",
+     "esq": 261,
+     "dir": 393
+    }
+   ],
+   "cortes": [],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "div.c.app-root > main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g",
+     "texto": "Trio das 6h · 3 de 3",
+     "w": 152,
+     "h": 26
+    },
+    {
+     "sel": "main.c-screen.c-pb > p.c-row.c-xs > span > a.c-tsel.c-b",
+     "texto": "Ir pro treino",
+     "w": 316,
+     "h": 40
+    }
+   ],
+   "toquesN": 2,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/pb/txt-xg/compacto",
+   "pacote": "treinar-depois"
+  },
+  {
+   "rota": "/treinar/resumo",
+   "status": 200,
+   "urlFinal": "/treinar/resumo",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 1378,
+   "url": "/treinar/resumo",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [
+    {
+     "sel": "div.c.app-root > main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g",
+     "texto": "Trio das 6h · 3 de 3",
+     "esq": 272,
+     "dir": 424
+    },
+    {
+     "sel": "main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g > span",
+     "texto": "Trio das 6h · 3 de 3",
+     "esq": 282,
+     "dir": 414
+    }
+   ],
+   "cortes": [],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "div.c.app-root > main.c-screen.c-pb > div.c-sec:nth-of-type(4) > a.c-tag.g",
+     "texto": "Trio das 6h · 3 de 3",
+     "w": 152,
+     "h": 26
+    },
+    {
+     "sel": "main.c-screen.c-pb > p.c-row.c-xs > span > a.c-tsel.c-b",
+     "texto": "Ir pro treino",
+     "w": 316,
+     "h": 40
+    }
+   ],
+   "toquesN": 2,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "yuri/antes/completo/dourada/txt-xg/compacto",
+   "pacote": "treinar-depois"
+  },
+  {
+   "rota": "/rotinas",
+   "status": 200,
+   "urlFinal": "/rotinas",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 2091,
+   "url": "/rotinas",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    }
+   ],
+   "toquesN": 2,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/petroleo [dev]",
+   "pacote": "conteudo"
+  },
+  {
+   "rota": "/rotinas?rotina=caminhada-aos-5km",
+   "status": 200,
+   "urlFinal": "/rotinas?rotina=caminhada-aos-5km",
+   "pageerror": [],
+   "consoleError": [],
+   "requisicoes": [],
+   "ms": 2197,
+   "url": "/rotinas?rotina=caminhada-aos-5km",
+   "titulo": "TB3 Move Junto",
+   "scrollW": 390,
+   "fora": [],
+   "cortes": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "por": "div.c.app-root > main.c-screen.com-barra > section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1)",
+     "tipo": "cortado pelo contêiner (139…394 visível 139…371)"
+    }
+   ],
+   "reticencias": 0,
+   "imgs": [],
+   "textos": [],
+   "toques": [
+    {
+     "sel": "section.c-card.ph:nth-of-type(1) > div.c-photo:nth-of-type(1) > div.c-row.c-sb:nth-of-type(1) > button.c-tag.ov",
+     "texto": "CAMINHADA · 8 SEM · 15 A 40 MIN",
+     "w": 255,
+     "h": 26
+    },
+    {
+     "sel": "div.c-photo:nth-of-type(1) > div.c-col:nth-of-type(2) > span.c-xs:nth-of-type(1) > a",
+     "texto": "Renata Lima",
+     "w": 72,
+     "h": 15
+    },
+    {
+     "sel": "section.tb3-sheet > div.tb3-sheet-body:nth-of-type(2) > div.c-row:nth-of-type(2) > a.c-lk",
+     "texto": "Perfil",
+     "w": 33,
+     "h": 44
+    }
+   ],
+   "toquesN": 3,
+   "hrefMortos": [],
+   "linksRuins": [],
+   "combo": "iniciante/completo/petroleo [dev]",
+   "pacote": "conteudo"
+  }
+ ]
+}

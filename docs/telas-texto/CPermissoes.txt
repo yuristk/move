@@ -1,0 +1,65 @@
+[nota: cabeçalho do fluxo: voltar, passo e progresso (o mesmo do CCadastro)]
+ {aria-label: Voltar pro cadastro} {href: CCadastro.dc.html} 
+ Passo 3 de 3 
+ {aria-label: Passo 3 de 3} 
+ Só o necessário 
+ Você escolhe o que liga. Cada item diz onde mudar depois, em Personalizar. 
+[nota: 1. localização: o cartão em destaque (o mais sensível)]
+ {aria-label: Localização durante o treino} 
+ Localização no treino 
+ Só com a sessão aberta e só pra quem treina com você. 
+ {aria-label: Localização no treino} 
+ {alt: Ana no mapa} {src: /fotos/ana.jpg} 
+ {alt: Yuri no mapa} {src: /fotos/av4.jpg} 
+ {alt: Roger no mapa} {src: /fotos/av8.jpg} 
+ Ao vivo · Trio das 6h 
+ Fechou a sessão, o mapa some na hora. 
+ Muda depois em 
+ {href: CTelaTreino.dc.html} Personalizar › Tela do treino 
+[nota: 2. avisos do grupo]
+ {aria-label: Avisos do grupo} 
+ Avisos do grupo 
+ Quando alguém marcar treino, te chamar ou abrir uma sessão. 
+ {aria-label: Avisos do grupo} 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger abriu uma sessão de corrida Trio das 6h · sábado, 6h15 · agora 
+ Muda depois em 
+ {href: CWidgets.dc.html} Personalizar › Na tela do celular 
+[nota: 3. dados de saúde: opcional, começa desligado]
+ {aria-label: Dados de saúde do celular} 
+ Saúde do celular 
+ Opcional Importa passos e treinos do celular. 
+ {aria-label: Saúde do celular} 
+ Ligada, aparece o widget Passos 
+ Só você vê. Seu XP não muda: vem de treino, nunca de permissão. 
+ Muda depois em 
+ {href: CEditarPainel.dc.html} Personalizar › Início 
+[nota: 4. câmera: só pra QR e foto do treino]
+ {aria-label: Câmera} 
+ Câmera 
+ Pra ler o QR code do amigo e tirar a foto do treino. 
+ {aria-label: Câmera} 
+ Só usada pra isso 
+ Ler QR do amigo 
+ {alt: Foto do grupo depois da prova} {src: /fotos/selfie.jpg} 
+ Foto do treino 
+ Muda depois em 
+ {href: CCartaoEditor.dc.html} Personalizar › Cartão de postar 
+[nota: privacidade]
+ {aria-label: Privacidade} 
+ Seus dados de saúde não são vendidos nem usados em propaganda. 
+ Dá pra baixar ou apagar tudo quando quiser. 
+ {href: CConfig.dc.html} Ver privacidade e ajustes 
+[nota: quem te espera + o que já é seu no passe (camada de jogo do Completo, sem XP: permissão não é moeda).
+ Presente de toda temporada (passe.json): nível 1 = figurinha Fundador T1, nível 2 = moldura Largada]
+ {aria-label: Quem te espera e o que já é seu no passe} 
+ {alt: Três amigos correndo juntos ao amanhecer} {src: /fotos/hero.jpg} 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} 
+ Roger e Ana já tão te esperando no Trio das 6h 
+ Sábado, 6h15 · Praça do Pacificador 
+ {aria-label: Figurinha Fundador T1, já é sua} T1 
+ Passe da temporada 
+ Níveis 1 e 2 já são seus 
+ Figurinha Fundador e moldura Largada , já no seu perfil 
+ {aria-label: Você já está no nível 2 do passe} 2 
+ {href: CPainel.dc.html} Entrar no app

@@ -1,0 +1,83 @@
+[nota: mapa da rota (desenhado com as cores do tema; some no fundo em cima e embaixo)]
+ {aria-label: Voltar pro Início} {href: CPainel.dc.html} 
+ Só o grupo vê 
+ {alt: Yuri} {src: /fotos/av4.jpg} {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} 
+ Chegada 
+[nota: título e o que fechou hoje]
+ Sábado, 28 nov · 6h15 · Corrida em grupo 
+ Treino fechado. 
+ 5 semanas seguidas 
+ Desafio 4 de 4 feito 
+[nota: os números do treino]
+ 5,0 km Distância 
+ 31:02 Tempo 
+ 6:12 /km Ritmo médio 
+[nota: ajuste desta tela: quais números e blocos aparecem no resumo (abre uma folha aqui mesmo)]
+ Escolher o que aparece no resumo 
+[nota: parciais por km]
+ {aria-label: Parciais por km} 
+ Parciais por km Melhor: km 5 em 5:48 
+ Terminou mais forte · 1 parada · 24 m de subida 
+ {aria-label: Parciais: km 1 em 6:31, km 2 em 6:18, km 3 em 6:24, km 4 em 6:01 e km 5 em 5:48, o mais rápido. Média 6:12} 
+ média 6:12 
+ 6:31 km 1 
+ 6:18 km 2 
+ 6:24 km 3 
+ 6:01 km 4 
+ 5:48 km 5 
+[nota: quem treinou junto: presença em destaque; o ritmo de cada um fica miúdo e só o grupo vê (sem ranking)]
+ Quem treinou junto Trio das 6h · 3 de 3 
+ {alt: Yuri} {src: /fotos/av4.jpg} 
+ Você 6:12/km · chegou com a Ana 
+ {alt: Ana} {src: /fotos/ana.jpg} {alt: Roger} {src: /fotos/av8.jpg} mandaram boa 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Ana 6:11/km · chegou com você 
+ {aria-label: Mandar boa pra Ana} Boa! 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger 6:04/km · esperou o trio 
+ {aria-label: Você já mandou boa pro Roger} Mandou 
+ O ritmo de cada um só o grupo vê. Sem ranking: aqui conta quem apareceu. 
+[nota: camada de jogo (modo Completo): o pico da tela]
+ {aria-label: XP deste treino} 
+ XP deste treino {href: CConquista.dc.html} Ver a comemoração 
+ +270 
+ XP 
+ 6.890 XP na temporada +690 nesta semana 
+ +100 treino feito 
+ +50 junto 
+ +80 desafio 4/4 
+ +40 sequência 
+[nota: passe da temporada: subiu do 39 pro 40, o marco Reta Final (só o que ele ganhou, na trilha grátis)]
+ {aria-label: Passe da temporada: subiu do nível 39 pro nível 40} 
+ 39 
+ Nível 40 
+ Subiu no passe · marco do nível 40 
+ Reta Final 
+ {aria-label: 190 de 230 XP no nível 40 do passe. As missões prontas somam 150 e passam pro nível 41} 
+ 41 
+ 190 / 230 XP no nível 40 faltam 40 pro 41 
+ {href: CPasse.dc.html} 
+ Liberou Turbo 24 h + medalha Pronto pra abrir no Passe 
+ {href: CMissoes.dc.html} 
+ Missões prontas: +150 XP Nível 41 e figurinha Sol de Dezembro 
+[nota: como foi pra você (só você vê)]
+ {aria-label: Como foi pra você} 
+ Como foi pra você? Só você vê 
+ {aria-label: Como foi pra você} 
+ Leve 
+ Moderado 
+ Puxado 
+ Anotação (opcional) 
+[nota: cartão pra postar: o post é sobre o grupo (sem XP nem nível)]
+ {aria-label: Cartão pra postar} 
+ {aria-label: Prévia do cartão: selfie do trio, 5,0 km e 5 semanas seguidas} 
+ {src: /fotos/selfie.jpg} 
+ 5,0 km 
+ Bora postar? 
+ Selfie do trio e 5,0 km juntos. XP e nível ficam só com você. 
+ {href: CCartaoEditor.dc.html} Criar cartão 
+ {href: CCartaoEditor.dc.html} Trocar modelo · Foto do grupo 
+[nota: dica da Ana depois da corrida]
+ {href: CDica.dc.html} 
+ {alt: Ana, nutricionista} {src: /fotos/ana.jpg} 
+ Dica da Ana · pós-corrida Ver a dica deste treino Orientação geral, não substitui consulta.

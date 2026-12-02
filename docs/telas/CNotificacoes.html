@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Avisos</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 1800px; padding-top: 28px">
+
+  <!-- cabeçalho de tela interna: voltar, título com os novos, marcar como lidos e o atalho pros ajustes de avisos -->
+  <div class="c-hd" style="align-items: flex-end">
+    <a class="c-bk" href="CPainel.dc.html" aria-label="Voltar pro Início"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <div class="c-col c-f1" style="gap: 2px"><span class="c-lbl" style="color: var(--c-sel-t)">3 novos</span><h1 class="c-d c-h1">Avisos</h1></div>
+    <button type="button" class="c-lk" style="align-self: center">Marcar como lidos</button>
+    <a class="c-icobtn sm" href="CConfig.dc.html" aria-label="Ajustes dos avisos: tipos, horário de silêncio e som" style="background: transparent; align-self: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"></path><circle cx="15" cy="7" r="2.2"></circle><circle cx="9" cy="17" r="2.2"></circle></svg></a>
+  </div>
+
+  <!-- AGORA 1: treino surpresa (o cartão em destaque da tela). Sem cronômetro: registro com foto até 23h59, +30 fixo -->
+  <section class="c-card hi" aria-label="Treino surpresa do Trio das 6h, aviso das 6h02. Dá pra registrar com foto até 23h59" style="gap: 10px">
+    <div class="c-row" style="gap: 8px">
+      <span class="c-tag g"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg>Treino surpresa</span>
+      <span class="c-row c-xs c-mute c-f1" style="gap: 6px"><i class="c-dot" role="img" aria-label="Novo" style="background: var(--c-sel)"></i>6h02</span>
+      <span class="c-xptag">+30 XP</span>
+      <button type="button" aria-label="Ajustar avisos de treino surpresa" aria-haspopup="true" aria-expanded="false" style="width: 44px; height: 44px; margin: -10px -12px -10px -4px; border: 0; background: none; color: var(--c-mute); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+    </div>
+    <div class="c-col" style="gap: 3px">
+      <h2 class="c-d c-h3">Surpresa do Trio: uma foto do treino de hoje</h2>
+      <p class="c-sm c-mute">Sem cronômetro: dá pra registrar até 23h59.</p>
+    </div>
+    <div class="c-row" role="group" aria-label="Roger registrou às 6h02 e a Ana às 6h03. Falta você, até 23h59" style="gap: 12px">
+      <span class="c-row" style="gap: 6px">
+        <span style="position: relative; display: flex"><img class="c-av m g" src="/fotos/av8.jpg" alt="Roger, registrou às 6h02"><span aria-hidden="true" style="position: absolute; right: -3px; bottom: -3px; width: 20px; height: 20px; border-radius: 50%; background: var(--c-grp); color: var(--c-grp-ink); border: 2px solid var(--c-card); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span></span>
+        <span style="position: relative; display: flex"><img class="c-av m g" src="/fotos/ana.jpg" alt="Ana, registrou às 6h03"><span aria-hidden="true" style="position: absolute; right: -3px; bottom: -3px; width: 20px; height: 20px; border-radius: 50%; background: var(--c-grp); color: var(--c-grp-ink); border: 2px solid var(--c-card); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span></span>
+        <span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 50%; border: 2px dashed var(--c-line2); color: var(--c-mute); display: flex; align-items: center; justify-content: center; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg></span>
+      </span>
+      <span class="c-sm c-f1"><b>Roger e Ana já registraram.</b> <span class="c-mute">Falta você.</span></span>
+    </div>
+    <a class="c-btn" href="CSurpresa.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg>Registrar</a>
+  </section>
+
+  <!-- AGORA 2: sessão aberta pelo Roger (ao vivo). Foto em retrato à esquerda -->
+  <section class="c-card ph" aria-label="Ao vivo agora: Roger abriu a sessão da corrida das 6h15 do Trio das 6h" style="flex-direction: row">
+    <div class="c-photo" style="width: 100px; border: 0; border-radius: 0; --c-photo-ov: linear-gradient(180deg, rgba(5,13,18,.5) 0%, rgba(5,13,18,0) 38%)">
+      <img src="/fotos/casal.jpg" alt="Dupla correndo junto sob o viaduto" style="object-position: 46% center">
+      <span class="c-tag ov" style="position: absolute; top: 10px; left: 8px; height: 24px; padding: 0 8px; gap: 6px"><i class="c-dot live"></i>Ao vivo</span>
+    </div>
+    <div class="c-col c-f1" style="padding: 12px 14px 14px; gap: 5px">
+      <div class="c-row" style="gap: 6px">
+        <span class="c-row c-xs c-mute c-f1" style="gap: 6px"><i class="c-dot" role="img" aria-label="Novo" style="background: var(--c-sel)"></i>Sessão · há 2 min</span>
+        <button type="button" aria-label="Ajustar avisos de sessão ao vivo" aria-haspopup="true" aria-expanded="false" style="width: 44px; height: 44px; margin: -12px -12px -12px 0; border: 0; background: none; color: var(--c-mute); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+      </div>
+      <span class="c-d c-h2">Roger abriu a sessão</span>
+      <span class="c-xs c-mute">Corrida das 6h15 · <b class="c-ta">até +270 XP</b></span>
+      <div class="c-row" style="gap: 8px; margin-top: 2px">
+        <span class="c-stk"><img class="c-av xs" src="/fotos/av8.jpg" alt="Roger, na sessão" style="border-color: var(--c-live)"><img class="c-av xs" src="/fotos/ana.jpg" alt="Ana, tô indo" style="border-style: dashed; opacity: .6"><img class="c-av xs" src="/fotos/av4.jpg" alt="Você, ainda fora" style="border-style: dashed; opacity: .6"></span>
+        <span class="c-xs"><b class="c-tl">1 de 3</b> <span class="c-mute">· Ana tá indo</span></span>
+      </div>
+      <a class="c-btn sec sm in" href="CEntrar.dc.html" style="margin-top: 3px; padding: 0 12px">Entrar na sessão<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+      <span class="c-row c-xs c-mute" style="gap: 6px"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Localização só na sessão</span>
+    </div>
+  </section>
+
+  <!-- PRA RESPONDER -->
+  <div class="c-sec"><h2 class="c-st">Te chamaram</h2><span class="c-tag">2 convites</span></div>
+
+  <section class="c-card" aria-label="Convite da Ana pra academia, terça 18h30">
+    <button type="button" aria-label="Ajustar avisos de convite pra treino" aria-haspopup="true" aria-expanded="false" style="width: 44px; height: 44px; position: absolute; top: 6px; right: 4px; border: 0; background: none; color: var(--c-mute); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+    <div class="c-row" style="gap: 12px; align-items: flex-start">
+      <img class="c-av m g" src="/fotos/ana.jpg" alt="Ana">
+      <div class="c-col c-f1" style="gap: 3px">
+        <span class="c-row c-xs c-mute" style="gap: 6px"><i class="c-dot" role="img" aria-label="Novo" style="background: var(--c-sel)"></i>Convite · há 40 min</span>
+        <span class="c-b c-lg">Ana te chamou pra treinar</span>
+        <span class="c-row" style="gap: 8px"><span class="c-tag">Academia</span><span class="c-sm c-b">Terça, 18h30</span></span>
+        <span class="c-row c-xs" style="gap: 6px; margin-top: 3px"><img class="c-av xs g" src="/fotos/av8.jpg" alt="Roger"><span><b>Roger</b> <span class="c-mute">já vai · confirmar vale</span> <b class="c-ta">+10 XP</b></span></span>
+      </div>
+    </div>
+    <div class="c-g2" style="gap: 8px">
+      <button type="button" class="c-btn sec sm in" aria-pressed="false">Eu vou</button>
+      <button type="button" class="c-btn sec sm in" aria-pressed="false">Não dá</button>
+    </div>
+  </section>
+
+  <section class="c-card ph" aria-label="Roger te convidou pro grupo Corrida da Praça" style="flex-direction: row">
+    <div class="c-photo" style="width: 100px; border: 0; border-radius: 0; --c-photo-ov: linear-gradient(90deg, rgba(5,13,18,0) 60%, rgba(5,13,18,.3) 100%)">
+      <img src="/fotos/grupo.jpg" alt="Grupo correndo junto na areia" style="object-position: 36% center">
+    </div>
+    <div class="c-col c-f1" style="padding: 12px 14px 14px; gap: 5px">
+      <div class="c-row" style="gap: 6px">
+        <span class="c-row c-xs c-mute c-f1" style="gap: 6px"><img class="c-av xs g" src="/fotos/av8.jpg" alt="Roger"><span><b style="color: var(--c-text)">Roger</b> te chamou · ontem</span></span>
+        <button type="button" aria-label="Ajustar avisos de convite pra grupo" aria-haspopup="true" aria-expanded="false" style="width: 44px; height: 44px; margin: -12px -12px -12px 0; border: 0; background: none; color: var(--c-mute); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+      </div>
+      <span class="c-d c-h2">Corrida da Praça</span>
+      <span class="c-row c-xs" style="gap: 6px"><span class="c-stk"><img class="c-av xs" src="/fotos/av9.jpg" alt="Marcos"><img class="c-av xs" src="/fotos/av5.jpg" alt="Duda"><img class="c-av xs" src="/fotos/av10.jpg" alt="Lucas"></span><span class="c-mute">14 pessoas · sábados, 6h</span></span>
+      <div class="c-row c-wrap" style="gap: 0 10px; margin-top: 4px">
+        <button type="button" class="c-btn sec sm in" style="padding: 0 12px">Entrar no grupo</button>
+        <a class="c-lk" href="CGrupos.dc.html">Ver grupo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTA SEMANA -->
+  <div class="c-sec"><h2 class="c-st">Esta semana</h2></div>
+
+  <!-- lembrete do desafio + a chama do grupo -->
+  <section class="c-card" aria-label="Lembrete do desafio do Trio das 6h: 3 de 4 treinos, até domingo" style="gap: 10px">
+    <button type="button" aria-label="Ajustar avisos de lembrete do desafio" aria-haspopup="true" aria-expanded="false" style="width: 44px; height: 44px; position: absolute; top: 6px; right: 4px; border: 0; background: none; color: var(--c-mute); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+    <a class="c-row" href="CDesafios.dc.html" style="gap: 12px; align-items: flex-start; padding-right: 30px">
+      <span class="c-lico g"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4c0 3 1 4 3 4M17 6h3c0 3-1 4-3 4M12 14v4M8 20h8"></path></svg></span>
+      <div class="c-col c-f1" style="gap: 2px">
+        <span class="c-xs c-mute">Lembrete · ontem, 20h</span>
+        <span class="c-b c-lg">Falta 1 treino pro 4/4</span>
+        <span class="c-xs c-mute">Desafio do Trio das 6h · até domingo</span>
+      </div>
+    </a>
+    <div class="c-row" style="gap: 12px">
+      <div class="c-steps c-f1" role="img" aria-label="Segunda em grupo, quarta sozinho, quinta em grupo, falta 1"><i></i><i class="s"></i><i></i><i class="nx"></i></div>
+      <span class="c-num c-tg" style="font-size: calc(32px * var(--c-dz) * var(--c-fs))">3<span style="font-size: .6em; color: var(--c-mute)">/4</span></span>
+    </div>
+    <div class="c-row" style="gap: 8px">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color: var(--c-fire)"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg>
+      <span class="c-sm c-f1">Fecha hoje e vira <b class="c-tf">5 semanas</b></span>
+      <span class="c-tag a">+80 XP</span>
+    </div>
+  </section>
+
+  <!-- prêmio do passe liberado (só a trilha grátis: aviso nunca fala de Premium) + o próximo prêmio grátis -->
+  <section class="c-card" aria-label="Passe da temporada: prêmio do nível 39 liberado na quinta" style="gap: 10px">
+    <div class="c-row" style="gap: 14px; align-items: flex-start">
+      <div class="c-fig a sm" role="img" aria-label="Adesivos TB3 pra WhatsApp, pacote 4, do nível 39 do passe" style="margin: 6px 0 0 2px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6.5A2.5 2.5 0 0 1 7.5 4h9A2.5 2.5 0 0 1 19 6.5V13l-6 6H7.5A2.5 2.5 0 0 1 5 16.5z"></path><path d="M19 13h-3.5a2.5 2.5 0 0 0-2.5 2.5V19"></path><path d="M9 12.2c.9.9 2.4 1 3.4.3"></path><path d="M9.2 9h.01M14.2 9h.01"></path></svg></div>
+      <div class="c-col c-f1" style="gap: 3px">
+        <div class="c-row" style="gap: 6px">
+          <span class="c-row c-xs c-mute c-f1" style="gap: 6px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"></path><path d="M14 7v2M14 12v1M14 16v1"></path></svg>Passe · quinta</span>
+          <button type="button" aria-label="Ajustar avisos do passe" aria-haspopup="true" aria-expanded="false" style="width: 44px; height: 44px; margin: -12px -12px -12px 0; border: 0; background: none; color: var(--c-mute); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+        </div>
+        <span class="c-d c-h2">Nível 39: prêmio liberado</span>
+        <span class="c-sm c-mute"><b style="color: var(--c-text)">Adesivos TB3 pra WhatsApp</b> (pacote&nbsp;4). Todo mundo no 39 ganha.</span>
+      </div>
+    </div>
+    <a class="c-row" href="CPasse.dc.html" aria-label="Próximo prêmio grátis: nível 40, Reta Final, Turbo 24 horas e medalha. 110 de 190 XP, faltam 80. Ver o passe" style="gap: 12px; min-height: 56px; margin: -4px calc(var(--c-pad) * -1) calc(var(--c-pad) * -1); padding: 8px var(--c-pad) 10px; border-top: var(--c-bw) solid var(--c-div)">
+      <span class="c-col c-f1" style="gap: 6px">
+        <span class="c-xs"><span class="c-mute">Grátis no 40 ★ Reta Final:</span> <b>Turbo 24 h + medalha</b></span>
+        <span class="c-row" style="gap: 8px"><span class="c-xp c-f1" aria-hidden="true"><i style="width: 58%"></i></span><span class="c-xs c-tn"><b>110</b><span class="c-mute">/190 · faltam 80</span></span></span>
+      </span>
+      <svg class="c-chev" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+    </a>
+  </section>
+
+  <!-- o resto da semana: lista curta. Cada aviso tem o seu ajuste por tipo (⋯) -->
+  <div class="c-list" aria-label="Outros avisos da semana">
+    <div class="c-li" style="cursor: default">
+      <a class="c-row c-f1" href="CResgate.dc.html" aria-label="Encontro TB3 amanhã, domingo, às 7h numa praça de Nova Iguaçu, com treino conduzido por profissional com CREF. Dá pra retirar a pulseira preta levando documento com foto. Vale 100 XP do encontro e 150 da mega missão" style="gap: 12px; min-height: 44px">
+        <span class="c-lico g"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
+        <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Amanhã, 7h: encontro TB3</span><span class="c-xs c-mute">Pulseira: leve documento com foto</span></span>
+      </a>
+      <button type="button" aria-label="Ajustar avisos de encontro e prêmio pra retirar" aria-haspopup="true" aria-expanded="false" style="width: 44px; height: 44px; margin-right: -12px; border: 0; background: none; color: var(--c-mute); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+    </div>
+    <div class="c-li" style="cursor: default">
+      <a class="c-row c-f1" href="CCartao.dc.html" aria-label="Conquista do grupo, domingo: Trio das 6h com 4 semanas seguidas, mais 40 XP. Compartilhar" style="gap: 12px; min-height: 44px">
+        <span class="c-lico f"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg></span>
+        <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Trio: 4 semanas!</span><span class="c-xs"><span class="c-mute">Domingo ·</span> <span class="c-tsel c-b">Compartilhar</span></span></span>
+        <span class="c-tag a">+40 XP</span>
+      </a>
+      <button type="button" aria-label="Ajustar avisos de conquista" aria-haspopup="true" aria-expanded="false" style="width: 44px; height: 44px; margin-right: -12px; border: 0; background: none; color: var(--c-mute); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+    </div>
+    <div class="c-li" style="cursor: default">
+      <a class="c-row c-f1" href="CDica.dc.html" aria-label="Dica nova da Ana, sexta: o que comer antes de correr cedo. Ler a dica" style="gap: 12px; min-height: 44px">
+        <span style="position: relative; flex: none; width: 44px; height: 44px"><img src="/fotos/acai.jpg" alt="" style="width: 44px; height: 44px; border-radius: 12px; object-fit: cover; object-position: center 70%; display: block"><img class="c-av xs g" src="/fotos/ana.jpg" alt="" style="position: absolute; right: -5px; bottom: -5px; border-color: var(--c-card)"></span>
+        <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Dica nova: antes de correr cedo</span><span class="c-xs c-mute">Ana · sexta · orientação geral, não substitui consulta.</span></span>
+      </a>
+      <button type="button" aria-label="Ajustar avisos de dica nova" aria-haspopup="true" aria-expanded="false" style="width: 44px; height: 44px; margin-right: -12px; border: 0; background: none; color: var(--c-mute); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+    </div>
+    <!-- reações: o ajuste por tipo aberto (silenciar esse tipo e horário de silêncio) -->
+    <div class="c-li" style="cursor: default; flex-wrap: wrap; border-bottom: 0; padding-bottom: 12px">
+      <a class="c-row c-f1" href="CFeed.dc.html" aria-label="Roger e Ana mandaram boa no seu treino de academia de quarta: Tamo junto, parceiro" style="gap: 12px; min-height: 44px">
+        <span style="position: relative; flex: none; width: 44px; height: 40px"><img class="c-av s g" src="/fotos/av8.jpg" alt="" style="position: absolute; left: 0; top: 0"><img class="c-av s g" src="/fotos/ana.jpg" alt="" style="position: absolute; left: 16px; top: 12px"></span>
+        <span class="c-col c-f1" style="gap: 2px"><span class="c-b">Roger e Ana mandaram boa</span><span class="c-xs c-mute">“Tamo junto, parceiro!” · quarta</span></span>
+      </a>
+      <button type="button" aria-label="Ajustar avisos de reação" aria-haspopup="true" aria-expanded="true" style="width: 44px; height: 44px; margin-right: -8px; border: 0; background: var(--c-sel-soft); color: var(--c-sel-t); display: flex; align-items: center; justify-content: center; border-radius: 50%; cursor: pointer; flex: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"></circle><circle cx="12" cy="12" r="1.8"></circle><circle cx="19" cy="12" r="1.8"></circle></svg></button>
+      <div role="group" aria-label="Ajustes dos avisos de reação" style="flex-basis: 100%; margin-top: 4px; padding: 6px 12px 0; border-radius: var(--c-r2); background: var(--c-card2); display: flex; flex-direction: column">
+        <div class="c-row" style="gap: 10px; min-height: 50px; border-bottom: var(--c-bw) solid var(--c-div)">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 9.4-4.9M18 11v5l2 2H8M10 21h4M3 3l18 18"></path></svg>
+          <span class="c-col c-f1" style="gap: 1px"><span class="c-sm c-b">Silenciar reações</span><span class="c-xs c-mute">Ficam só aqui na lista, sem tocar</span></span>
+          <button type="button" class="c-sw on" aria-pressed="true" aria-label="Silenciar avisos de reação"></button>
+        </div>
+        <div class="c-row" style="gap: 10px; min-height: 46px">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+          <span class="c-sm c-f1"><b>Horário de silêncio</b> <span class="c-mute">22h às 6h</span></span>
+          <a class="c-lk" href="CConfig.dc.html">Mudar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1800}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

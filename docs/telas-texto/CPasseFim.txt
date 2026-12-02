@@ -1,0 +1,75 @@
+[nota: foto do trio sangrando no topo e sumindo no fundo do tema; texto branco só onde a foto está escurecida]
+ {alt: Roger, Ana e Yuri correndo juntos ao amanhecer} {src: /fotos/hero.jpg} 
+ Temporada 1 · encerrada 
+ {aria-label: Fechar e voltar pro Início} {href: CPainel.dc.html} 
+ Seg, 28 dez · a Largada acabou ontem 
+[nota: 1. o pico: a figurinha que fecha o álbum e o "Fechei a T1"]
+ {aria-label: Figurinha Fechei a T1, a 16 de 16: fecha o Álbum da Temporada} 
+ #16 
+ Fechei a T1 
+ Nível 50 em 21 dez, 6 dias antes do fim. Brabo, Yuri! 
+[nota: 2. a temporada em números: presença, nunca velocidade]
+ {aria-label: Sua Temporada 1 em números: 41 treinos validados, 29 em grupo, 3 encontros TB3 e 9 semanas seguidas de sequência com o Trio das 6h} 
+ 41 treinos 
+ 29 em grupo 
+ 3 encontros 
+ {aria-label: 9 semanas seguidas de sequência com o Trio das 6h} 9 semanas 
+[nota: 3. o passe fechado: nível 50 e a 1ª estrela da trilha extra, com o fim da faixa (grátis em cima, régua embaixo)]
+ {aria-label: Nível 50 de 50 no passe} Nível 50 
+ Passe · Temporada 1 
+ Trilha fechada 
+ 9.780 XP · 50 de 50 + 1 estrela extra 
+ {aria-label: Ver a trilha inteira no Passe. Níveis 48, 49 e 50, todos ganhos: ícone do app Largada, cartão de story Fechando a T1 e o marco Fechei a T1. Depois, a estrela 1 da trilha extra, onde você terminou, que virou um Turbo de presente pra Jú} {href: CPasse.dc.html} 
+[nota: 48]
+ Ícone 
+ Ganho 
+ 48 
+[nota: 49]
+ Cartão 
+ Ganho 
+ 49 
+[nota: 50 ★ Fechei a T1: marco ganho]
+ Fechei 
+ {src: /fotos/selfie.jpg} 
+ 16/16 
+ Fechei a T1 
+ Ganho 
+ 50 
+[nota: ★1 da trilha extra: onde o Yuri terminou (virou Turbo de presente pra Jú)]
+ Até aqui 
+ {src: /fotos/av6.jpg} 
+ Estrela 1 
+ Turbo pra Jú 
+ {src: /fotos/av4.jpg} 
+[nota: ★2: a trilha extra continuava]
+ Estrela 2 
+ Trilha extra: ★1 em 26 dez 
+ {aria-label: Ver a trilha inteira no Passe} {href: CPasse.dc.html} Ver a trilha 
+[nota: 4. o que fica pra sempre: só o que ele ganhou (nada de Premium no resumo)]
+ Fica pra sempre 50 prêmios grátis 
+ {aria-label: O que você levou da Temporada 1} 
+ 14 
+ 15 
+ Álbum completo 16 de 16 + a moldura 
+ Fechou a T1 
+ 6 títulos + medalha Reta Final 
+ {aria-label: 2 temas e 4 paletas: os temas Sóbrio e Neon e as paletas Sol das 6h, Maré, Noite na Praça e Fim de Ano. Usar no app} {href: CPersonalizar.dc.html} 
+ Aa 
+ Aa 
+ 2 temas e 4 paletas Sóbrio e Neon na conta 
+ 3 fora do app Pulseira, aula, academia 
+ Patente Coração do Bonde · nunca zera 
+[nota: 5. Mural da Temporada: só entra quem quiser (nada pré-marcado)]
+ Nome no Mural da Temporada A lista de quem fechou. Se quiser. 
+[nota: 6. prévia da T2, com o que recomeça e o benefício de quem fechou em linha discreta]
+ {alt: Grupo de seis amigos correndo juntos na areia} {src: /fotos/grupo.jpg} 
+ Próxima · Temporada 2 
+ Verão na Baixada 
+ 4 jan a 28 mar 2027 · 12 semanas 
+ Recomeça seg, 4 jan: o nível do passe volta pro 1, e o 1 e o 2 já vêm ganhos. 
+ Encontros às 7h , por causa do calor. Antes, dom, 3 jan: Aulão de Ano Novo, aberto a todos. 
+ Por fechar a T1: Passe da T2 por R$ 39,90 e o direito de comprar a camisa Fecha-Trilha. 
+[nota: 7. compartilhar (o único botão cheio) e ver a T2]
+ {href: CCartao.dc.html} Compartilhar 
+ {aria-label: Ver a Temporada 2, Verão na Baixada} {href: CPasse.dc.html} Ver a T2 
+ O cartão sai com a foto do Trio e a figurinha 16/16

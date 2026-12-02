@@ -1,0 +1,97 @@
+[nota: cabeçalho: voltar pro Início, título e o atalho discreto pra ajustar o feed]
+ {aria-label: Voltar pro Início} {href: CPainel.dc.html} 
+ Atividades O que o seu pessoal fez essa semana 
+ {aria-label: Ajustar o feed: filtros salvos, silenciados e o que aparece no card} {href: #ajustar-feed} 
+[nota: filtros: os três de sempre + os que você salvou (marcador) + salvar o de agora]
+ {aria-label: Filtrar atividades} 
+ Todos 
+ Meus grupos 
+ Só eu 
+ {aria-label: Filtro salvo: Trio das 6h} Trio das 6h 
+ {aria-label: Filtro salvo: só corridas} Só corridas 
+ Salvar filtro 
+[nota: quem treinou essa semana: soma, nunca ranking]
+ {aria-label: Quem treinou essa semana} 
+ {alt: Você, Yuri} {src: /fotos/av4.jpg} {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} {alt: Jú} {src: /fotos/av6.jpg} 
+ Treinaram essa semana 14 treinos somados 
+ {aria-label: Chamar alguém pro grupo} {href: CGrupo.dc.html} 
+ Hoje 
+[nota: 1. a corrida das 6h15 (o destaque da tela): mapa, números, passe no nível 40, reações]
+ {aria-label: Corrida em grupo do Trio das 6h, hoje às 6h15} 
+ {alt: Roger} {src: /fotos/av8.jpg} {alt: Ana} {src: /fotos/ana.jpg} {alt: Yuri} {src: /fotos/av4.jpg} 
+ Roger, Ana e você 6h15 · Trio das 6h · Corrida 
+ {aria-label: Opções do post: esconder o mapa, a foto ou os números} 
+ Praça do Pacificador 
+ Em grupo 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av4.jpg} 
+ 5,0 km juntos 
+ +270 XP 
+ 31:02 tempo 
+ 6:12 min/km 
+ 5 semanas seguidas 
+[nota: camada de jogo (Completo): o passe subiu pro 40 (só o que ele ganhou, trilha grátis) e de onde veio o XP]
+ {aria-label: Passe da temporada: você chegou ao nível 40, Reta Final, e liberou o Turbo 24 horas e a medalha Reta Final. Faltam 40 XP pro nível 41. Ver o resumo do treino} {href: CResumoTreino.dc.html} 
+ 40 
+ Passe · subiu pro nível 40 
+ Reta Final 
+ Liberou Turbo 24 h + medalha 
+ {src: /fotos/av6.jpg} {src: /fotos/av5.jpg} {src: /fotos/av9.jpg} 
+ Jú, Duda e Marcos mandaram boa 
+ {aria-label: Comentar, 2 comentários} 2 
+ {aria-label: Postar o cartão do treino} {href: CCartao.dc.html} 
+[nota: 2. conquista do trio: o desafio da semana fechou (4/4 cada) e a sequência foi pra 5; prêmio do modo Completo]
+ {aria-label: Trio das 6h fechou o desafio da semana: 4 treinos cada. Sequência do grupo em 5 semanas} 
+ Desafio fechado +80 XP cada 
+ Roger, Ana e você : 4 treinos cada 
+ Trio das 6h · sequência em 5 semanas 
+ {aria-label: Desafio do Trio: 4 de 4 treinos para cada um} 
+ {aria-label: Mandar boa pro Roger e pra Ana} Boa! 
+ {src: /fotos/av6.jpg} {src: /fotos/av9.jpg} 
+ Jú e Marcos mandaram boa 
+ Essa semana 
+[nota: 3. Roger sozinho (cor do sozinho)]
+ {aria-label: Corrida do Roger, sozinho, na sexta} 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger Sexta, 6h20 · sozinho 
+ +100 XP 
+ {aria-label: Opções do post do Roger: silenciar o Roger ou silenciar corridas sozinho} 
+ 5,0 km 
+ 29:50 tempo · 5:58 min/km 
+ {aria-label: Mandar boa pro Roger} Boa! 
+ {src: /fotos/av5.jpg} {src: /fotos/ana.jpg} 
+ Duda e Ana mandaram boa 
+ {aria-label: Comentar no post do Roger} 
+[nota: 4. Ana e você na academia (foto, em grupo); o Yuri já mandou boa pra Ana]
+ {aria-label: Academia da Ana com você, na quarta} 
+ {alt: Ana} {src: /fotos/ana.jpg} {alt: Yuri} {src: /fotos/av4.jpg} 
+ Ana e você Quarta, 18h30 · Academia 
+ {aria-label: Opções do post da Ana: silenciar a Ana ou silenciar treinos de academia} 
+ {alt: Ana e Yuri virando pneu na academia} {src: /fotos/academia.jpg} 
+ Dia de perna 
+ Em grupo 
+ 50 min de treino 
+ +150 XP 
+ “Dia de perna. O Roger faltou e vai ouvir.” 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger Tô ouvindo! Terça eu compenso. 
+ Mandou 
+ {src: /fotos/av8.jpg} {src: /fotos/av5.jpg} 
+ Roger e Duda também 
+ {aria-label: Comentar no post da Ana, 5 comentários} 5 
+ Você viu tudo da semana 
+ {href: CEvolucao.dc.html} Semanas anteriores 
+[nota: ponto de personalização da tela: o que aparece no card, filtros salvos, silenciados]
+ {aria-label: Ajustar o feed} 
+ Ajustar o feed Voltar ao padrão 
+ No card, mostrar Só muda o que você vê 
+ {aria-label: O que aparece no card} 
+ Mapa 
+ Foto 
+ Números 
+ Silenciados · 2 Lucas e os avisos de nível do passe. Ninguém é avisado. 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

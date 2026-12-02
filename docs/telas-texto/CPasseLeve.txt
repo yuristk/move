@@ -1,0 +1,92 @@
+[nota: o MESMO Passe (CPasse) para quem escolheu o modo LEVE, no tema Simply · Grafite: modo e tema são escolhas separadas.
+ Leve = só os marcos físicos e de serviço, falando em treinos. Sem XP, sem barra de XP, sem número de nível, sem Premium em destaque]
+[nota: cabeçalho: tela interna do Início (volta pro Início)]
+ {aria-label: Voltar pro Início} {href: CPainelClaro.dc.html} 
+ Temporada 1 · Largada Passe da temporada 
+ Semana 8 de 12 · termina em 27 dez · faltam 29 dias 
+[nota: 1. o pico da tela: o próximo marco, dito em treinos (no Leve não tem XP nem nível).
+ Conta: faltam 2.380 XP; no ritmo das últimas 4 semanas (755 por semana, uns 3 treinos) dá uns 10 treinos, por volta de 21 dez]
+ Próximo marco 
+ Fechei a T1 
+ faltam uns 10 treinos 
+ {src: /fotos/grupo.jpg} 16/16 
+ No seu ritmo, uns 3 treinos por semana, você chega lá por volta de 21 dez . 
+ {aria-label: O que o marco Fechei a T1 dá: a figurinha 16 de 16, que fecha o álbum; o título Fechou a T1; seu nome no Mural da Temporada, se quiser; o direito de comprar a camisa Fecha-Trilha; e o Passe da T2 por 39 reais e 90} 
+ Figurinha 16/16 
+ Título “Fechou a T1” 
+ Nome no Mural 
+ Pode comprar a camisa 
+ Passe da T2 por R$ 39,90 
+[nota: o treino de agora: no Leve o gancho é a sequência do Trio (chama), não XP]
+ {aria-label: Corrida das 6h15 com Roger e Ana, em 25 minutos. Roger já chegou na praça e a Ana está indo. Fecha o desafio do Trio, 4 de 4, e a sequência vira 5 semanas} {href: CSala.dc.html} 
+ {src: /fotos/av8.jpg} 
+ {src: /fotos/ana.jpg} 
+ Corrida das 6h15 Vira 5 semanas 
+ Em 25 min · Roger chegou · Ana tá indo 
+[nota: 2. esperando por você: os três prêmios de verdade já ganhos (levam ao CResgate). Mesmos cartões do CPasse, sem o número do nível]
+ Esperando por você 3 prêmios grátis 
+ {aria-label: Pulseira TB3 preta. Pronta pra retirar no encontro de domingo, 7h, ou num ponto parceiro. Ver o ingresso} {href: CResgate.dc.html} 
+ {src: /fotos/movimento.jpg} Dom, 7h 
+ Pulseira preta 
+ Retirar 
+ {aria-label: Aula aberta em grupo com professor parceiro: natação, corrida ou funcional. Falta escolher a turma} {href: CResgate.dc.html} 
+ {src: /fotos/rua.jpg} Em grupo 
+ Aula aberta 
+ Ver turmas 
+ {aria-label: 1 semana grátis na academia parceira. Falta ativar, quando você quiser, em até 12 meses} {href: CResgate.dc.html} 
+ {src: /fotos/academia.jpg} 7 dias 
+ Academia 
+ Ativar 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ Pulseira: domingo, 7h, no encontro do Roger e da Ana ou num parceiro. Leve documento com foto. 
+[nota: 3. a trilha simplificada: só os 4 marcos físicos e de serviço (15, 25, 35 e 50), sem XP e sem número de nível.
+ Mesmos cartões e régua do CPasse; sem a faixa Premium (só a linha discreta embaixo)]
+ Prêmios de verdade físicos e serviços 
+ {aria-label: Trilha da Temporada 1, só os prêmios físicos e de serviço. Você está entre a academia e o Fechei a T1} 
+ {aria-label: Pulseira TB3 preta, ganha na semana 2. Pronta pra retirar} {href: CResgate.dc.html} 
+ Semana 2 
+ Pulseira preta 
+ Retirar 
+ {aria-label: Aula aberta em grupo com professor parceiro, ganha na semana 4. Falta escolher a turma} {href: CResgate.dc.html} 
+ Semana 4 
+ {src: /fotos/rua.jpg} 
+ Aula aberta 
+ Escolher 
+ {aria-label: 1 semana grátis na academia parceira, ganha na semana 6. Falta ativar} {href: CResgate.dc.html} 
+ Semana 6 
+ {src: /fotos/academia.jpg} 7 dias 
+ Academia 
+ Ativar 
+[nota: você está aqui: entre a academia e o fim da trilha]
+ Você 
+ {alt: Você está aqui} {src: /fotos/av4.jpg} 
+ {aria-label: Fechei a T1, o fim da trilha. Faltam uns 10 treinos, por volta de 21 de dezembro. Dá a figurinha que fecha o álbum, o título Fechou a T1, o nome no Mural da Temporada se quiser, o Passe da T2 por 39 reais e 90 e o direito de comprar a camisa Fecha-Trilha} 
+ 21 dez 
+ {src: /fotos/grupo.jpg} 
+ Fechei a T1 
+ 16/16 
+ Você já ganhou 39 prêmios grátis na trilha. Os prêmios Premium ficam no modo Completo. 
+[nota: 4. álbum da temporada: figurinha é do modo Leve (a próxima dita em treinos, sem XP).
+ As três últimas em pilha (giram só no tema que pede), a próxima "quase ganha" com cadeado]
+ Álbum da temporada {aria-label: Ver o álbum da temporada no Perfil} {href: CPerfil.dc.html} Ver álbum 
+ {aria-label: As últimas figurinhas: 10, Ladeira Vencida; 11, Praça Cheia; 12, Ninguém Fica pra Trás. A 13, Sol de Dezembro, ainda não saiu} 
+ #10 
+ #11 
+ #12 
+ 12 /16 
+ figurinhas 
+ Próxima: Sol de Dezembro , em mais 1 ou 2 treinos 
+[nota: 5. também é seu + do seu jeito: temas ganhos, escudos e o modo de jogo (modo e tema são independentes)]
+ {aria-label: Temas Sóbrio e Neon, ganhos na trilha. Usar no app} {href: CPersonalizar.dc.html} 
+ Aa Aa 
+ Temas Sóbrio e Neon Ganhos na trilha, prontos pra usar 
+ Usar 
+ 2 escudos guardados Seguram sua parte da sequência do Trio 
+ {aria-label: Mudar o modo de jogo. Você está no modo Leve. Trocar não apaga nada} {href: CJogo.dc.html} 
+ Mudar o modo de jogo Você está no Leve · nada se perde 
+ {aria-label: Navegação principal} 
+ {href: CPainelClaro.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CAgenda.dc.html} Agenda 
+ {href: CPerfil.dc.html} Perfil

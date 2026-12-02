@@ -1,0 +1,87 @@
+[nota: cabeçalho: volta pros temas; o desfazer conta as mudanças ainda não salvas]
+ {aria-label: Voltar pros temas} {href: CTemas.dc.html} 
+ Tema Petróleo Cores do tema 
+ A prévia muda na hora; o app, só quando você salvar. 
+[nota: prévia ao vivo (no app ela fica presa no topo enquanto você rola): cartão, botão e barra de XP de verdade, com a cor em teste]
+ {aria-label: Prévia ao vivo: cartão do treino, botão e barra do passe com Sua cor, azul-marinho ajustado} 
+ Prévia ao vivo 
+ {aria-label: Desfazer a última mudança. 1 mudança até agora} Desfazer 1 
+ Corrida das 6h15 em 15 min {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} 
+ Praça do Pacificador · 5 km +270 XP 
+ Entrar na corrida 
+ 39 
+ Passe · Nível 39 110 / 190 XP 
+ 40 
+ Faltam 80 pro 40 · +270 hoje passa 
+[nota: paleta: uma escolha só entre as prontas do tema, as ganhas na trilha do passe e Sua cor]
+ Paletas do Petróleo {href: CTemas.dc.html} Trocar tema 
+ {aria-label: Paleta} 
+ {aria-label: Paletas prontas} 
+ Do tema · grátis 
+ {aria-label: Clássico: laranja pra agir, ciano pra escolher. O padrão, salvo agora} 
+ Clássico 
+ {aria-label: Ciano, grátis} 
+ Ciano 
+ {aria-label: Rosa, grátis} 
+ Rosa 
+ {aria-label: Limão, grátis} 
+ Limão 
+ {aria-label: Violeta, grátis} 
+ Violeta 
+ Ganhas no passe {href: CPasse.dc.html} Ver o passe 
+ {aria-label: Sol das 6h, dourado do amanhecer. Ganha no nível 9 do passe} 
+ Sol das 6h 
+ nível 9 
+ {aria-label: Maré, azul do mar. Ganha no nível 22 do passe} 
+ Maré 
+ nível 22 
+ {aria-label: Noite na Praça, coral do letreiro. Ganha no nível 36 do passe} 
+ Noite na Praça 
+ nível 36 
+ {aria-label: Ouro Velho, dourado antigo. Alcançado no nível 10, disponível no Premium. Toque pra ver como fica} 
+ Ouro Velho 
+ Premium 
+ {aria-label: Fim de Ano, verde das festas. Sai no nível 44 do passe, faltam 1.000 XP. Toque pra ver como fica} 
+ Fim de Ano 
+ nível 44 
+ Ouro Velho: alcançado no nível 10 · disponível no Premium. Fim de Ano sai no nível 44, faltam 1.000 XP. 
+[nota: Sua cor: a cor livre (escolhida agora, falta salvar), com seletor, código e o aviso automático de contraste]
+ {aria-label: Sua cor} 
+ {aria-label: Sua cor: azul-marinho, código 1E2A78, com o tom ajustado pra ficar legível. Escolhida agora, falta salvar} 
+ Sua cor Uma cor de destaque, do seu jeito 
+ {aria-label: Intensidade e claridade da cor} 
+ {aria-label: Tom da cor} 
+ {aria-label: Código da cor} 
+ {aria-label: Da foto: pegar a cor de uma foto} {src: /fotos/caminhada.jpg} Da foto 
+[nota: aviso automático: aparece sozinho quando a cor escolhida some no fundo do tema]
+ Ajustamos o tom pra ficar legível Seu código continua guardado. 
+ Antes · quase some 
+ Bora 
+ Depois · lê fácil 
+[nota: claro, escuro ou automático (no claro o app usa o Simply, e Sua cor vai junto, ajustada de novo), texto e densidade]
+ Claro, texto e densidade vale no app todo 
+ {aria-label: Claro ou escuro, texto e densidade} 
+ {aria-label: Claro, escuro ou automático} 
+ {aria-label: Escuro: sempre o Petróleo} 
+ Aa 
+ Escuro 
+ Petróleo 
+ {aria-label: Claro: o app usa o Simply, com Sua cor ajustada pro fundo claro} 
+ Aa 
+ Claro 
+ Simply 
+ {aria-label: Automático: segue o celular, claro de dia e escuro à noite} 
+ Aa Aa 
+ Automático 
+ segue o celular 
+ Texto 
+ {aria-label: Texto padrão} Padrão 
+ {aria-label: Texto grande, 112%} Grande 
+ {aria-label: Texto maior, 125%} Maior 
+ Densidade 
+ Confortável 
+ {aria-label: Compacto: cabe mais na tela, e tocar continua fácil} Compacto 
+[nota: voltar ao padrão e salvar]
+ Voltar ao padrão 
+ Salvar 
+ 1 mudança: Sua cor no lugar do Clássico. O grupo vê tudo igual; treinos e prêmios ganhos não mudam.

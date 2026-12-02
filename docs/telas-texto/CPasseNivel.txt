@@ -1,0 +1,44 @@
+[nota: fundo: o Passe (CPasse) escurecido atrás da folha, um pouco rolado; não recebe toque nem leitor de tela]
+ Temporada 1 · Largada Passe da temporada 
+ Semana 8 de 12 · termina em 27 dez · faltam 29 dias 
+ Nível 39 
+ Reta Final a 80 XP No seu ritmo, você fecha a trilha por volta de 21 dez 
+[nota: folha de detalhes: abre ao tocar no nível 40 ★ Reta Final da faixa.
+ Corpo rola por dentro (texto grande) e os botões ficam presos embaixo]
+[nota: título e onde você está: o mesmo trilho da faixa (você no 39, o hexágono tracejado do 40)]
+ Marco · próximo prêmio grátis 
+ Nível 40 · Reta Final 
+ {alt: Você, Yuri, no nível 39} {src: /fotos/av4.jpg} 39 
+ {aria-label: 110 de 190 XP no nível 39. Faltam 80 pro nível 40. A corrida de hoje pode somar 270 e passar do 40} 
+ {aria-label: Nível 40, ainda não alcançado} 40 
+ 110 / 190 XP no nível 39 faltam 80 pro 40 
+[nota: grátis (o pico da tela): o Kit Reta Final, os dois prêmios com arte grande]
+ Grátis · todo mundo que chega ganha 
+ {aria-label: Arte da medalha Reta Final: hexágono com estrela e faixa quadriculada de chegada, presa numa fita} 
+ Medalha “Reta Final” 
+ No seu Perfil pra sempre 
+ {aria-label: Arte do Turbo 24 h: raio com 24 h e XP em dobro} 
+ 24 h 
+ ×2 XP 
+ Turbo 24 h 
+ Treino e junto em dobro 
+ Você ativa quando quiser: +150 vira +300. Não soma com o dobro de 12 e 13 dez. 
+[nota: Premium: o tema exclusivo com a miniatura real do Início; discreto, sem botão de comprar e sem contagem]
+ Disponível no Premium 
+ Noite Dourada 
+ Tema exclusivo: madrugada azul e ação em ouro. Muda só o seu app. 
+ {aria-label: Prévia do seu Início no tema Noite Dourada: fundo azul de madrugada, botão em ouro e títulos em caixa alta} 
+ Fala, Yuri! 
+ {src: /fotos/noite.jpg} 
+ Aa 
+[nota: como chegar: os dois caminhos de hoje, cada um sozinho já passa do 40]
+ Como chegar hoje cada um já passa do 40 
+ {aria-label: Corrida das 6h15, em 25 minutos, com Roger e Ana. Roger marcou que chegou na praça e a Ana marcou que está indo. Vale 270 XP: 100 do treino, 50 por treinar junto, 80 do desafio do Trio, que fecha em 4 de 4, e 40 da sequência, que vai pra 5 semanas. Só ela já passa do nível 40} {href: CSala.dc.html} 
+ {src: /fotos/av8.jpg} 
+ {src: /fotos/ana.jpg} 
+ Corrida das 6h15 +270 XP 
+ Em 25 min · fecha desafio e sequência 
+ 5 missões prontas +140 XP 
+ É só tocar em “Resgatar tudo” 
+ {href: CMissoes.dc.html} Ver missões 
+ {href: CPasse.dc.html} Fechar

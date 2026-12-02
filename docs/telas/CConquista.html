@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Conquista</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./c.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="c t-petroleo a-laranja c-pb" style="height: 844px">
+
+  <!-- foto do trio sangrando no topo e sumindo no fundo do tema (.c-hero); texto branco só onde a foto está escurecida -->
+  <div class="c-hero" style="height: 130px; -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,1) 70%, rgba(0,0,0,0) 100%); mask-image: linear-gradient(180deg, rgba(0,0,0,1) 70%, rgba(0,0,0,0) 100%)">
+    <img src="/fotos/hero.jpg" alt="Roger, Ana e Yuri correndo juntos ao amanhecer" style="object-position: 50% 34%">
+    <span aria-hidden="true" style="position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(0,0,0,.4) 0%, rgba(0,0,0,.2) 50%, rgba(0,0,0,0) 70%)"></span>
+    <div class="c-row c-sb" style="position: absolute; z-index: 2; top: 14px; left: 18px; right: 10px">
+      <span class="c-tag ov" style="height: 30px; padding: 0 12px 0 9px; gap: 6px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg>Treino concluído · sáb, 6h15</span>
+      <a href="CPainel.dc.html" aria-label="Fechar e voltar pro Início" style="width: 44px; height: 44px; flex: none; border-radius: 50%; background: rgba(0,0,0,.45); color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+    </div>
+    <p class="c-b c-lg" style="position: absolute; z-index: 2; left: 18px; right: 18px; top: 62px; text-align: center; color: #FFFFFF; text-shadow: 0 1px 8px rgba(0,0,0,.7)">Brabo demais, Yuri! Você ganhou</p>
+  </div>
+
+  <!-- 1. o pico da tela: o XP que a corrida rendeu, com o detalhe e com quem -->
+  <section class="c-col c-ctr" aria-label="XP ganho na corrida" style="position: relative; gap: 6px; margin-top: -30px">
+    <svg aria-hidden="true" width="390" height="84" viewBox="0 0 390 84" style="position: absolute; left: -18px; top: -14px; pointer-events: none">
+      <rect x="38" y="18" width="8" height="15" rx="2" transform="rotate(-24 42 25)" style="fill: var(--c-fire)"></rect>
+      <rect x="12" y="56" width="6" height="12" rx="2" transform="rotate(50 15 62)" style="fill: var(--c-grp)"></rect>
+      <rect x="54" y="48" width="6" height="11" rx="2" transform="rotate(32 57 53)" style="fill: var(--c-acc)"></rect>
+      <rect x="334" y="10" width="8" height="15" rx="2" transform="rotate(18 338 17)" style="fill: var(--c-acc)"></rect>
+      <rect x="364" y="50" width="6" height="13" rx="2" transform="rotate(-40 367 56)" style="fill: var(--c-fire)"></rect>
+      <rect x="338" y="62" width="5" height="10" rx="2" transform="rotate(-15 340 67)" style="fill: var(--c-grp)"></rect>
+      <circle cx="66" cy="22" r="3" style="fill: var(--c-grp)"></circle>
+      <circle cx="16" cy="28" r="2.5" style="fill: var(--c-text)"></circle>
+      <circle cx="356" cy="34" r="3" style="fill: var(--c-grp)"></circle>
+      <circle cx="380" cy="78" r="2.5" style="fill: var(--c-acc)"></circle>
+      <path d="M34 62c.5 4 2.5 6 6.5 6.5-4 .5-6 2.5-6.5 6.5-.5-4-2.5-6-6.5-6.5 4-.5 6-2.5 6.5-6.5z" style="fill: var(--c-text)"></path>
+      <path d="M372 6c.5 4 2.5 6 6.5 6.5-4 .5-6 2.5-6.5 6.5-.5-4-2.5-6-6.5-6.5 4-.5 6-2.5 6.5-6.5z" style="fill: var(--c-text)"></path>
+    </svg>
+    <h1 class="c-row" style="position: relative; gap: 6px; align-items: baseline; color: var(--c-acc-t)">
+      <span class="c-num" style="font-size: calc(84px * var(--c-dz) * var(--c-fs)); line-height: .9; text-shadow: 0 0 calc(30px * var(--c-glow)) color-mix(in srgb, var(--c-acc) 55%, transparent)">+270</span>
+      <span class="c-d" style="font-size: calc(34px * var(--c-dz) * var(--c-fs))">XP</span>
+    </h1>
+    <div class="c-g4" style="position: relative; width: 100%; gap: 0; margin-top: 4px">
+      <div class="c-col c-ctr" style="gap: 2px"><span class="c-num" style="font-size: calc(22px * var(--c-dz) * var(--c-fs))">+100</span><span class="c-xs c-mute">treino feito</span></div>
+      <div class="c-col c-ctr" style="gap: 2px; border-left: var(--c-bw) solid var(--c-div)"><span class="c-num" style="font-size: calc(22px * var(--c-dz) * var(--c-fs))">+50</span><span class="c-xs c-mute">junto</span></div>
+      <div class="c-col c-ctr" style="gap: 2px; border-left: var(--c-bw) solid var(--c-div)"><span class="c-num" style="font-size: calc(22px * var(--c-dz) * var(--c-fs))">+80</span><span class="c-xs c-mute">desafio 4/4</span></div>
+      <div class="c-col c-ctr" style="gap: 2px; border-left: var(--c-bw) solid var(--c-div)"><span class="c-num" style="font-size: calc(22px * var(--c-dz) * var(--c-fs))">+40</span><span class="c-xs c-mute">sequência</span></div>
+    </div>
+    <p class="c-row c-sm c-mute" style="position: relative; gap: 8px; margin-top: 4px">
+      <span class="c-stk"><img class="c-av xs g" src="/fotos/av8.jpg" alt="Roger"><img class="c-av xs g" src="/fotos/ana.jpg" alt="Ana"></span>
+      <span>Com <b style="color: var(--c-text)">Roger e Ana</b> · 5,0 km em 31:02</span>
+    </p>
+  </section>
+
+  <!-- 2. o que mudou no passe: só o que a pessoa ganhou na trilha grátis -->
+  <section class="c-card hi" aria-label="Passe da temporada: subiu pro nível 40, Reta Final">
+    <div class="c-row" style="gap: 12px">
+      <div class="c-row" style="gap: 4px" aria-hidden="true">
+        <div class="c-lvl sm" style="--s: 30px; opacity: .45"><b>39</b></div>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--c-acc-t)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+      </div>
+      <div class="c-lvl" role="img" aria-label="Nível 40 do passe" style="--s: 56px"><small>Nível</small><b>40</b></div>
+      <div class="c-col c-f1" style="gap: 3px">
+        <span class="c-lbl" style="color: var(--c-acc-t)">Subiu no passe</span>
+        <span class="c-row c-d c-h2" style="gap: 6px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="var(--c-acc-t)"><path d="M12 3.2l2.7 5.5 6 .9-4.4 4.2 1 6L12 17l-5.3 2.8 1-6-4.4-4.2 6-.9z"></path></svg>Reta Final</span>
+        <span class="c-xs c-mute">Marco do nível 40 de 50</span>
+      </div>
+    </div>
+    <div class="c-g2" role="list" aria-label="Prêmios liberados no nível 40">
+      <div class="c-row" role="listitem" style="gap: 10px; padding: 6px 10px; border-radius: var(--c-r2); background: var(--c-card2)">
+        <span class="c-lico a" style="width: 36px; height: 36px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l8 4.6v9.8l-8 4.6-8-4.6V7.1z"></path><path d="M12 7.6l1.3 2.7 3 .4-2.2 2.1.5 3L12 14.4l-2.6 1.4.5-3-2.2-2.1 3-.4z"></path></svg></span>
+        <span class="c-col c-f1" style="gap: 1px"><span class="c-sm c-b">Medalha</span><span class="c-xs c-mute">Reta Final</span></span>
+      </div>
+      <div class="c-row" role="listitem" style="gap: 10px; padding: 6px 10px; border-radius: var(--c-r2); background: var(--c-card2)">
+        <span class="c-lico a" style="width: 36px; height: 36px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13 2.5L5 13.5h6l-1 8 8.5-11.5h-6z"></path></svg></span>
+        <span class="c-col c-f1" style="gap: 1px"><span class="c-sm c-b">Turbo 24 h</span><span class="c-xs c-mute">fica guardado</span></span>
+      </div>
+    </div>
+    <div class="c-col" style="gap: 4px">
+      <div class="c-row" style="gap: 8px">
+        <div class="c-xp c-f1" role="img" aria-label="190 de 230 XP no nível 40. As missões prontas somam 150 e passam pro nível 41"><i style="width: 82.6%"></i><u></u></div>
+        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--c-acc-t)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
+        <div class="c-lvl sm" aria-hidden="true" style="--s: 30px; opacity: .55"><b>41</b></div>
+      </div>
+      <div class="c-row c-sb c-xs" style="margin-bottom: -12px"><span class="c-tn"><b>190</b><span class="c-mute"> / 230 XP · faltam 40 pro 41</span></span><a class="c-lk" href="CPasseAbrir.dc.html" aria-label="Abrir os 2 prêmios do nível 40">Abrir prêmios<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a></div>
+    </div>
+  </section>
+
+  <!-- 3. sequência que subiu e as missões prontas (a figurinha do 41) -->
+  <div class="c-g2">
+    <a class="c-card" href="CGrupo.dc.html" aria-label="Sequência do Trio das 6h: 5 semanas seguidas, era 4. Ver o grupo" style="gap: 4px; padding: 12px 14px">
+      <span class="c-lbl">Sequência</span>
+      <span class="c-row" style="gap: 6px; align-items: flex-end">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" style="fill: var(--c-fire); margin-bottom: 4px"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-10z"></path></svg>
+        <span class="c-num c-tf" style="font-size: calc(44px * var(--c-dz) * var(--c-fs))">5</span>
+        <span class="c-col" style="gap: 0; padding-bottom: 1px"><span class="c-sm c-b">semanas</span><span class="c-xs c-mute">seguidas</span></span>
+      </span>
+      <span class="c-xs c-mute">Trio das 6h<br>era 4 · subiu hoje</span>
+    </a>
+    <a class="c-card" href="CMissoes.dc.html" aria-label="Missões prontas: mais 150 XP pra resgatar. Resgatar leva ao nível 41 e à figurinha Sol de Dezembro, 13 de 16 no álbum. Ver missões" style="gap: 4px; padding: 12px 14px">
+      <span class="c-lbl">Missões prontas</span>
+      <span class="c-row" style="gap: 10px">
+        <span class="c-fig sm soon" aria-hidden="true" style="width: 46px; height: 46px; border-radius: 13px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg><span class="c-pin" style="width: 18px; height: 18px"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg></span></span>
+        <span class="c-col c-f1" style="gap: 1px"><span class="c-num c-ta" style="font-size: calc(24px * var(--c-dz) * var(--c-fs))">+150</span><span class="c-xs c-mute">leva ao 41</span></span>
+      </span>
+      <span class="c-xs c-mute"><b style="color: var(--c-text)">Sol de Dezembro</b><br>figurinha · álbum 13/16</span>
+    </a>
+  </div>
+
+  <!-- 4. postar e mandar: o cartão do story não mostra XP nem nível -->
+  <div class="c-col c-mta" style="gap: 10px">
+    <a class="c-btn" href="CCartao.dc.html"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-dasharray="4 2.5"></circle><path d="M12 8.5v7M8.5 12h7"></path></svg>Postar nos stories</a>
+    <div class="c-g2">
+      <a class="c-btn sec sm" href="CGrupo.dc.html" style="padding: 0 10px; gap: 8px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path></svg>Mandar no Trio</a>
+      <button type="button" class="c-btn sec sm" style="padding: 0 10px; gap: 8px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--c-grp-t)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"></path></svg>Salvar cartão</button>
+    </div>
+    <p class="c-xs c-mute" style="text-align: center">O cartão sai com a foto do Trio · XP e nível ficam só com você</p>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

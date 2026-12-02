@@ -1,0 +1,48 @@
+[nota: brilho do tema atrás do pôster (some nos temas sem brilho)]
+[nota: barras do story: 5 vistos (treinos, dupla, horário, sequência, figurinhas), o resumo tocando]
+ {aria-label: Story 6 de 6: o resumo do seu novembro} 
+[nota: cabeçalho do story: quem, o quê e fechar]
+ {alt: Foto do Yuri} {src: /fotos/av4.jpg} 
+ Retrospectiva de novembro 
+ Até dom, 29 nov · com o encontro TB3 
+ {aria-label: Fechar a retrospectiva e voltar pro Início} {href: CPainel.dc.html} 
+[nota: o pôster do mês: é o story que sai quando posta (menos o nível do passe)]
+ {aria-label: Pôster do novembro do Yuri: 12 treinos, 10 em grupo e 2 sozinho, 46,8 km e 1 encontro TB3. Dupla do mês: Ana, 8 treinos juntos. Horário favorito: 6h15, o horário do Trio. Sequência do Trio das 6h: 5 semanas seguidas, a maior da temporada. 4 figurinhas novas no mês: Ladeira Vencida, Praça Cheia, Ninguém Fica pra Trás e Sol de Dezembro; álbum 13 de 16. Subiu de patente no encontro TB3 de domingo: Brilho do Calçadão. Temporada 1 Largada: nível 42 de 50.} 
+[nota: foto do Trio ao amanhecer + o número grande do mês]
+ {src: /fotos/hero.jpg} 
+ Seu novembro 
+ TB3 MOVE JUNTO 
+ O novembro do Yuri 
+ 12 
+ treinos 
+ 46,8 km · 1 encontro TB3 
+[nota: os 12 treinos do mês em ordem: grupo e sozinho com as cores do tema]
+ 10 em grupo 2 sozinho 
+[nota: quadros do mês: rótulo, dado, legenda]
+ Dupla do mês 
+ {src: /fotos/ana.jpg} 
+ Ana 
+ 8 treinos juntos 
+ Horário favorito 
+ 6h15 
+ o horário do Trio 
+ Sequência do Trio 
+ 5 
+ semanas 
+ a maior da temporada 
+ Figurinhas do mês 
+ +4 · álbum 13/16 
+[nota: patente nova (só o nome) e onde está no passe da temporada]
+ Subiu de patente 
+ Brilho do Calçadão 
+ veio no encontro TB3 de domingo 
+ 42 
+ Temporada 1 · Largada · nível 42 de 50 
+[nota: toque na esquerda volta pro story anterior]
+ {aria-label: Voltar pro story anterior: figurinhas do mês} 
+[nota: compartilhar: a única ação cheia]
+ Postar nos stories 
+ {href: CGrupo.dc.html} Mandar no Trio 
+ Salvar imagem 
+ O nível do passe não sai no story 
+ {href: CCartaoEditor.dc.html} Trocar modelo

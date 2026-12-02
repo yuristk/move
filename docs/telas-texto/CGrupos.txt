@@ -1,0 +1,90 @@
+[nota: cabeçalho da aba: perfil, título e avisos (sem ícone de tema: aqui não se mexe no app)]
+ {aria-label: Seu perfil} {href: CPerfil.dc.html} {alt: Foto do Yuri} {src: /fotos/av4.jpg} 
+ Sábado, 28 de novembro Meus grupos 
+ {aria-label: Avisos, 3 novos} {href: CNotificacoes.dc.html} 
+ 3 
+ {aria-label: Quem treina com você: Roger, Ana e Jú} {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av6.jpg} 
+ 2 grupos · 3 amigos · 1 convite pra você 
+[nota: 1. Trio das 6h: fixado no topo, o único cartão em destaque (a maior sequência)]
+ {alt: Capa do Trio das 6h: três amigos correndo ao amanhecer} {src: /fotos/hero.jpg} 
+[nota: fixar no topo: liga e desliga aqui mesmo (ajuste solto, com Desfazer no aviso)]
+ {aria-label: Trio das 6h fixado no topo. Toque pra soltar} Fixado 
+[nota: a cara do grupo: capa, cor e emblema de quem criou (o Roger; o grupo todo vê igual). Quem muda é só o criador, no CGrupo]
+ Capa e emblema do Roger 
+[nota: emblema na cor do grupo (a cor livre do grupo, com contraste corrigido pelo tema)]
+ {aria-label: Emblema do Trio das 6h: sol nascendo, azul} 
+ {href: CGrupo.dc.html} 
+ Trio das 6h 
+ {src: /fotos/av8.jpg} {src: /fotos/ana.jpg} {src: /fotos/av4.jpg} Roger, Ana e você 
+ {aria-label: Chama do Trio: 4 semanas seguidas} 
+ 4 
+ semanas 
+[nota: desafio da semana, com o prêmio em texto]
+ Desafio da semana 3 de 4 · falta 1 
+ {aria-label: 3 de 4 treinos: segunda em grupo, quarta sozinho, quinta em grupo. Falta o de hoje} 
+ Cada um faz 4, vale sozinho. Os três correndo hoje, fecha: +80 XP pra cada um e a chama vira 5 semanas . 
+[nota: o treino de agora e quem do trio já está de pé (status marcado, nunca GPS)]
+ HOJE 6h15 
+ Corrida · 5 km na praça, em 25 min 
+ +270 XP 
+ {aria-label: Seu trio agora: Roger já chegou, Ana está saindo de casa} 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Seu trio agora 
+ Roger: “cheguei na praça” · Ana: “tô indo” 
+ {href: CSala.dc.html} Entrar 
+[nota: 2. Caminhada com a Jú: a capa, a cor e o emblema que a Jú escolheu (só ela muda)]
+ {alt: Capa da Caminhada com a Jú: duas pessoas caminhando num parque} {src: /fotos/caminhada.jpg} 
+ {aria-label: Fixar a Caminhada com a Jú no topo} 
+ Capa e emblema da Jú 
+ {aria-label: Emblema da Caminhada com a Jú: folha, violeta} 
+ {href: CGrupo.dc.html} 
+ Caminhada com a Jú 
+ {aria-label: Chama da Caminhada: 2 semanas seguidas} 2 semanas 
+ · Jú e você 
+ Meta da semana 90 de 120 min 
+ {aria-label: 90 de 120 minutos somados nesta semana} 
+ {href: CGrupo.dc.html} 
+ DOM 29 
+ Amanhã, 7h Encontro TB3 
+ fecha a meta 
+[nota: 3. convite pendente: a cara que a Corrida da Praça escolheu, quem chamou, o que vale]
+ Convite esperando você ontem, 20h 
+ {alt: Capa da Corrida da Praça: a galera correndo junta na areia} {src: /fotos/grupo.jpg} 
+ {aria-label: Chama da Corrida da Praça: 7 semanas seguidas} 7 semanas 
+ {aria-label: Emblema da Corrida da Praça: estrela, amarela} 
+ Corrida da Praça 
+ 14 pessoas · sábados, 6h 
+ {alt: Marcos} {src: /fotos/av9.jpg} 
+ Marcos te chamou Duda e Bia correm lá 
+ {aria-label: Duda, Bia, Lucas e mais 10 no grupo} {src: /fotos/av5.jpg} {src: /fotos/av2.jpg} {src: /fotos/av10.jpg} +10 
+[nota: o próximo treino deles e o que vale (XP de sempre: +100 treino e +50 junto; figurinha só sai no passe)]
+ SÁB 5 
+ Próximo treino deles Corrida, 6h 
+ {aria-label: Vale 150 XP: 100 do treino e 50 por treinar junto} +150 XP 
+[nota: lado a lado quando cabe; em fonte larga (Neon) ou texto grande, um embaixo do outro]
+ Entrar no grupo 
+ Agora não 
+[nota: montar a turma]
+ Montar a turma casal, dupla ou a galera 
+ Criar grupo 
+ Entrar com convite 
+ Chamar amigo 
+ Quem cria escolhe capa, cor e emblema, e todo mundo vê igual. Amigo que você chamou fez o 1º treino? +60 XP pra você e +50 pra ele (até 3 na temporada). Só maiores de 18. 
+[nota: desafios ativos de cada grupo (o emblema mostra de qual grupo é)]
+ Desafios ativos {href: CDesafios.dc.html} Ver desafios 
+ {aria-label: Desafios ativos} 
+ {aria-label: 4 treinos na semana, Trio das 6h, cada um até domingo: 3 de 4 feitos} {href: CDesafios.dc.html} 
+ 4 treinos na semana 
+ Trio das 6h · até domingo 
+ 3 /4 
+ {aria-label: 600 minutos em novembro, Caminhada com a Jú: 540 de 600 somados} {href: CDesafios.dc.html} 
+ 600 min em novembro 
+ Caminhada com a Jú 
+ 540 /600 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil

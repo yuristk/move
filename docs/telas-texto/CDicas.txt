@@ -1,0 +1,104 @@
+[nota: cabeçalho: quem manda as dicas, quantas novas hoje e a busca]
+ {alt: Roger, nutricionista} {src: /fotos/av8.jpg} {alt: Ana, nutricionista} {src: /fotos/ana.jpg} 
+ 2 novas do Roger e da Ana hoje Dicas 
+ {aria-label: Buscar dicas: café da manhã, sono, pré-treino} 
+[nota: filtros: "Pra você" usa os seus temas e o formato que você prefere (ajuste mais abaixo)]
+ {aria-label: Filtrar dicas} 
+ Pra você 
+ Alimentação 
+ Treino 
+ Sono 
+ Receitas 
+[nota: vídeo em destaque da Ana (vem do "Pra você": tema Treino cedo + formato vídeo)]
+ {aria-label: Assistir: o que comer antes de correr às 6h sem pesar o estômago. Vídeo da Ana, 1 minuto e 20. Jú e Marcos já viram} {href: CDica.dc.html} 
+ {src: /fotos/casal.jpg} 
+ Porque você corre cedo 
+ 1:20 
+ O que comer antes de correr às 6h sem pesar o estômago 
+ {src: /fotos/ana.jpg} 
+ Ana · nutricionista 
+ {src: /fotos/av6.jpg} {src: /fotos/av9.jpg} Jú e Marcos viram 
+[nota: refeições rápidas]
+ Refeições rápidas 
+ {aria-label: Ver todas as receitas} Ver todas 
+ {href: CReceita.dc.html} 
+ {alt: Duas tigelas de açaí com banana e frutas vermelhas} {src: /fotos/acai.jpg} 
+ 5 min 
+ Açaí caseiro com banana pós-treino 
+ {href: CReceita.dc.html} 
+ {alt: Bowl com ovos cozidos, folhas e legumes} {src: /fotos/prato4.jpg} 
+ 5 min 
+ Bowl de ovos e vegetais pré-treino 
+ {href: CReceita.dc.html} 
+ {alt: Omelete de forno com legumes na frigideira} {src: /fotos/omelete.jpg} 
+ 15 min 
+ Omelete de forno com legumes pós-treino 
+ {href: CReceita.dc.html} 
+ {alt: Crepioca recheada com folhas verdes} {src: /fotos/prato1.jpg} 
+ 10 min 
+ Crepioca com folhas no café 
+[nota: Ele disse, ela disse: cartão invertido (dica de nutricionista)]
+ Ele disse, ela disse · toda sexta 
+ Treinar em jejum: vale a pena? 
+ {alt: Roger} {src: /fotos/av8.jpg} 
+ Roger: treino leve, muita gente vai bem. Puxado, eu comeria antes. 
+ Ana: deu tontura ou fraqueza? Não insiste: come e treina melhor. 
+ {alt: Ana} {src: /fotos/ana.jpg} 
+ Orientação geral, não substitui consulta. 
+ Ler tudo 
+[nota: rotinas pra começar]
+ Rotinas pra começar {href: CRotinas.dc.html} Ver todas 
+ {href: CRotinas.dc.html} 
+ {src: /fotos/caminhada.jpg} 
+ Caminhada do zero 
+ {src: /fotos/av6.jpg} 3x por semana · Jú tá na 3ª de 8 
+ {href: CRotinas.dc.html} 
+ {src: /fotos/movimento.jpg} 
+ Da caminhada aos 5 km 8 semanas · 3x por semana 
+ {href: CRotinas.dc.html} 
+ Sono: dormir melhor Em dia de treino · leitura de 2 min 
+[nota: ajuste desta tela: o que entra no "Pra você" (temas e formato). Muda na hora, só você vê, com volta ao padrão]
+ Monta o seu Pra você 
+ Voltar ao padrão 
+ Seus temas muda na hora · só você vê 
+ {aria-label: Tirar Pós-treino} Pós-treino 
+ {aria-label: Tirar Água} Água 
+ {aria-label: Tirar Treino cedo} Treino cedo 
+ {aria-label: Temas pra pôr} 
+ {aria-label: Pôr Sono} Sono 
+ {aria-label: Pôr Marmita} Marmita 
+ {aria-label: Pôr Lanche da rua} Lanche da rua 
+ Formato preferido 
+ Vídeo 
+ Texto 
+ Receita 
+[nota: camada de jogo (modo Completo): sequência de leitura (0 XP) e o que vale XP nas dicas, pelas regras da T1: quiz da dica +10 (até 3 por semana) e receita feita com foto do prato +15 (até 2 por semana). Ler e aplicar dica não valem XP. As dicas não dão figurinha: o álbum da T1 (12/16) é só o do passe. Nesta semana o Yuri ainda não fez quiz nem receita (XP da semana +420, só de treino)]
+ Seu hábito nas dicas ler não vale XP 
+ 5 dias seguidos lendo 
+ Lê uma hoje e vira 6 
+ {aria-label: Leu de segunda a sexta. Hoje, sábado, ainda não. Domingo ainda não chegou} 
+ S 
+ T 
+ Q 
+ Q 
+ S 
+ S 
+ D 
+ {href: CDica.dc.html} 
+ Quiz da dica Vale errar · 0 de 3 na semana 
+ +10 XP 
+ {href: CReceita.dc.html} 
+ Fez uma receita? Foto do prato · 0 de 2 na semana 
+ +15 XP 
+[nota: atalho: profissionais com registro verificado (CREF, CRN, CREFITO). Roger e Ana não aparecem pra contratar]
+ {href: CProfissionais.dc.html} 
+ Profissionais 
+ Registro verificado no conselho 
+[nota: aviso de revisão (como no B)]
+ Tudo de alimentação aqui é revisado por nutricionista antes de entrar. Orientação geral, não substitui consulta. 
+ {aria-label: Navegação principal} 
+ {href: CPainel.dc.html} Início 
+ {href: CGrupos.dc.html} Grupos 
+ {aria-label: Treinar} {href: CSala.dc.html} Treinar 
+ {href: CDicas.dc.html} Dicas 
+ {href: CPerfil.dc.html} Perfil
